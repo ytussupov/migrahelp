@@ -1,0 +1,4 @@
+// Public client values only. Protect user data with database RLS policies.
+SUPABASE_URL = https://bkuoztsipjzicrwqszbl.supabase.co
+SUPABASE_ANON_KEY = sb_publishable_4TyGFTQMfxXvtbtf0fZKOg_-lvwly6Y
+#include? "Secrets.xcconfig"

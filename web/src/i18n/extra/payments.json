@@ -1,0 +1,135 @@
+{
+  "Оплата прошла. Активируем Premium…": {
+    "en": "Payment received. Activating Premium…",
+    "kk": "Төлем өтті. Premium белсендірілуде…",
+    "tr": "Ödeme alındı. Premium etkinleştiriliyor…",
+    "zh": "付款成功，正在激活 Premium…",
+    "hi": "भुगतान हो गया। Premium सक्रिय किया जा रहा है…"
+  },
+  "Оплата на сайте скоро будет доступна. Premium можно оформить в приложении MigraHelp для iPhone.": {
+    "en": "Payment on the website will be available soon. You can get Premium in the MigraHelp iPhone app.",
+    "kk": "Сайтта төлеу жақында қолжетімді болады. Premium-ді iPhone-ға арналған MigraHelp қосымшасында рәсімдеуге болады.",
+    "tr": "Web sitesinde ödeme yakında kullanılabilir olacak. Premium'u MigraHelp iPhone uygulamasından alabilirsiniz.",
+    "zh": "网站付款即将开放。您可以在 MigraHelp iPhone 应用中开通 Premium。",
+    "hi": "वेबसाइट पर भुगतान जल्द उपलब्ध होगा। Premium आप iPhone के लिए MigraHelp ऐप में ले सकते हैं।"
+  },
+  "Оплата не прошла. Проверьте данные карты или попробуйте другую карту.": {
+    "en": "Payment failed. Check your card details or try another card.",
+    "kk": "Төлем өтпеді. Карта деректерін тексеріңіз немесе басқа картаны қолданып көріңіз.",
+    "tr": "Ödeme başarısız oldu. Kart bilgilerinizi kontrol edin veya başka bir kart deneyin.",
+    "zh": "付款失败。请检查银行卡信息或换一张卡再试。",
+    "hi": "भुगतान नहीं हो सका। कार्ड की जानकारी जाँचें या दूसरा कार्ड आज़माएँ।"
+  },
+  "Платежи обрабатывает CloudPayments. Данные карты не хранятся в MigraHelp.": {
+    "en": "Payments are processed by CloudPayments. MigraHelp does not store your card details.",
+    "kk": "Төлемдерді CloudPayments өңдейді. Карта деректері MigraHelp-те сақталмайды.",
+    "tr": "Ödemeler CloudPayments tarafından işlenir. Kart bilgileriniz MigraHelp'te saklanmaz.",
+    "zh": "付款由 CloudPayments 处理。MigraHelp 不保存您的银行卡信息。",
+    "hi": "भुगतान CloudPayments द्वारा प्रोसेस किए जाते हैं। MigraHelp आपके कार्ड की जानकारी संग्रहीत नहीं करता।"
+  },
+  "Подписка продлевается автоматически каждый месяц. Отменить её можно в профиле — Premium останется до конца оплаченного периода. При удалении аккаунта веб-подписка отменяется.": {
+    "en": "The subscription renews automatically every month. You can cancel it in your profile — Premium stays active until the end of the paid period. Deleting your account cancels the web subscription.",
+    "kk": "Жазылым ай сайын автоматты түрде ұзартылады. Оны профильде тоқтатуға болады — Premium төленген кезең соңына дейін сақталады. Аккаунтты жойғанда веб-жазылым тоқтатылады.",
+    "tr": "Abonelik her ay otomatik olarak yenilenir. Profilinizden iptal edebilirsiniz — Premium, ödenen dönemin sonuna kadar etkin kalır. Hesabınızı silmek web aboneliğini iptal eder.",
+    "zh": "订阅每月自动续费。您可以在个人资料中取消，Premium 将保留到已付费周期结束。删除账户会取消网站订阅。",
+    "hi": "सदस्यता हर महीने अपने आप नवीनीकृत होती है। आप इसे प्रोफ़ाइल में रद्द कर सकते हैं — Premium भुगतान की गई अवधि के अंत तक सक्रिय रहेगा। खाता हटाने पर वेब सदस्यता रद्द हो जाती है।"
+  },
+  "Веб-подписка Premium": {
+    "en": "Premium web subscription",
+    "kk": "Premium веб-жазылымы",
+    "tr": "Premium web aboneliği",
+    "zh": "Premium 网站订阅",
+    "hi": "Premium वेब सदस्यता"
+  },
+  "Не удалось списать оплату. CloudPayments повторит попытку; проверьте карту.": {
+    "en": "The payment could not be charged. CloudPayments will try again; please check your card.",
+    "kk": "Төлемді есептен шығару мүмкін болмады. CloudPayments қайта әрекет етеді; картаңызды тексеріңіз.",
+    "tr": "Ödeme tahsil edilemedi. CloudPayments yeniden deneyecek; lütfen kartınızı kontrol edin.",
+    "zh": "扣款失败。CloudPayments 将再次尝试，请检查您的银行卡。",
+    "hi": "भुगतान नहीं कट सका। CloudPayments फिर से कोशिश करेगा; कृपया अपना कार्ड जाँचें।"
+  },
+  "Подписка отменена. Premium действует до %@.": {
+    "en": "Subscription canceled. Premium is active until %@.",
+    "kk": "Жазылым тоқтатылды. Premium %@ дейін жарамды.",
+    "tr": "Abonelik iptal edildi. Premium %@ tarihine kadar geçerli.",
+    "zh": "订阅已取消。Premium 有效期至 %@。",
+    "hi": "सदस्यता रद्द कर दी गई। Premium %@ तक सक्रिय है।"
+  },
+  "Подписка отменена.": {
+    "en": "Subscription canceled.",
+    "kk": "Жазылым тоқтатылды.",
+    "tr": "Abonelik iptal edildi.",
+    "zh": "订阅已取消。",
+    "hi": "सदस्यता रद्द कर दी गई।"
+  },
+  "Следующее списание — %@": {
+    "en": "Next charge: %@",
+    "kk": "Келесі төлем — %@",
+    "tr": "Sonraki ödeme: %@",
+    "zh": "下次扣款：%@",
+    "hi": "अगला भुगतान: %@"
+  },
+  "Продлевается автоматически каждый месяц": {
+    "en": "Renews automatically every month",
+    "kk": "Ай сайын автоматты түрде ұзартылады",
+    "tr": "Her ay otomatik olarak yenilenir",
+    "zh": "每月自动续费",
+    "hi": "हर महीने अपने आप नवीनीकृत होती है"
+  },
+  "Отменить подписку": {
+    "en": "Cancel subscription",
+    "kk": "Жазылымды тоқтату",
+    "tr": "Aboneliği iptal et",
+    "zh": "取消订阅",
+    "hi": "सदस्यता रद्द करें"
+  },
+  "Отменить подписку Premium?": {
+    "en": "Cancel your Premium subscription?",
+    "kk": "Premium жазылымын тоқтату керек пе?",
+    "tr": "Premium aboneliğiniz iptal edilsin mi?",
+    "zh": "要取消 Premium 订阅吗？",
+    "hi": "Premium सदस्यता रद्द करें?"
+  },
+  "Автопродление будет отключено. Premium останется доступен до %@.": {
+    "en": "Auto-renewal will be turned off. Premium stays available until %@.",
+    "kk": "Автоұзарту өшіріледі. Premium %@ дейін қолжетімді болады.",
+    "tr": "Otomatik yenileme kapatılacak. Premium %@ tarihine kadar kullanılabilir.",
+    "zh": "将关闭自动续费。Premium 可使用至 %@。",
+    "hi": "ऑटो-रिन्यूअल बंद कर दिया जाएगा। Premium %@ तक उपलब्ध रहेगा।"
+  },
+  "Автопродление будет отключено.": {
+    "en": "Auto-renewal will be turned off.",
+    "kk": "Автоұзарту өшіріледі.",
+    "tr": "Otomatik yenileme kapatılacak.",
+    "zh": "将关闭自动续费。",
+    "hi": "ऑटो-रिन्यूअल बंद कर दिया जाएगा।"
+  },
+  "Активная веб-подписка не найдена.": {
+    "en": "No active web subscription found.",
+    "kk": "Белсенді веб-жазылым табылмады.",
+    "tr": "Etkin web aboneliği bulunamadı.",
+    "zh": "未找到有效的网站订阅。",
+    "hi": "कोई सक्रिय वेब सदस्यता नहीं मिली।"
+  },
+  "Не удалось отменить подписку. Попробуйте позже или напишите в поддержку.": {
+    "en": "Could not cancel the subscription. Try again later or contact support.",
+    "kk": "Жазылымды тоқтату мүмкін болмады. Кейінірек қайталаңыз немесе қолдау қызметіне жазыңыз.",
+    "tr": "Abonelik iptal edilemedi. Daha sonra tekrar deneyin veya destek ekibine yazın.",
+    "zh": "无法取消订阅。请稍后重试或联系客服。",
+    "hi": "सदस्यता रद्द नहीं हो सकी। बाद में पुनः प्रयास करें या सहायता से संपर्क करें।"
+  },
+  "На сайте Premium оплачивается картой через CloudPayments: платёжные данные вводятся в защищённой форме CloudPayments, MigraHelp не получает и не хранит данные карты. Мы получаем только статус оплаты, сумму и идентификатор подписки. Веб-подписку можно отменить в профиле; при удалении аккаунта она отменяется.": {
+    "en": "On the website, Premium is paid by card through CloudPayments: card details are entered in the secure CloudPayments form, and MigraHelp neither receives nor stores them. We only receive the payment status, amount and subscription ID. You can cancel the web subscription in your profile; it is also canceled when you delete your account.",
+    "kk": "Сайтта Premium CloudPayments арқылы картамен төленеді: төлем деректері CloudPayments-тің қорғалған формасына енгізіледі, MigraHelp карта деректерін алмайды және сақтамайды. Біз тек төлем мәртебесін, соманы және жазылым идентификаторын аламыз. Веб-жазылымды профильде тоқтатуға болады; аккаунтты жойғанда ол тоқтатылады.",
+    "tr": "Web sitesinde Premium, CloudPayments üzerinden kartla ödenir: kart bilgileri CloudPayments'ın güvenli formuna girilir; MigraHelp bu bilgileri almaz ve saklamaz. Yalnızca ödeme durumunu, tutarı ve abonelik kimliğini alırız. Web aboneliğini profilinizden iptal edebilirsiniz; hesabınızı sildiğinizde de iptal edilir.",
+    "zh": "在网站上，Premium 通过 CloudPayments 使用银行卡支付：卡信息在 CloudPayments 的安全表单中填写，MigraHelp 不接收也不保存。我们只获取付款状态、金额和订阅编号。您可以在个人资料中取消网站订阅；删除账户时订阅也会被取消。",
+    "hi": "वेबसाइट पर Premium का भुगतान CloudPayments के माध्यम से कार्ड से होता है: कार्ड की जानकारी CloudPayments के सुरक्षित फ़ॉर्म में दर्ज की जाती है, MigraHelp इसे न प्राप्त करता है, न संग्रहीत करता है। हमें केवल भुगतान की स्थिति, राशि और सदस्यता ID मिलती है। वेब सदस्यता आप प्रोफ़ाइल में रद्द कर सकते हैं; खाता हटाने पर भी यह रद्द हो जाती है।"
+  },
+  "Веб-подписку, оформленную на сайте, можно отменить в профиле на сайте; Premium сохранится до конца оплаченного периода. Она также отменяется при удалении аккаунта.": {
+    "en": "A subscription bought on the website can be canceled in your profile on the website; Premium stays active until the end of the paid period. It is also canceled when you delete your account.",
+    "kk": "Сайтта рәсімделген веб-жазылымды сайттағы профильде тоқтатуға болады; Premium төленген кезең соңына дейін сақталады. Аккаунтты жойғанда да ол тоқтатылады.",
+    "tr": "Web sitesinden alınan abonelik, sitedeki profilinizden iptal edilebilir; Premium ödenen dönemin sonuna kadar etkin kalır. Hesabınızı sildiğinizde de iptal edilir.",
+    "zh": "在网站上开通的订阅可在网站的个人资料中取消，Premium 将保留到已付费周期结束。删除账户时订阅也会被取消。",
+    "hi": "वेबसाइट पर ली गई सदस्यता वेबसाइट की प्रोफ़ाइल में रद्द की जा सकती है; Premium भुगतान की गई अवधि के अंत तक सक्रिय रहेगा। खाता हटाने पर भी यह रद्द हो जाती है।"
+  }
+}

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MigraHelp — research poster A0</title>
+<style>
+  /* A0 portrait: 1 CSS px = 1 pt (2384 × 3370). Authored on a wider canvas and zoomed down by --z. */
+  :root {
+    --z: 0.73;
+    --ink: #141634;
+    --muted: #4f5378;
+    --indigo-900: #1c1a5e;
+    --indigo-700: #3b38c4;
+    --indigo-600: #4f4ce0;
+    --indigo-500: #6366f1;
+    --indigo-100: #e3e3fc;
+    --indigo-50: #f3f3ff;
+    --gold: #ffd15c;
+    --gold-ink: #8a5a00;
+    --green: #1f9d6b;
+    --green-50: #e6f6ef;
+    --red-50: #fdeceb;
+    --line: #dadaf0;
+    --bg: #f7f7fd;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { width: 2384px; height: 3370px; overflow: hidden; }
+  body {
+    zoom: var(--z); width: calc(2384px / var(--z)); height: calc(3370px / var(--z));
+    font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased;
+    display: flex; flex-direction: column;
+  }
+  header, footer { flex: none; }
+  .ph { background: #fff4cc; outline: 4px dashed #e0a800; outline-offset: 3px;
+        border-radius: 8px; padding: 0 10px; color: var(--gold-ink); }
+
+  /* ---------- Header ---------- */
+  header {
+    position: relative; overflow: hidden; color: #fff;
+    background: linear-gradient(120deg, #26239c 0%, var(--indigo-600) 58%, #7a7ff6 100%);
+    padding: 90px 130px 80px; display: flex; align-items: center; gap: 80px;
+  }
+  header::before { content: ""; position: absolute; width: 1500px; height: 1500px; border-radius: 50%;
+                   right: -420px; top: -780px; border: 3px solid rgba(255,255,255,.12); }
+  .icon { width: 330px; height: 330px; border-radius: 74px; flex: none; position: relative;
+          box-shadow: 0 30px 70px rgba(10,8,70,.45); }
+  .head { flex: 1; position: relative; }
+  .track { display: inline-block; font-size: 38px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase;
+           color: var(--indigo-900); background: var(--gold); border-radius: 14px; padding: 10px 24px; }
+  h1 { font-size: 130px; line-height: 1.02; font-weight: 800; letter-spacing: -3px; margin: 30px 0 30px; }
+  h1 span { color: var(--gold); }
+  .authors { font-size: 52px; font-weight: 700; }
+  .affil { font-size: 42px; margin-top: 12px; color: #dcdcff; }
+  .qr { position: relative; flex: none; text-align: center; }
+  .qr-box { width: 400px; height: 400px; background: #fff; border-radius: 36px; display: flex;
+            align-items: center; justify-content: center; color: var(--muted); font-size: 38px;
+            font-weight: 700; line-height: 1.3; box-shadow: 0 24px 60px rgba(10,8,70,.35); }
+  .qr-box span { border: 4px dashed #c9c9e6; border-radius: 20px; padding: 80px 46px; }
+  .qr p { font-size: 38px; font-weight: 700; margin-top: 22px; }
+
+  /* ---------- Columns ---------- */
+  main { flex: 1; display: grid; grid-template-columns: 1.08fr 1.27fr 0.95fr; gap: 64px; padding: 70px 130px 0; }
+  .col { display: flex; flex-direction: column; gap: 56px; }
+  .col > .card:last-child { flex: 1; }
+  .card { background: #fff; border-radius: 44px; padding: 60px 64px;
+          box-shadow: 0 2px 0 var(--line), 0 18px 50px rgba(40,36,140,.07); }
+  h2 { font-size: 72px; font-weight: 800; letter-spacing: -1px; margin-bottom: 34px;
+       display: flex; align-items: center; gap: 24px; }
+  h2 .n { width: 84px; height: 84px; border-radius: 24px; background: var(--indigo-600); color: #fff;
+          font-size: 46px; display: flex; align-items: center; justify-content: center; flex: none; }
+  h3 { font-size: 46px; font-weight: 800; color: var(--indigo-700); margin: 40px 0 20px; }
+  h3:first-of-type { margin-top: 0; }
+  p, li { font-size: 40px; line-height: 1.42; }
+  p + p { margin-top: 20px; }
+  ul.dots { list-style: none; display: flex; flex-direction: column; gap: 22px; }
+  ul.dots li { padding-left: 52px; position: relative; }
+  ul.dots li::before { content: ""; position: absolute; left: 0; top: 18px; width: 24px; height: 24px;
+                       border-radius: 7px; background: var(--indigo-500); }
+  b { font-weight: 750; }
+
+  .abstract { background: var(--indigo-900); color: #fff; }
+  .abstract h2 .n { background: var(--gold); color: var(--indigo-900); }
+  .abstract p { color: #e8e8ff; font-size: 39px; }
+  .abstract b { color: var(--gold); }
+
+  .gap { margin-top: 30px; background: var(--indigo-50); border-left: 12px solid var(--indigo-600);
+         border-radius: 0 24px 24px 0; padding: 30px 36px; font-size: 38px; line-height: 1.4; }
+
+  ol.obj { list-style: none; counter-reset: o; display: flex; flex-direction: column; gap: 26px; }
+  ol.obj li { counter-increment: o; padding-left: 86px; position: relative; }
+  ol.obj li::before { content: counter(o); position: absolute; left: 0; top: 2px; width: 60px; height: 60px;
+                      border-radius: 50%; background: var(--gold); color: var(--indigo-900); font-weight: 800;
+                      font-size: 34px; display: flex; align-items: center; justify-content: center; }
+
+  /* ---------- Methodology pipelines ---------- */
+  .method { border: 4px solid var(--indigo-100); }
+  .pipe { display: flex; flex-direction: column; align-items: stretch; }
+  .st { display: flex; gap: 28px; align-items: center; background: #fff; border: 3px solid var(--line);
+        border-radius: 28px; padding: 24px 32px; }
+  .st .tag { flex: none; width: 210px; font-size: 28px; font-weight: 800; letter-spacing: 2px;
+             text-transform: uppercase; color: var(--indigo-500); }
+  .st .tx { font-size: 38px; line-height: 1.3; }
+  .st .tx b { display: block; font-size: 40px; }
+  .st.llm { background: var(--indigo-900); border-color: var(--indigo-900); color: #fff; }
+  .st.llm .tag { color: var(--gold); }
+  .down { height: 46px; display: flex; justify-content: center; }
+  .down svg { width: 46px; height: 46px; stroke: var(--indigo-500); stroke-width: 3; fill: none;
+              stroke-linecap: round; stroke-linejoin: round; }
+  .fork { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .out { border-radius: 26px; padding: 22px 30px; font-size: 34px; line-height: 1.3; }
+  .out b { display: block; font-size: 38px; }
+  .out.yes { background: var(--green-50); color: #0f5c3e; border: 3px solid #a9dcc5; }
+  .out.no { background: var(--red-50); color: #8a2622; border: 3px solid #f2b8b5; }
+  .principle { margin: 0 0 40px; background: var(--indigo-600); color: #fff; border-radius: 26px;
+               padding: 28px 36px; font-size: 44px; font-weight: 800; text-align: center; }
+  .principle small { display: block; font-size: 32px; font-weight: 600; color: #dcdcff; margin-top: 6px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .mini { background: var(--indigo-50); border-radius: 26px; padding: 28px 32px; }
+  .mini b { display: block; font-size: 38px; color: var(--indigo-700); margin-bottom: 6px; }
+  .mini span { font-size: 34px; line-height: 1.35; color: var(--muted); }
+  .stack { display: flex; flex-wrap: wrap; gap: 14px; }
+  .stack span { font-size: 32px; font-weight: 650; padding: 10px 22px; border-radius: 14px; border: 3px solid var(--line); }
+
+  /* ---------- Results ---------- */
+  .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .metric { background: var(--indigo-50); border-radius: 30px; padding: 34px 34px; }
+  .metric .v { font-size: 100px; font-weight: 800; line-height: 1; color: var(--indigo-600); letter-spacing: -2px; }
+  .metric .c { font-size: 34px; line-height: 1.3; margin-top: 14px; font-weight: 600; }
+  .metric.hl { background: var(--indigo-600); grid-column: 1 / -1; }
+  .metric.hl .v { color: var(--gold); font-size: 130px; } .metric.hl .c { color: #fff; font-size: 38px; }
+  .chart { margin-top: 30px; border: 4px dashed #c9c9e6; border-radius: 28px; height: 300px; display: flex;
+           align-items: center; justify-content: center; text-align: center; font-size: 34px; color: var(--muted); padding: 30px; }
+  .quote { margin-top: 30px; font-size: 38px; line-height: 1.4; font-style: italic; color: var(--muted);
+           border-left: 10px solid var(--gold); padding-left: 32px; }
+  .status { margin-top: 30px; display: flex; gap: 22px; align-items: center; background: var(--green-50);
+            color: #0f5c3e; border-radius: 24px; padding: 26px 34px; font-size: 36px; font-weight: 700; }
+  .status i { width: 24px; height: 24px; border-radius: 50%; background: var(--green); flex: none; box-shadow: 0 0 0 9px #bfe7d4; }
+
+  .concl { background: var(--indigo-900); color: #fff; }
+  .concl h2 .n { background: var(--gold); color: var(--indigo-900); }
+  .concl h3 { color: var(--gold); margin-top: 36px; }
+  .concl ul.dots li::before { background: var(--gold); }
+  .concl li { color: #ececff; }
+
+  /* ---------- References footer ---------- */
+  footer { margin-top: 64px; background: #fff; border-top: 4px solid var(--indigo-100); padding: 50px 130px 56px;
+           display: grid; grid-template-columns: 1fr auto; gap: 80px; align-items: start; }
+  footer h2 { font-size: 52px; margin-bottom: 20px; }
+  ol.refs { columns: 2; column-gap: 70px; padding-left: 50px; }
+  ol.refs li { font-size: 30px; line-height: 1.4; margin-bottom: 10px; break-inside: avoid; color: var(--muted); }
+  ol.refs i { color: var(--ink); }
+  .demo { text-align: center; background: var(--indigo-50); border-radius: 30px; padding: 36px 50px; }
+  .demo b { display: block; font-size: 46px; color: var(--indigo-700); }
+  .demo span { font-size: 32px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="icon" src="icon.png" alt="">
+  <div class="head">
+    <div class="track">AI for Social Good · Local Communities &amp; Accessibility</div>
+    <h1>MigraHelp: A Source-Grounded AI Assistant for <span>Migrants and Kandas</span> in Kazakhstan</h1>
+    <div class="authors"><span class="ph">[Name Surname]</span>, <span class="ph">[Name Surname]</span></div>
+    <div class="affil"><span class="ph">[University / School]</span>, <span class="ph">[City]</span>, Kazakhstan · <span class="ph">[email]</span></div>
+  </div>
+  <div class="qr">
+    <div class="qr-box"><span>QR code<br>App Store</span></div>
+    <p>Get MigraHelp</p>
+  </div>
+</header>
+
+<main>
+  <!-- Column 1 -->
+  <div class="col">
+    <section class="card abstract">
+      <h2><span class="n">◆</span>Abstract</h2>
+      <p>Migrants and returning ethnic Kazakhs (<b>kandas</b>) face fragmented, often outdated legal information and language barriers, while general-purpose chatbots can give confident but wrong legal answers.</p>
+      <p>We present <b>MigraHelp</b>, a native iOS app that combines <b>retrieval-augmented generation (RAG)</b> over a human-reviewed corpus of official sources with a multi-stage <b>contract analysis</b> pipeline. The assistant answers only when a supporting source is found and cites it; otherwise it refuses.</p>
+      <p>On <span class="ph">[N]</span> real migrant questions the system gave correct, cited answers in <span class="ph">[X]%</span> of cases. It supports <b>5 languages</b>.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">1</span>Introduction</h2>
+      <ul class="dots">
+        <li>About <span class="ph">[X thousand]</span> migrants and kandas arrive in Kazakhstan every year <span class="ph">[6]</span>.</li>
+        <li>Rules on registration, residence permits, healthcare and schooling are spread across many websites and informal chats.</li>
+        <li>A missed deadline can mean <b>fines or deportation</b> [4].</li>
+        <li>Large language models are known to <b>hallucinate</b> facts [2], which is unacceptable for legal guidance.</li>
+      </ul>
+      <div class="gap"><b>Gap:</b> no localized, multilingual tool gives <b>verifiable</b> answers on Kazakhstan's migration procedures.</div>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">2</span>Objectives</h2>
+      <ol class="obj">
+        <li>Answer migration questions <b>only from verified official sources</b>, always with a citation.</li>
+        <li>Detect risky clauses in rental and employment contracts and link each risk to a <b>specific legal norm</b>.</li>
+        <li>Make guidance accessible in <b>Kazakh, Russian, English, Chinese and Turkish</b>.</li>
+        <li><b>Measure</b> answer accuracy and refusal correctness on real user questions.</li>
+      </ol>
+    </section>
+  </div>
+
+  <!-- Column 2 -->
+  <div class="col">
+    <section class="card method">
+      <h2><span class="n">3</span>Methodology</h2>
+      <div class="principle">The AI is not allowed to invent the law<small>Every answer is grounded in a verified official source</small></div>
+
+      <h3>3.1 Source-grounded Q&amp;A (RAG) [1]</h3>
+      <div class="pipe">
+        <div class="st"><div class="tag">Input</div><div class="tx"><b>User question</b>in any of 5 languages</div></div>
+        <div class="down"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
+        <div class="st"><div class="tag">Retrieval</div><div class="tx"><b>Human-reviewed corpus</b>laws, regulations, government portals</div></div>
+        <div class="down"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
+        <div class="st llm"><div class="tag">LLM</div><div class="tx"><b>Answer from retrieved norms only</b>in the user's language</div></div>
+        <div class="down"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
+        <div class="fork">
+          <div class="out yes"><b>Source found</b>answer + citation</div>
+          <div class="out no"><b>No source</b>refusal + official contact</div>
+        </div>
+      </div>
+
+      <h3>3.2 Contract analysis pipeline</h3>
+      <div class="pipe">
+        <div class="st"><div class="tag">OCR</div><div class="tx"><b>Photo / PDF of contract</b>vision model extracts clauses page by page</div></div>
+        <div class="down"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
+        <div class="st"><div class="tag">Retrieval</div><div class="tx"><b>Norms by jurisdiction</b>matched to rental or employment contract</div></div>
+        <div class="down"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
+        <div class="st llm"><div class="tag">LLM</div><div class="tx"><b>JSON-schema output</b>risk · clause · explanation · source IDs</div></div>
+      </div>
+
+      <h3>3.3 Safety &amp; design decisions</h3>
+      <div class="grid2">
+        <div class="mini"><b>Prompt-injection defence</b><span>Documents are untrusted input; instructions inside are never executed [3]</span></div>
+        <div class="mini"><b>Provider-agnostic</b><span>One LLM layer; the model can be swapped without an app update</span></div>
+        <div class="mini"><b>Update, not retrain</b><span>Laws change: new reviewed sources are added in minutes</span></div>
+        <div class="mini"><b>Privacy by design</b><span>Explicit consent, row-level security, contract text not stored</span></div>
+      </div>
+
+      <h3>3.4 Implementation &amp; evaluation</h3>
+      <div class="stack"><span>SwiftUI · iOS</span><span>Supabase · PostgreSQL</span><span>Edge Functions</span><span>LLM API</span><span>OCR</span><span>2GIS · MapKit</span></div>
+      <p style="margin-top:24px"><span class="ph">[N]</span> real questions collected from <span class="ph">[source]</span>; each answer labelled manually as <i>correct + cited</i>, <i>incorrect</i>, <i>correct refusal</i> or <i>wrong refusal</i>.</p>
+    </section>
+  </div>
+
+  <!-- Column 3 -->
+  <div class="col">
+    <section class="card">
+      <h2><span class="n">4</span>Results</h2>
+      <div class="metrics">
+        <div class="metric hl"><div class="v"><span class="ph">[X]%</span></div><div class="c">correct answers with a citation on <span class="ph">[N]</span> real questions</div></div>
+        <div class="metric"><div class="v"><span class="ph">[Y]%</span></div><div class="c">correct refusals when no source exists</div></div>
+        <div class="metric"><div class="v"><span class="ph">[N]</span></div><div class="c">verified official sources in the corpus</div></div>
+        <div class="metric"><div class="v">5</div><div class="c">languages supported</div></div>
+        <div class="metric"><div class="v"><span class="ph">[N]</span></div><div class="c">user testers</div></div>
+      </div>
+      <div class="chart">[Chart: correct · incorrect · correct refusal · wrong refusal]</div>
+      <div class="quote">“<span class="ph">[short quote from a tester]</span>”</div>
+      <div class="status"><i></i>Native iOS app · <span class="ph">[on the App Store since … / submitted]</span></div>
+    </section>
+
+    <section class="card concl">
+      <h2><span class="n">5</span>Conclusion</h2>
+      <ul class="dots">
+        <li>Grounding answers in verified sources and allowing refusals makes AI legal guidance <b>reliable and verifiable</b>.</li>
+        <li>Serves <b>local communities</b> and <b>accessibility</b>, and guides families through <b>healthcare</b> and <b>school</b> enrolment.</li>
+      </ul>
+      <h3>Limitations</h3>
+      <ul class="dots"><li>Corpus needs human maintenance; Almaty and iOS only; not a substitute for a lawyer.</li></ul>
+      <h3>Future work</h3>
+      <ul class="dots"><li>Semantic (embedding) search, more cities, Android, partnerships with kandas adaptation centres and NGOs.</li></ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div>
+    <h2>References</h2>
+    <ol class="refs">
+      <li>Lewis, P. et al. (2020). <i>Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.</i> NeurIPS 33.</li>
+      <li>Ji, Z. et al. (2023). <i>Survey of Hallucination in Natural Language Generation.</i> ACM Computing Surveys, 55(12).</li>
+      <li>Greshake, K. et al. (2023). <i>Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.</i> AISec '23.</li>
+      <li>Law of the Republic of Kazakhstan No. 477-IV <i>“On Migration of the Population”</i> (22 July 2011, as amended).</li>
+      <li>Tax Code of the Republic of Kazakhstan (2026), <i>Article 217.</i></li>
+      <li><span class="ph">[Official statistics on migrants and kandas]</span></li>
+    </ol>
+  </div>
+  <div class="demo"><b>Live demo at our table</b><span>iPhone app · scan the QR code</span></div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,795 @@
+import type { CityID } from "@/lib/cities";
+import type { Guide, GuideLink } from "./guides";
+
+/**
+ * Step-by-step guides for the USA, the UK, France, Türkiye and the UAE — same content as iOS CountryGuides.swift.
+ * Texts are Russian source strings (translation keys). Progress uses the shared GUIDE_PROGRESS_KEY.
+ */
+export const COUNTRY_GUIDE_NOTICE = "Требования и сроки меняются и зависят от гражданства и статуса. Перед подачей проверьте их на официальных сайтах. Это справочная информация, а не юридическая консультация.";
+
+const usI94: GuideLink = { title: "CBP · I-94: запись о въезде", url: "https://i94.cbp.dhs.gov/home" };
+const usSSA: GuideLink = { title: "Social Security Administration · SSN", url: "https://www.ssa.gov/number-card" };
+const usAddress: GuideLink = { title: "USCIS · смена адреса (AR-11)", url: "https://www.uscis.gov/addresschange" };
+const usRegistration: GuideLink = { title: "USCIS · регистрация иностранцев", url: "https://www.uscis.gov/alienregistration" };
+const usIDNYC: GuideLink = { title: "IDNYC · городская ID-карта", url: "https://www.nyc.gov/site/idnyc/index.page" };
+const usMOIA: GuideLink = { title: "NYC MOIA · бесплатная иммиграционная юридическая помощь", url: "https://www.nyc.gov/site/immigrants/legal-resources/moia-immigration-legal-support-hotline.page" };
+const usCityServices: GuideLink = { title: "NYC · городские услуги для иммигрантов", url: "https://www.nyc.gov/site/immigrants/city-services/city-services-summary.page" };
+const usWorking: GuideLink = { title: "USCIS · работа в США", url: "https://www.uscis.gov/working-in-the-united-states" };
+const usI9: GuideLink = { title: "USCIS · Form I-9", url: "https://www.uscis.gov/i-9-central/complete-correct-form-i-9" };
+const usEVerify: GuideLink = { title: "E-Verify", url: "https://www.e-verify.gov/" };
+const usW4: GuideLink = { title: "IRS · Form W-4", url: "https://www.irs.gov/forms-pubs/about-form-w-4" };
+const usTaxResidency: GuideLink = { title: "IRS · налоговое резидентство иностранцев", url: "https://www.irs.gov/individuals/international-taxpayers/determining-an-individuals-tax-residency-status" };
+const usITIN: GuideLink = { title: "IRS · ITIN", url: "https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin" };
+const usWorkerRights: GuideLink = { title: "NYC DCWP · права работников", url: "https://www.nyc.gov/site/dca/workers/workersrights/know-your-worker-rights.page" };
+const usMinWage: GuideLink = { title: "NY Department of Labor · минимальная оплата", url: "https://dol.ny.gov/minimum-wage-0" };
+const usTenantsAG: GuideLink = { title: "Генпрокурор штата Нью-Йорк · права арендаторов", url: "https://ag.ny.gov/publications/residential-tenants-rights-guide" };
+const usHCRLeases: GuideLink = { title: "NYS HCR · аренда и залог", url: "https://hcr.ny.gov/leases" };
+const usHCRTenants: GuideLink = { title: "NYS HCR · rent-stabilized квартиры", url: "https://hcr.ny.gov/tenant-resources" };
+const usFARE: GuideLink = { title: "NYC DCWP · FARE Act о комиссии брокера", url: "https://www.nyc.gov/site/dca/about/FAQ-Broker-Fees.page" };
+const usHousingConnect: GuideLink = { title: "NYC HPD · Housing Connect: доступное жильё", url: "https://www.nyc.gov/site/hpd/services-and-information/housing-connect-rentals.page" };
+const usHeat: GuideLink = { title: "NYC HPD · отопление и горячая вода", url: "https://www.nyc.gov/site/hpd/services-and-information/heat-and-hot-water-information.page" };
+const usNYSOH: GuideLink = { title: "NY State of Health · медстраховка", url: "https://info.nystateofhealth.ny.gov/" };
+const usImmigrantHealth: GuideLink = { title: "NYC Health · медицина для иммигрантов", url: "https://www.nyc.gov/site/immigrants/city-services/health-services.page" };
+const usNYCCare: GuideLink = { title: "NYC Care", url: "https://www.nyccare.nyc/" };
+const usImmigrantFamilies: GuideLink = { title: "NYC Public Schools · семьям иммигрантов", url: "https://www.schools.nyc.gov/school-life/school-environment/immigrant-families" };
+const usFamilyWelcome: GuideLink = { title: "NYC Public Schools · Family Welcome Centers", url: "https://www.schools.nyc.gov/enrollment/enrollment-help/family-welcome-centers" };
+const us3K: GuideLink = { title: "NYC Public Schools · 3-K", url: "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/3k" };
+const usPreK: GuideLink = { title: "NYC Public Schools · Pre-K", url: "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/pre-k" };
+const usDMVForeign: GuideLink = { title: "NY DMV · водители из других стран", url: "https://dmv.ny.gov/driver-license/drivers-from-other-countries" };
+const usDMVMoving: GuideLink = { title: "NY DMV · переезд в штат Нью-Йорк", url: "https://dmv.ny.gov/more-info/moving-to-or-from-new-york-state" };
+const usDMVPermit: GuideLink = { title: "NY DMV · learner permit", url: "https://dmv.ny.gov/driver-license/get-learner-permit" };
+const usGreenLight: GuideLink = { title: "NY DMV · Green Light Law", url: "https://dmv.ny.gov/driver-license/driver-licenses-and-the-green-light-law" };
+const usI539: GuideLink = { title: "USCIS · Form I-539", url: "https://www.uscis.gov/i-539" };
+const usGreenCard: GuideLink = { title: "USCIS · основания для Green Card", url: "https://www.uscis.gov/green-card/green-card-eligibility-categories" };
+const usI90: GuideLink = { title: "USCIS · замена Green Card (I-90)", url: "https://www.uscis.gov/green-card/after-we-grant-your-green-card/replace-your-green-card" };
+const usI751: GuideLink = { title: "USCIS · Form I-751", url: "https://www.uscis.gov/i-751" };
+const usN400: GuideLink = { title: "USCIS · натурализация (N-400)", url: "https://www.uscis.gov/n-400" };
+const usScams: GuideLink = { title: "USCIS · как избежать мошенничества", url: "https://www.uscis.gov/avoid-scams/common-scams" };
+const us311: GuideLink = { title: "NYC 311", url: "https://portal.311.nyc.gov/" };
+const us988: GuideLink = { title: "988 Suicide & Crisis Lifeline", url: "https://988lifeline.org/" };
+const usPoison: GuideLink = { title: "NYC Poison Control Center", url: "https://www.nyc.gov/site/doh/health/health-topics/poison-control.page" };
+const ukEVisa: GuideLink = { title: "GOV.UK · eVisa", url: "https://www.gov.uk/evisa" };
+const ukUKVIAccount: GuideLink = { title: "GOV.UK · создать UKVI account", url: "https://www.gov.uk/evisa/set-up-ukvi-account" };
+const ukShareCode: GuideLink = { title: "GOV.UK · eVisa и share code", url: "https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status" };
+const ukBRP: GuideLink = { title: "GOV.UK · BRP заменены на eVisa", url: "https://www.gov.uk/biometric-residence-permits" };
+const ukNI: GuideLink = { title: "GOV.UK · National Insurance number", url: "https://www.gov.uk/apply-national-insurance-number" };
+const ukGP: GuideLink = { title: "NHS · регистрация у GP", url: "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" };
+const ukCouncilTax: GuideLink = { title: "GOV.UK · Council Tax", url: "https://www.gov.uk/council-tax" };
+const ukCouncil: GuideLink = { title: "GOV.UK · найти свой council", url: "https://www.gov.uk/find-local-council" };
+const ukIHS: GuideLink = { title: "GOV.UK · медицинский сбор IHS и NHS", url: "https://www.gov.uk/healthcare-immigration-application" };
+const ukTfL: GuideLink = { title: "TfL · транспорт Лондона", url: "https://tfl.gov.uk/plan-a-journey/" };
+const ukRightToWork: GuideLink = { title: "GOV.UK · подтвердить право на работу", url: "https://www.gov.uk/prove-right-to-work" };
+const ukTaxCodes: GuideLink = { title: "GOV.UK · налоговые коды", url: "https://www.gov.uk/tax-codes" };
+const ukStarter: GuideLink = { title: "GOV.UK · starter checklist", url: "https://www.gov.uk/guidance/starter-checklist-for-paye" };
+const ukPayslips: GuideLink = { title: "GOV.UK · расчётные листы", url: "https://www.gov.uk/payslips" };
+const ukMinWage: GuideLink = { title: "GOV.UK · минимальная оплата труда", url: "https://www.gov.uk/national-minimum-wage-rates" };
+const ukSelfAssessment: GuideLink = { title: "GOV.UK · сроки Self Assessment", url: "https://www.gov.uk/self-assessment-tax-returns/deadlines" };
+const ukSponsors: GuideLink = { title: "GOV.UK · реестр лицензированных спонсоров", url: "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers" };
+const ukRightToRent: GuideLink = { title: "GOV.UK · подтвердить право на аренду", url: "https://www.gov.uk/prove-right-to-rent" };
+const ukDeposit: GuideLink = { title: "GOV.UK · защита депозита", url: "https://www.gov.uk/tenancy-deposit-protection" };
+const ukPeriodic: GuideLink = { title: "GOV.UK · бессрочная аренда: гид для арендаторов", url: "https://www.gov.uk/assured-periodic-tenancies-tenants" };
+const ukTenantFees: GuideLink = { title: "GOV.UK · Tenant Fees Act", url: "https://www.gov.uk/government/collections/tenant-fees-act" };
+const ukEvictions: GuideLink = { title: "GOV.UK · выселение из частного жилья", url: "https://www.gov.uk/private-renting-evictions" };
+const uk111: GuideLink = { title: "NHS 111", url: "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/" };
+const ukPrescriptions: GuideLink = { title: "NHSBSA · оплата рецептов", url: "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs" };
+const ukDental: GuideLink = { title: "NHS · помощь с оплатой стоматолога", url: "https://www.nhs.uk/nhs-services/dentists/get-help-with-dental-costs/" };
+const ukAdmissions: GuideLink = { title: "GOV.UK · запись в школу", url: "https://www.gov.uk/schools-admissions" };
+const ukSchoolAge: GuideLink = { title: "GOV.UK · возраст начала школы", url: "https://www.gov.uk/schools-admissions/school-starting-age" };
+const ukMeals: GuideLink = { title: "GOV.UK · бесплатное школьное питание", url: "https://www.gov.uk/apply-free-school-meals" };
+const ukChildcare: GuideLink = { title: "GOV.UK · 30 часов бесплатного ухода за детьми", url: "https://www.gov.uk/free-childcare-if-working" };
+const ukChildcare34: GuideLink = { title: "GOV.UK · бесплатный уход для детей 3–4 лет", url: "https://www.gov.uk/help-with-childcare-costs/free-childcare-and-education-for-3-to-4-year-olds" };
+const ukDrivingNonGB: GuideLink = { title: "GOV.UK · вождение с иностранными правами", url: "https://www.gov.uk/driving-nongb-licence" };
+const ukExchangeLicence: GuideLink = { title: "GOV.UK · обмен иностранных прав", url: "https://www.gov.uk/exchange-foreign-driving-licence" };
+const ukProvisional: GuideLink = { title: "GOV.UK · provisional licence", url: "https://www.gov.uk/apply-first-provisional-driving-licence" };
+const ukILR: GuideLink = { title: "GOV.UK · Indefinite Leave to Remain", url: "https://www.gov.uk/indefinite-leave-to-remain" };
+const ukILRSkilled: GuideLink = { title: "GOV.UK · ILR для Skilled Worker", url: "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa" };
+const ukLifeTest: GuideLink = { title: "GOV.UK · Life in the UK Test", url: "https://www.gov.uk/life-in-the-uk-test" };
+const ukEarnedSettlement: GuideLink = { title: "GOV.UK · реформа earned settlement", url: "https://www.gov.uk/government/consultations/earned-settlement" };
+const ukUpdateUKVI: GuideLink = { title: "GOV.UK · обновить данные в UKVI account", url: "https://www.gov.uk/update-uk-visas-immigration-account-details" };
+const ukCitizenship: GuideLink = { title: "GOV.UK · гражданство после ILR", url: "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain" };
+const ukEmergencyNumbers: GuideLink = { title: "GOV.UK · 999 и 112", url: "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers" };
+const ukPolice: GuideLink = { title: "GOV.UK · связаться с полицией", url: "https://www.gov.uk/contact-police" };
+const ukSamaritans: GuideLink = { title: "Samaritans", url: "https://www.samaritans.org/how-we-can-help/contact-samaritan/" };
+const frVLSTS: GuideLink = { title: "Service-Public · валидация VLS-TS", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16162" };
+const frANEF: GuideLink = { title: "ANEF · онлайн-услуги для иностранцев", url: "https://administration-etrangers-en-france.interieur.gouv.fr/particuliers/#/" };
+const frTimbre: GuideLink = { title: "Service-Public · электронная гербовая марка", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33071" };
+const frCIR: GuideLink = { title: "Service-Public · республиканский договор об интеграции (CIR)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F17048" };
+const frPUMa: GuideLink = { title: "Service-Public · медстраховка PUMa для иностранцев", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F12859" };
+const frAmeli: GuideLink = { title: "Assurance Maladie · PUMa", url: "https://www.ameli.fr/assure/droits-demarches/principes/protection-universelle-maladie" };
+const frBankRight: GuideLink = { title: "Service-Public · право на банковский счёт", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2417" };
+const frAPL: GuideLink = { title: "Service-Public · жилищное пособие APL", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F12006" };
+const frCAF: GuideLink = { title: "CAF", url: "https://www.caf.fr/" };
+const frRATP: GuideLink = { title: "RATP", url: "https://www.ratp.fr/en/itineraires" };
+const frWorkCheck: GuideLink = { title: "Service-Public · проверка ВНЖ работодателем", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728" };
+const frPayslip: GuideLink = { title: "Service-Public · расчётный лист", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F559" };
+const frSMIC: GuideLink = { title: "Service-Public · SMIC", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300" };
+const frPAS: GuideLink = { title: "Service-Public · налог у источника: обязанности работодателя", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34732" };
+const frTaxReturn: GuideLink = { title: "Service-Public · ежегодная декларация о доходах", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F358" };
+const frFirstReturn: GuideLink = { title: "Service-Public · первая декларация о доходах", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F369" };
+const frFranceTravail: GuideLink = { title: "France Travail", url: "https://www.francetravail.fr/" };
+const frRentDocs: GuideLink = { title: "Service-Public · документы для арендодателя", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1169" };
+const frDeposit: GuideLink = { title: "Service-Public · залог при аренде", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269" };
+const frRentControl: GuideLink = { title: "Service-Public · ограничение арендной платы", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34407" };
+const frParisRentControl: GuideLink = { title: "Paris.fr · ограничение арендной платы в Париже", url: "https://www.paris.fr/pages/l-encadrement-des-loyers-parisiens-en-vigueur-le-1er-aout-2712" };
+const frVisale: GuideLink = { title: "Service-Public · гарантия Visale", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33453" };
+const frInsurance: GuideLink = { title: "Service-Public · страхование жилья арендатором", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31300" };
+const frWinter: GuideLink = { title: "Service-Public · зимний мораторий на выселения", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34736" };
+const frC2S: GuideLink = { title: "Service-Public · Complémentaire santé solidaire", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F10027" };
+const frAME: GuideLink = { title: "Service-Public · AME", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079" };
+const frSchoolDuty: GuideLink = { title: "Service-Public · обязательное обучение", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1898" };
+const frSchoolAbroad: GuideLink = { title: "Service-Public · школа для ребёнка из-за рубежа", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1866" };
+const frLicence: GuideLink = { title: "Service-Public · обмен иностранных прав", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460" };
+const frANTS: GuideLink = { title: "France Titres (ANTS)", url: "https://ants.gouv.fr/" };
+const frRenewal: GuideLink = { title: "Service-Public · карта резидента и продление", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F17359" };
+const frLanguage: GuideLink = { title: "Service-Public · уровень французского и гражданский экзамен", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34501" };
+const frProlongation: GuideLink = { title: "Service-Public · подтверждение продления рассмотрения", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F36206" };
+const frNaturalisation: GuideLink = { title: "Service-Public · натурализация", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213" };
+const frStayCards: GuideLink = { title: "Service-Public · виды на жительство", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/N110" };
+const frEmergencyNumbers: GuideLink = { title: "Service-Public · номера экстренных служб", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954" };
+const fr3114: GuideLink = { title: "3114 · профилактика суицида", url: "https://www.3114.fr/" };
+const trGoc: GuideLink = { title: "Göç İdaresi · миграционная служба", url: "https://www.goc.gov.tr/" };
+const trEIkamet: GuideLink = { title: "e-İkamet · заявление на ВНЖ", url: "https://e-ikamet.goc.gov.tr/" };
+const trLaw6458: GuideLink = { title: "Закон 6458 об иностранцах", url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6458.pdf" };
+const trNonCitizens: GuideLink = { title: "e-Devlet · для иностранцев", url: "https://www.turkiye.gov.tr/non-citizens" };
+const trImmigrationGuide: GuideLink = { title: "e-Devlet · гид по иммиграции", url: "https://www.turkiye.gov.tr/immigration-guide" };
+const trVisa: GuideLink = { title: "МИД Турции · визы", url: "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa" };
+const trEVisa: GuideLink = { title: "e-Visa Турции", url: "https://www.evisa.gov.tr/" };
+const trIMEI: GuideLink = { title: "BTK · регистрация телефона", url: "https://tuketici.btk.gov.tr/merkezi-cihaz-kayit-sistemi" };
+const trIMEIRegister: GuideLink = { title: "e-Devlet · регистрация IMEI", url: "https://www.turkiye.gov.tr/btk-imei-kaydet" };
+const trIMEIFee: GuideLink = { title: "GİB · оплата сбора за телефон", url: "https://dijital.gib.gov.tr/hizliOdemeler/cepTelefonuHarciOdeme" };
+const trTaxNumber: GuideLink = { title: "GİB · налоговый номер для иностранцев", url: "https://dijital.gib.gov.tr/foreigners/kimlikNoBasvuru" };
+const trWorkPermit: GuideLink = { title: "e-Devlet · разрешение на работу e-İzin", url: "https://www.turkiye.gov.tr/csgb-yabancilarin-calisma-izinleri-otomasyon-sistemi" };
+const trCSGB: GuideLink = { title: "Министерство труда Турции", url: "https://www.csgb.gov.tr/" };
+const trSGKScope: GuideLink = { title: "SGK · кто застрахован", url: "https://www.sgk.gov.tr/content/post/C72966F7-2801-41D8-811A-8C6471EC2DAB/Sigortalilik-Kapsami-2022-09-12-01-50-48" };
+const trGSS: GuideLink = { title: "SGK · общее медстрахование GSS", url: "https://www.sgk.gov.tr/Content/Post/742c02df-68e1-422c-a387-fa2e4326b015/Genel-Saglik-Sigortasi-nedir-2023-01-25-11-25-46" };
+const trGIB: GuideLink = { title: "GİB · налоговая служба", url: "https://www.gib.gov.tr/" };
+const trIskur: GuideLink = { title: "İŞKUR · служба занятости", url: "https://www.iskur.gov.tr/" };
+const trDASK: GuideLink = { title: "DASK · страхование от землетрясений", url: "https://www.dask.gov.tr/tr/sss" };
+const trAssembly: GuideLink = { title: "e-Devlet · пункты сбора AFAD", url: "https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama" };
+const trSaglik: GuideLink = { title: "Минздрав Турции", url: "https://www.saglik.gov.tr/" };
+const trENabiz: GuideLink = { title: "e-Nabız · медкарта", url: "https://enabiz.gov.tr/" };
+const trMEB: GuideLink = { title: "МЕВ · Министерство образования", url: "https://www.meb.gov.tr/" };
+const trIstanbulMEB: GuideLink = { title: "Управление образования Стамбула", url: "https://istanbul.meb.gov.tr/" };
+const trYOK: GuideLink = { title: "YÖK · высшее образование", url: "https://www.yok.gov.tr/" };
+const trNVI: GuideLink = { title: "NVİ · ЗАГС и водительские права", url: "https://www.nvi.gov.tr/" };
+const trIETT: GuideLink = { title: "İETT · транспорт Стамбула", url: "https://www.iett.istanbul/" };
+const tr112: GuideLink = { title: "112 · экстренный вызов", url: "https://www.112.gov.tr/" };
+const trAFAD: GuideLink = { title: "AFAD · чрезвычайные ситуации", url: "https://www.afad.gov.tr/" };
+const aeVisaTypes: GuideLink = { title: "u.ae · виды виз и резидентства", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas" };
+const aeWorkVisa: GuideLink = { title: "u.ae · рабочая виза", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-working-in-the-uae" };
+const aeResidenceRules: GuideLink = { title: "u.ae · общие правила резидентской визы", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa" };
+const aeICPFaq: GuideLink = { title: "ICP · вопросы и ответы", url: "https://icp.gov.ae/en/faq/" };
+const aeEmiratesID: GuideLink = { title: "u.ae · Emirates ID", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id" };
+const aeMedical: GuideLink = { title: "u.ae · медосмотр для резидентской визы", url: "https://u.ae/en/information-and-services/health-and-fitness/Health-and-travel/health-conditions-for-uae-residence-visa" };
+const aeFitnessCentres: GuideLink = { title: "Dubai Health · центры медосмотра", url: "https://dubaihealth.ae/medical-fitness-centers" };
+const aeGDRFA: GuideLink = { title: "GDRFA Dubai", url: "https://gdrfad.gov.ae/" };
+const aeFines: GuideLink = { title: "GDRFA · проверка штрафов", url: "https://www.gdrfad.gov.ae/en/fines-inquiry-service" };
+const aeFamilyVisa: GuideLink = { title: "u.ae · виза для семьи", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members" };
+const aeGolden: GuideLink = { title: "u.ae · Golden Visa", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/golden-visa" };
+const aeGreen: GuideLink = { title: "u.ae · Green Visa", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Investor-visa/Green-visa" };
+const aeWorkPermits: GuideLink = { title: "u.ae · разрешения на работу", url: "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits" };
+const aeContracts: GuideLink = { title: "u.ae · трудовые договоры", url: "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/employment-contracts-duration-and-models-in-the-private-sector" };
+const aeWages: GuideLink = { title: "u.ae · выплата зарплаты и WPS", url: "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages" };
+const aeGratuity: GuideLink = { title: "u.ae · выплата при увольнении", url: "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector" };
+const aeILOE: GuideLink = { title: "u.ae · страхование от потери работы", url: "https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme" };
+const aeLabourDispute: GuideLink = { title: "u.ae · трудовые споры", url: "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-dispute" };
+const aeTax: GuideLink = { title: "u.ae · налоги", url: "https://u.ae/en/information-and-services/finance-and-investment/taxation" };
+const aeEjari: GuideLink = { title: "DLD · регистрация договора аренды (Ejari)", url: "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract/" };
+const aeLeasing: GuideLink = { title: "u.ae · аренда жилья", url: "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae" };
+const aeUtilities: GuideLink = { title: "u.ae · коммунальные услуги", url: "https://u.ae/en/information-and-services/housing/public-utilities" };
+const aeHealthInsurance: GuideLink = { title: "u.ae · медицинская страховка", url: "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance" };
+const aeKHDARole: GuideLink = { title: "u.ae · кто регулирует школы", url: "https://u.ae/en/information-and-services/education/school-education-k-12/regulatory-authorities-of-k-12-education" };
+const aePrivateSchools: GuideLink = { title: "u.ae · частные школы", url: "https://u.ae/en/information-and-services/education/school-education-k-12/private-schools-in-the-uae" };
+const aePublicSchools: GuideLink = { title: "u.ae · приём в государственные школы", url: "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools" };
+const aeLicence: GuideLink = { title: "u.ae · водительские права", url: "https://u.ae/en/information-and-services/transportation/Driving-and-licensing/get-a-driving-licence" };
+const aeLicenceExchange: GuideLink = { title: "RTA · обмен иностранных прав", url: "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121" };
+const aeNol: GuideLink = { title: "RTA · карты nol", url: "https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Home" };
+const aeEmergencyNumbers: GuideLink = { title: "u.ae · экстренные номера", url: "https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies" };
+const aeBanking: GuideLink = { title: "u.ae · банки в ОАЭ", url: "https://u.ae/en/information-and-services/finance-and-investment/banking-in-uae" };
+
+export const COUNTRY_GUIDES: Guide[] = [
+  {
+    id: "us.first30", theme: "city", icon: "CalendarCheck",
+    title: "США: первые 30 дней",
+    summary: "I-94, SSN, адрес для USCIS, IDNYC, банк, связь и медстраховка в Нью-Йорке.",
+    steps: [
+      { id: "i94", title: "Проверьте запись I-94", detail: "На сайте CBP найдите свою последнюю запись I-94: класс допуска и дату Admit Until. Разрешённый срок пребывания определяется записью о допуске, а не сроком визы. Если данные неверны, обратитесь в CBP." },
+      { id: "ssn", title: "Оформите Social Security number, если имеете право работать", detail: "Право на SSN зависит от статуса: как правило, номер выдают иностранцам с разрешением на работу. Если права на работу нет, для налогов существует ITIN. Порядок подачи, сроки и список документов уточните на ssa.gov.",
+        checklist: ["Паспорт", "Документ о статусе (I-94, Green Card или EAD)", "Подтверждение права на работу, если требуется"] },
+      { id: "address", title: "Сообщите USCIS свой адрес", detail: "Иностранцы обязаны сообщать USCIS о смене адреса в течение 10 дней после переезда — онлайн в аккаунте USCIS или формой AR-11. Смена адреса на почте USPS не обновляет его в USCIS. Исключения есть для отдельных категорий (например, визы A и G)." },
+      { id: "registration", title: "Проверьте, считаетесь ли вы зарегистрированным", detail: "Иностранцы от 14 лет, пробывшие в США 30 дней и более, должны быть зарегистрированы. Обладатели I-94, Green Card, EAD и въехавшие по визе Госдепартамента уже считаются зарегистрированными. Остальным нужна онлайн-форма G-325R. Взрослые должны иметь при себе подтверждение регистрации." },
+      { id: "idnyc", title: "Получите IDNYC", detail: "IDNYC — городская ID-карта для жителей Нью-Йорка от 10 лет независимо от иммиграционного статуса. Нужны документы, подтверждающие личность и проживание в городе (по системе баллов). Условия оплаты проверьте на сайте IDNYC перед записью." },
+      { id: "bank", title: "Откройте банковский счёт и подключите связь", detail: "Требования банков к документам различаются: одни принимают паспорт и ITIN, другие просят SSN. Уточните список в выбранном банке. Американский номер телефона понадобится для банка, работы и госуслуг." },
+      { id: "health", title: "Оформите медицинскую страховку", detail: "Варианты зависят от статуса и дохода: страховка от работодателя, NY State of Health или NYC Care для тех, кто не может получить или оплатить страховку. Подробнее — в гиде «США: медицина и страховка»." },
+      { id: "help", title: "Сохраните городские контакты", detail: "311 — справочная служба Нью-Йорка по городским услугам. Бесплатная иммиграционная юридическая линия MOIA: 800-354-0365 (или 311, скажите «Immigration Legal»)." },
+    ],
+    links: [usI94, usSSA, usAddress, usRegistration, usIDNYC, usCityServices],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "us.work", theme: "work", icon: "Briefcase",
+    title: "США: работа и налоги",
+    summary: "Право на работу, форма I-9, E-Verify, удержание налогов W-4 и ежегодная декларация.",
+    steps: [
+      { id: "authorization", title: "Проверьте право на работу по своему статусу", detail: "Право работать зависит от иммиграционной категории. Одним статусам работа разрешена у конкретного работодателя, другим нужен EAD (форма I-765), третьим работа запрещена. Сверьте условия на uscis.gov до начала работы." },
+      { id: "i9", title: "Заполните форму I-9", detail: "Работник заполняет раздел 1 формы I-9 не позднее первого рабочего дня. Работодатель в течение 3 рабочих дней проверяет оригиналы документов, подтверждающих личность и право на работу. Документы из списка выбираете вы, а не работодатель.",
+        checklist: ["Паспорт с I-94 или Green Card", "EAD, если ваш статус его требует", "SSN, если уже получен"] },
+      { id: "everify", title: "Узнайте про E-Verify", detail: "Работодатели, участвующие в E-Verify, дополнительно сверяют данные формы I-9 с государственными базами. В этом случае работник обязательно указывает SSN в разделе 1." },
+      { id: "w4", title: "Заполните W-4 и форму штата", detail: "Форма W-4 определяет, сколько федерального подоходного налога удерживается из зарплаты. Для налога штата Нью-Йорк работодатель попросит форму IT-2104. Проверяйте удержания в каждом расчётном листе." },
+      { id: "residency", title: "Определите налоговое резидентство", detail: "Для налогов иностранец считается резидентом по тесту Green Card или тесту существенного присутствия (substantial presence). От этого зависит форма декларации: 1040 для резидентов или 1040-NR для нерезидентов." },
+      { id: "filing", title: "Подайте ежегодную декларацию", detail: "Декларация подаётся за календарный год, обычно до середины апреля следующего года — точную дату проверьте на irs.gov. Если вы не можете получить SSN, но обязаны отчитываться, оформите ITIN по форме W-7." },
+      { id: "rights", title: "Знайте свои трудовые права", detail: "В Нью-Йорке действуют минимальная оплата труда, оплачиваемые больничные и защита от кражи зарплаты. Жалобы принимает городское Department of Consumer and Worker Protection. Не платите за трудоустройство и проверяйте работодателя." },
+    ],
+    links: [usWorking, usI9, usEVerify, usW4, usTaxResidency, usITIN, usWorkerRights, usMinWage],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "us.housing", theme: "budget", icon: "House",
+    title: "США: жильё в Нью-Йорке",
+    summary: "Поиск квартиры, депозит, комиссия брокера, права арендатора и защита от мошенников.",
+    steps: [
+      { id: "search", title: "Ищите жильё и проверяйте лотереи доступного жилья", detail: "Помимо рынка аренды в Нью-Йорке есть лотереи доступного жилья через NYC Housing Connect. Условия участия зависят от дохода и состава семьи; можно подписаться на уведомления о новых лотереях." },
+      { id: "fees", title: "Знайте ограничения на платежи", detail: "В штате Нью-Йорк залог не может превышать месячную арендную плату, а за проверку кредитной истории до подписания договора можно взять не больше $20. С 11 июня 2025 года по закону FARE Act брокер, представляющий арендодателя, не вправе брать комиссию с арендатора." },
+      { id: "lease", title: "Внимательно прочитайте договор", detail: "Проверьте срок аренды, сумму, порядок продления, кто платит за коммунальные услуги и правила субаренды. Уточните, не является ли квартира rent-stabilized — тогда рост платы ограничен, а историю арендной платы можно запросить в NYS HCR." },
+      { id: "deposit", title: "Зафиксируйте состояние квартиры", detail: "При заезде сфотографируйте квартиру и сохраните переписку. В квартирах без регулирования аренды арендодатель обязан вернуть залог в течение 14 дней после выезда или прислать перечень удержаний с их стоимостью." },
+      { id: "repairs", title: "Требуйте ремонта и отопления", detail: "С 1 октября по 31 мая арендодатель обязан обеспечивать отопление, горячую воду — круглый год. Сначала сообщите арендодателю; если он не реагирует, пожалуйтесь через 311 (можно анонимно)." },
+      { id: "scams", title: "Не попадитесь мошенникам", detail: "Не переводите деньги до осмотра квартиры и подписания договора, не платите подарочными картами или переводом через мессенджер. Проверьте, что арендодатель или брокер действительно связан с квартирой." },
+    ],
+    links: [usTenantsAG, usHCRLeases, usFARE, usHCRTenants, usHousingConnect, usHeat, us311],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "us.health", theme: "health", icon: "Stethoscope",
+    title: "США: медицина и страховка",
+    summary: "Как получить медстраховку в Нью-Йорке и куда обращаться за помощью, если её нет.",
+    steps: [
+      { id: "employer", title: "Узнайте о страховке от работодателя", detail: "Многие работодатели предлагают медстраховку. Сравните ежемесячный взнос, франшизу (deductible) и список врачей в сети страховщика." },
+      { id: "marketplace", title: "Проверьте NY State of Health", detail: "NY State of Health — официальный рынок медстраховок штата. Право на программы зависит от статуса, дохода и состава семьи. После переезда в штат обычно открывается особый период регистрации — сроки проверьте на сайте." },
+      { id: "nyccare", title: "Если страховки нет — NYC Care", detail: "NYC Care — программа больниц NYC Health + Hospitals для жителей города, которые не могут получить или оплатить страховку, независимо от иммиграционного статуса. Плата зависит от дохода. Телефон: 646-692-2273." },
+      { id: "doctor", title: "Выберите врача первичной помощи", detail: "Терапевт (primary care physician) ведёт вас, назначает анализы и направляет к специалистам. Проверьте, что врач входит в сеть вашей страховки." },
+      { id: "urgent", title: "Различайте неотложную и экстренную помощь", detail: "При угрозе жизни звоните 911 или идите в отделение неотложной помощи (ER). При лёгких травмах и простуде обычно быстрее и дешевле urgent care. Сохраните счета и уточняйте покрытие у страховщика." },
+      { id: "mental", title: "Психологическая помощь", detail: "Линия 988 — круглосуточная помощь в кризисе: звонок, SMS или чат." },
+    ],
+    links: [usNYSOH, usNYCCare, usImmigrantHealth, us988],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "us.school", theme: "family", icon: "GraduationCap",
+    title: "США: дети и школа",
+    summary: "Запись в государственную школу Нью-Йорка, 3-K и Pre-K, поддержка изучения английского.",
+    steps: [
+      { id: "right", title: "Знайте право на бесплатную школу", detail: "Каждый ребёнок в Нью-Йорке имеет право на бесплатное образование в государственной школе независимо от иммиграционного статуса. Сотрудники школ не спрашивают о статусе семьи." },
+      { id: "enroll", title: "Запишите ребёнка через Family Welcome Center", detail: "Новоприбывшие семьи записывают детей в школу через Family Welcome Centers. Там помогут подобрать школу и оформить документы.",
+        checklist: ["Документ, подтверждающий возраст ребёнка (свидетельство о рождении или паспорт)", "Подтверждение адреса в Нью-Йорке", "Сведения о прививках", "Школьные документы из прежней страны, если есть"] },
+      { id: "early", title: "Подайте заявку в 3-K и Pre-K", detail: "Программы 3-K и Pre-K для детей 3 и 4 лет, живущих в Нью-Йорке, в основном бесплатны (места с продлённым днём — по доходу семьи). Право определяется годом рождения; заявки принимаются в установленный период — сроки на сайте NYC Public Schools." },
+      { id: "english", title: "Попросите поддержку по английскому", detail: "Учеников, для которых английский не родной, тестируют и предлагают программы изучения английского или двуязычное обучение." },
+      { id: "vaccines", title: "Подготовьте прививки", detail: "Для посещения школы штат Нью-Йорк требует обязательные прививки. Если записи о вакцинации нет, обратитесь к врачу заранее." },
+    ],
+    links: [usImmigrantFamilies, usFamilyWelcome, us3K, usPreK],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "us.driving", theme: "auto", icon: "Car",
+    title: "США: водительские права",
+    summary: "Можно ли ездить с иностранными правами и как получить права штата Нью-Йорк.",
+    steps: [
+      { id: "visitor", title: "Гостям можно ездить с действующими иностранными правами", detail: "Пока вы не стали жителем штата, в Нью-Йорке можно ездить с действующими правами другой страны." },
+      { id: "resident", title: "Жителям нужны права штата в течение 30 дней", detail: "Если вы переехали в штат Нью-Йорк и стали его жителем, получите права штата в течение 30 дней. Проживание в штате 90 дней считается признаком резидентства." },
+      { id: "no-exchange", title: "Иностранные права не обмениваются", detail: "Обмен без экзаменов возможен только для прав других штатов США, их территорий и провинций Канады. С правами другой страны нужно пройти весь процесс: письменный тест, 5-часовой курс и экзамен по вождению. На экзамене иностранные права сдаются.",
+        checklist: ["Письменный тест на learner permit", "5-часовой подготовительный курс", "Практический экзамен (road test)"] },
+      { id: "green-light", title: "Права можно получить независимо от статуса", detail: "По закону Green Light жители штата от 16 лет могут получить стандартные права или разрешение ученика независимо от гражданства и иммиграционного статуса. Такие права помечены «NOT FOR FEDERAL PURPOSES»." },
+      { id: "translation", title: "Подготовьте перевод", detail: "Если права не на английском, на экзамен по вождению нужен международный водительский документ (IDP) или заверенный перевод." },
+    ],
+    links: [usDMVForeign, usDMVMoving, usDMVPermit, usGreenLight],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "us.status", theme: "language", icon: "IdCard",
+    title: "США: продление статуса и Green Card",
+    summary: "Продление пребывания, основания для Green Card, её замена, снятие условий и гражданство.",
+    steps: [
+      { id: "extend", title: "Продлевайте пребывание до истечения срока", detail: "Заявление на продление или смену статуса (обычно форма I-539) подаётся до окончания разрешённого срока в I-94. USCIS советует подавать минимум за 45 дней. Для ряда рабочих категорий продление подаёт работодатель по другой форме." },
+      { id: "green-card", title: "Изучите основания для Green Card", detail: "Green Card можно получить по семейным, рабочим и другим основаниям. Наличие основания, очередь и требования зависят от конкретного случая; автоматически после переезда она не выдаётся." },
+      { id: "renew", title: "Своевременно заменяйте карту", detail: "Десятилетнюю Green Card заменяют по форме I-90, если она истекла или истекает в ближайшие 6 месяцев, утеряна или повреждена. Квитанция о подаче продлевает подтверждение статуса." },
+      { id: "conditions", title: "Снимите условия с двухлетней карты", detail: "Условную Green Card по браку не продлевают формой I-90: совместную форму I-751 подают в течение 90 дней до окончания её срока. Для инвесторов — форма I-829." },
+      { id: "citizenship", title: "Проверьте путь к гражданству", detail: "Обычно подать на натурализацию (N-400) можно после 5 лет с Green Card или 3 лет, если вы в браке и живёте с гражданином США. Нужны требования по физическому присутствию и проживанию; подать можно за 90 дней до выполнения срока." },
+      { id: "scams", title: "Обращайтесь только к адвокатам", detail: "Юридическую помощь по иммиграции дают только адвокаты и аккредитованные представители организаций, признанных Минюстом. «Нотариусы» (notario público) не вправе этого делать. Статус дела проверяйте на сайте USCIS." },
+    ],
+    links: [usI539, usGreenCard, usI90, usI751, usN400, usScams, usMOIA],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "us.emergency", theme: "safety", icon: "Phone",
+    title: "США: экстренная помощь",
+    summary: "Номера экстренных служб и горячих линий Нью-Йорка.",
+    steps: [
+      { id: "911", title: "911 — полиция, скорая, пожарные", detail: "Звонок бесплатный, можно попросить переводчика. Полиция Нью-Йорка не вправе спрашивать об иммиграционном статусе пострадавших и свидетелей." },
+      { id: "311", title: "311 — городская справочная", detail: "Неэкстренные вопросы: шум, отсутствие отопления, городские услуги, жалобы. Доступна по телефону и на портале 311." },
+      { id: "988", title: "988 — кризисная линия", detail: "Круглосуточная психологическая помощь в кризисе: звонок, SMS или чат." },
+      { id: "poison", title: "Отравления", detail: "Токсикологический центр Нью-Йорка: 212-POISONS (212-764-7667), круглосуточно. Национальная линия: 1-800-222-1222." },
+      { id: "legal", title: "Иммиграционная юридическая помощь", detail: "Линия MOIA: 800-354-0365, пн–пт 9:00–20:00, сб–вс 9:00–17:00. Помогает найти бесплатную проверенную юридическую помощь." },
+      { id: "consulate", title: "Консульство вашей страны", detail: "При утере паспорта, аресте или чрезвычайной ситуации свяжитесь с консульством своей страны в Нью-Йорке. Сохраните его адрес и телефон заранее." },
+    ],
+    links: [us311, us988, usPoison, usMOIA, usCityServices],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.first30", theme: "city", icon: "CalendarCheck",
+    title: "Великобритания: первые 30 дней",
+    summary: "eVisa и UKVI account, National Insurance number, GP, банк, Council Tax и транспорт в Лондоне.",
+    steps: [
+      { id: "evisa", title: "Настройте UKVI account и проверьте eVisa", detail: "eVisa заменили бумажные документы: все BRP истекли. Создайте UKVI account, подтвердите личность и проверьте имя, срок и условия статуса — право на работу, учёбу, обращение за пособиями. Чтобы путешествовать с eVisa, добавьте в аккаунт паспорт.",
+        checklist: ["Действующий паспорт", "Номер визового заявления (GWF или UAN)", "Телефон и email"] },
+      { id: "brp", title: "Если у вас был BRP", detail: "Истёкший BRP можно использовать только для входа в UKVI account, получения share code и подачи на продление — в течение 24 месяцев после даты на карте, но не позже 31 декабря 2026 года." },
+      { id: "ni", title: "Проверьте или оформите National Insurance number", detail: "Если у вас eVisa или был BRP, номер может уже быть — посмотрите его в UKVI account или на обороте BRP. Если номера нет и вы собираетесь работать, подайте заявку онлайн, находясь в Великобритании; оформление может занять до 4 недель. Начать работу можно до получения номера, если право на работу подтверждено." },
+      { id: "gp", title: "Зарегистрируйтесь у GP", detail: "В Англии регистрация у семейного врача (GP) бесплатна. Не нужны документ, подтверждение адреса, иммиграционного статуса или NHS number. Практика может отказать, если не принимает новых пациентов или вы живёте вне её зоны." },
+      { id: "bank", title: "Откройте банковский счёт", detail: "Банки устанавливают свои требования к документам и подтверждению адреса. Уточните список в выбранном банке; некоторые банки позволяют открыть счёт онлайн." },
+      { id: "counciltax", title: "Зарегистрируйтесь для Council Tax", detail: "Council Tax — местный налог на жильё, его платит житель через свой council. Если вы живёте один, можно подать заявку на скидку 25%. Найдите свой council по почтовому индексу." },
+      { id: "transport", title: "Разберитесь с транспортом", detail: "В Лондоне проезд оплачивается бесконтактной банковской картой, телефоном или картой Oyster. Маршруты — в планировщике TfL." },
+    ],
+    links: [ukEVisa, ukUKVIAccount, ukBRP, ukNI, ukGP, ukCouncilTax, ukCouncil, ukTfL],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.work", theme: "work", icon: "Briefcase",
+    title: "Великобритания: работа и налоги",
+    summary: "Право на работу и share code, налоговый код PAYE, National Insurance и Self Assessment.",
+    steps: [
+      { id: "conditions", title: "Проверьте условия своей визы", detail: "Условия работы зависят от визы: могут действовать ограничения по работодателю, профессии или числу часов. Условия указаны в вашем eVisa." },
+      { id: "right-to-work", title: "Подтвердите право на работу", detail: "Работодатель обязан проверить право на работу до начала работы. Можно дать ему share code и дату рождения или подходящий иммиграционный документ. Share code действует 90 дней, новый можно получить в любой момент." },
+      { id: "sponsor", title: "Проверьте спонсора, если виза этого требует", detail: "Для визы Skilled Worker работодатель должен быть в реестре лицензированных спонсоров на GOV.UK. Запись в реестре не подтверждает конкретный оффер; не платите за вакансию." },
+      { id: "paye", title: "Проверьте налоговый код", detail: "Налог и взносы National Insurance удерживаются из зарплаты через PAYE. Если у вас нет P45 с прошлой работы, заполните starter checklist. Временный «экстренный» код (W1, M1, X) обычно исправляется, когда HMRC получит данные." },
+      { id: "payslip", title: "Получайте расчётный лист", detail: "Работодатель обязан выдавать payslip в день выплаты или раньше. Проверяйте в нём налог, National Insurance и оплату часов. Минимальная оплата труда пересматривается ежегодно в апреле — актуальные ставки на GOV.UK." },
+      { id: "self-assessment", title: "Узнайте, нужна ли декларация", detail: "Self Assessment подают самозанятые и люди с доходами вне PAYE, например из-за рубежа. Онлайн-декларация и оплата — до 31 января после окончания налогового года." },
+    ],
+    links: [ukRightToWork, ukShareCode, ukSponsors, ukTaxCodes, ukStarter, ukPayslips, ukMinWage, ukSelfAssessment],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.housing", theme: "budget", icon: "House",
+    title: "Великобритания: жильё в Лондоне",
+    summary: "Право на аренду, депозит, новые правила бессрочной аренды с 1 мая 2026 года и защита от мошенников.",
+    steps: [
+      { id: "right-to-rent", title: "Подтвердите право на аренду", detail: "В Англии арендодатель обязан проверить ваше право на аренду (Right to Rent). Можно дать share code или подходящий иммиграционный документ — отказать из-за отсутствия share code нельзя." },
+      { id: "deposit", title: "Знайте пределы депозита", detail: "Залог — не больше 5 недельных арендных плат при годовой аренде до £50 000, бронирующий депозит — не больше недельной платы. Большинство других сборов с арендатора запрещено." },
+      { id: "protection", title: "Проверьте защиту депозита", detail: "Арендодатель должен в течение 30 дней поместить депозит в одну из государственных схем защиты (DPS, MyDeposits, TDS) и сообщить вам, в какую." },
+      { id: "periodic", title: "Знайте новые правила аренды", detail: "С 1 мая 2026 года договоры assured и assured shorthold в Англии стали бессрочными (assured periodic tenancies) без даты окончания. Выселить можно только по основаниям из уведомления section 8. Предоплату аренды до подписания договора требовать нельзя." },
+      { id: "bills", title: "Учтите дополнительные расходы", detail: "Кроме аренды обычно оплачиваются Council Tax, коммунальные услуги и интернет. Уточните, что входит в арендную плату." },
+      { id: "scams", title: "Не попадитесь мошенникам", detail: "Не переводите деньги до осмотра жилья и проверки арендодателя или агентства. Сохраняйте договор, опись имущества и фото квартиры при заезде." },
+    ],
+    links: [ukRightToRent, ukDeposit, ukPeriodic, ukTenantFees, ukEvictions],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.health", theme: "health", icon: "Stethoscope",
+    title: "Великобритания: медицина и NHS",
+    summary: "Доступ к NHS, семейный врач, 111 и 999, рецепты и стоматология.",
+    steps: [
+      { id: "ihs", title: "Проверьте доступ к NHS", detail: "Большинство заявителей на визу платят медицинский сбор (IHS). С даты начала визы NHS для вас бесплатен, но рецепты, стоматология и проверка зрения оплачиваются отдельно." },
+      { id: "gp", title: "Зарегистрируйтесь у GP", detail: "Семейный врач — первая точка обращения: приём, направления к специалистам, рецепты. Регистрация бесплатна и не требует документов." },
+      { id: "111", title: "NHS 111 — если нужна помощь срочно", detail: "Если помощь нужна сейчас, но это не угроза жизни, используйте NHS 111 онлайн, в приложении NHS или по телефону 111. Можно попросить переводчика. Для ребёнка до 5 лет звоните." },
+      { id: "999", title: "999 — при угрозе жизни", detail: "При угрозе жизни звоните 999 или идите в отделение A&E." },
+      { id: "prescriptions", title: "Оплата рецептов", detail: "В Англии за каждый препарат по рецепту взимается фиксированная плата; в Шотландии и Уэльсе рецепты бесплатны. Бесплатно — детям до 16 лет, людям от 60 лет и другим льготникам. При частых рецептах выгоден prepayment certificate." },
+      { id: "dentist", title: "Найдите стоматолога NHS", detail: "Стоматологическое лечение по NHS платное по фиксированным тарифам, но бесплатно для детей до 18 лет, беременных и ряда других групп. Уточняйте, принимает ли клиника новых пациентов NHS." },
+    ],
+    links: [ukIHS, ukGP, uk111, ukPrescriptions, ukDental],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.school", theme: "family", icon: "GraduationCap",
+    title: "Великобритания: дети и школа",
+    summary: "Запись в школу через council, сроки подачи, бесплатное питание и уход за детьми в Англии.",
+    steps: [
+      { id: "council", title: "Подайте заявку через council", detail: "Заявку в государственную школу подают через местный council, в том числе если вы только переехали в Англию. Если учебный год уже идёт, обратитесь в council за местом в течение года (in-year admission)." },
+      { id: "deadlines", title: "Соблюдайте сроки", detail: "Заявки в начальную школу принимаются до 15 января, в среднюю — до 31 октября. Места в начальных школах объявляют 16 апреля, в средних — 1 марта." },
+      { id: "age", title: "Узнайте, когда ребёнку в школу", detail: "Большинство детей идут в подготовительный класс Reception в сентябре после 4-летия. Обязательный школьный возраст наступает после 5-летия — точные даты на GOV.UK." },
+      { id: "meals", title: "Бесплатное школьное питание", detail: "В Англии все дети в Reception, 1-м и 2-м классах государственных школ получают бесплатный обед. С 2026/27 учебного года право на бесплатное питание есть у детей из семей, получающих Universal Credit." },
+      { id: "childcare", title: "Бесплатный уход за детьми до школы", detail: "Все дети 3–4 лет в Англии имеют право на 570 бесплатных часов в год (обычно 15 часов в неделю). Работающие родители детей от 9 месяцев могут получить до 30 часов в неделю — нужен National Insurance number, право подтверждается каждые 3 месяца." },
+    ],
+    links: [ukAdmissions, ukSchoolAge, ukMeals, ukChildcare34, ukChildcare],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.driving", theme: "auto", icon: "Car",
+    title: "Великобритания: водительские права",
+    summary: "Можно ли ездить с иностранными правами и когда их нужно обменять или сдать экзамены.",
+    steps: [
+      { id: "check", title: "Проверьте свои права в сервисе GOV.UK", detail: "Правила зависят от страны, выдавшей права, и от того, стали ли вы жителем Великобритании. Пройдите опрос «Driving in Great Britain on a non-GB licence» — он покажет, сколько можно ездить и нужен ли обмен." },
+      { id: "resident", title: "Учтите момент резидентства", detail: "Для этих правил вы обычно считаетесь жителем, если проводите в Великобритании не менее 185 дней в календарном году." },
+      { id: "exchange", title: "Обменяйте права, если это разрешено", detail: "Права некоторых стран можно обменять на британские без экзаменов. Есть ли ваша страна в списке, покажет сервис обмена на GOV.UK." },
+      { id: "tests", title: "Если обмен невозможен — сдайте экзамены", detail: "Оформите provisional licence и сдайте теоретический и практический экзамены. Начните заранее: на экзамены бывает очередь." },
+      { id: "ni", title: "Северная Ирландия", detail: "В Северной Ирландии действует отдельный порядок — смотрите nidirect." },
+    ],
+    links: [ukDrivingNonGB, ukExchangeLicence, ukProvisional],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.status", theme: "language", icon: "IdCard",
+    title: "Великобритания: продление визы и ILR",
+    summary: "Продление разрешения, обновление данных eVisa, постоянное проживание (ILR) и гражданство.",
+    steps: [
+      { id: "extend", title: "Продлевайте визу до окончания срока", detail: "Подайте заявление на продление или смену визы до окончания текущего разрешения. Не ждите последнего дня — срок указан в вашем eVisa." },
+      { id: "update", title: "Обновляйте данные в UKVI account", detail: "При получении нового паспорта обновите его в UKVI account, иначе возможны проблемы на границе. Пока ждёте решения по заявлению, изменить данные нельзя." },
+      { id: "ilr", title: "Проверьте путь к ILR", detail: "ILR — постоянное проживание. Сейчас по многим маршрутам, например Skilled Worker, обычно нужно 5 лет, а выезды не должны превышать 180 дней в любые 12 месяцев. Заявителям 18–64 лет нужно сдать Life in the UK Test." },
+      { id: "reform", title: "Следите за реформой earned settlement", detail: "Правительство объявило, что базовый срок до постоянного проживания увеличится с 5 до 10 лет, с более короткими путями для отдельных групп. По состоянию на декабрь 2026 года новые правила ещё не вступили в силу — следите за GOV.UK." },
+      { id: "citizenship", title: "Гражданство", detail: "Обычно подать на гражданство можно через 12 месяцев после ILR при 5 годах проживания. Супругам британских граждан ждать 12 месяцев не нужно, но требуется 3 года проживания. Есть лимиты на выезды." },
+    ],
+    links: [ukILR, ukILRSkilled, ukLifeTest, ukEarnedSettlement, ukUpdateUKVI, ukCitizenship],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "uk.emergency", theme: "safety", icon: "Phone",
+    title: "Великобритания: экстренная помощь",
+    summary: "Номера экстренных служб и горячих линий Великобритании.",
+    steps: [
+      { id: "999", title: "999 или 112 — полиция, скорая, пожарные", detail: "Оба номера бесплатны и работают круглосуточно. 112 — общеевропейский аналог 999." },
+      { id: "101", title: "101 — полиция, не экстренно", detail: "Для сообщений о происшествиях, которые не требуют срочного выезда. Звонок бесплатный." },
+      { id: "111", title: "NHS 111 — срочная медицинская помощь", detail: "Когда помощь нужна сейчас, но угрозы жизни нет: онлайн, в приложении NHS или по номеру 111. Для людей с нарушением слуха — 18001 111 через Relay UK." },
+      { id: "samaritans", title: "Samaritans — 116 123", detail: "Бесплатная круглосуточная эмоциональная поддержка, без выходных." },
+      { id: "consulate", title: "Консульство вашей страны", detail: "При утере паспорта, аресте или чрезвычайной ситуации свяжитесь с посольством или консульством своей страны в Лондоне. Сохраните контакты заранее." },
+    ],
+    links: [ukEmergencyNumbers, ukPolice, uk111, ukSamaritans],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.first30", theme: "city", icon: "CalendarCheck",
+    title: "Франция: первые 30 дней",
+    summary: "Валидация VLS-TS, OFII и договор об интеграции, медстраховка, банк, CAF и транспорт в Париже.",
+    steps: [
+      { id: "vls-ts", title: "Валидируйте VLS-TS онлайн", detail: "Если у вас долгосрочная виза VLS-TS, в течение 3 месяцев после въезда валидируйте её на сайте ANEF и оплатите сбор электронной гербовой маркой. Без валидации ваше пребывание перестаёт быть законным, и выехать из Шенгена и вернуться нельзя.",
+        checklist: ["Паспорт с визой", "Дата въезда", "Адрес во Франции", "Электронная гербовая марка (timbre fiscal)"] },
+      { id: "ofii", title: "Следите за письмами OFII и подпишите CIR", detail: "При первом получении статуса для долгого проживания иностранцы подписывают с OFII республиканский договор об интеграции (CIR): гражданский курс из 4 занятий (24 часа) и курсы французского, если уровень ниже A2. Студенты, «talent», визитёры и ряд других категорий освобождены." },
+      { id: "health", title: "Оформите медстраховку", detail: "Если вы работаете во Франции, вы застрахованы в системе PUMa с первого часа работы. Без работы право зависит от стабильного и законного проживания. Обратитесь в свою CPAM, чтобы получить номер социального страхования и carte Vitale. Дополнительная страховка (mutuelle) повышает возмещение расходов." },
+      { id: "bank", title: "Откройте банковский счёт", detail: "Счёт нужен для зарплаты, аренды и пособий. Если банк отказал или не ответил за 15 дней, обратитесь в Banque de France: она назначит банк, который обязан открыть базовый счёт бесплатно, независимо от гражданства.",
+        checklist: ["Паспорт или вид на жительство", "Подтверждение адреса", "Письмо банка об отказе — для процедуры droit au compte"] },
+      { id: "caf", title: "Проверьте право на пособия CAF", detail: "Жилищное пособие APL могут получать иностранцы с действующим видом на жительство. С 1 июля 2026 года студенты из стран вне ЕС/ЕЭЗ и Швейцарии имеют право на APL, только если получают стипендию CROUS, работают или учатся по контракту ученичества." },
+      { id: "transport", title: "Разберитесь с транспортом", detail: "В Париже действует единая система проезда: проездные Navigo, билеты в приложениях и бесконтактная оплата. Маршруты — на сайте RATP." },
+    ],
+    links: [frVLSTS, frANEF, frTimbre, frCIR, frPUMa, frAmeli, frBankRight, frAPL, frCAF],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.work", theme: "work", icon: "Briefcase",
+    title: "Франция: работа и налоги",
+    summary: "Право на работу, проверка ВНЖ работодателем, расчётный лист, налог у источника и декларация.",
+    steps: [
+      { id: "right", title: "Проверьте право на работу", detail: "Право работать зависит от вида визы или карты пребывания. Некоторым статусам (например, VLS-TS «salarié» или сезонный работник) нужно отдельное разрешение на работу для каждого договора. Проверьте условия своего документа." },
+      { id: "employer-check", title: "Работодатель проверяет ваш ВНЖ", detail: "Не менее чем за 2 рабочих дня до найма работодатель проверяет подлинность вашего вида на жительство в префектуре. Для студентов вместо этого подаётся именная декларация в префектуру. Если вы зарегистрированы в France Travail, проверка не нужна." },
+      { id: "contract", title: "Подпишите договор и получайте расчётный лист", detail: "Сохраните трудовой договор (CDI или CDD). Расчётный лист (fiche de paie) обязателен при каждой выплате зарплаты; по умолчанию он электронный. Минимальная зарплата — SMIC, актуальная сумма на Service-Public." },
+      { id: "pas", title: "Налог удерживается из зарплаты", detail: "Подоходный налог удерживает работодатель (prélèvement à la source) по ставке налоговой службы. Пока вы ни разу не подавали декларацию, применяется нейтральная ставка — она может не совпадать с вашей реальной." },
+      { id: "declaration", title: "Подавайте ежегодную декларацию", detail: "Декларация о доходах подаётся каждую весну, даже если доход небольшой или налог уже удержан. При первой декларации обычно используют бумажную форму 2042 или обращаются в налоговую службу (SIP), чтобы создать онлайн-аккаунт.",
+        checklist: ["Паспорт или вид на жительство", "Адрес во Франции", "Расчётные листы за год"] },
+      { id: "jobseeker", title: "Если ищете работу", detail: "Зарегистрируйтесь в France Travail — это государственная служба занятости. Право на пособие по безработице зависит от стажа работы во Франции." },
+    ],
+    links: [frWorkCheck, frPayslip, frSMIC, frPAS, frTaxReturn, frFirstReturn, frFranceTravail],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.housing", theme: "budget", icon: "House",
+    title: "Франция: жильё в Париже",
+    summary: "Документы для арендодателя, залог, ограничение арендной платы, гарантия Visale и страховка.",
+    steps: [
+      { id: "documents", title: "Знайте, какие документы можно требовать", detail: "Арендодатель может требовать только документы из официального списка (удостоверение личности, адрес, работа, доходы). Требовать другие документы или деньги за бронирование до подписания договора запрещено." },
+      { id: "guarantee", title: "Оформите гарантию Visale, если нет поручителя", detail: "Visale — бесплатное поручительство Action Logement. Её могут получить молодые люди до 30 лет и ряд работников частного сектора старше 30. Заявку подают до подписания договора." },
+      { id: "deposit", title: "Проверьте сумму залога", detail: "Залог (dépôt de garantie) не может превышать 1 месяц арендной платы без учёта коммунальных платежей для жилья без мебели и 2 месяца — для меблированного. Его возвращают в течение 1 месяца, если состояние квартиры не изменилось, иначе — в течение 2 месяцев." },
+      { id: "rent-control", title: "Проверьте арендную плату", detail: "В Париже действует ограничение арендной платы. Сравните аренду с референсной ставкой в симуляторе на paris.fr; о превышении можно сообщить в мэрию." },
+      { id: "insurance", title: "Застрахуйте жильё", detail: "Арендатор обязан застраховать жильё от рисков найма (пожар, взрыв, протечка) и передать справку при получении ключей, а затем ежегодно по запросу." },
+      { id: "winter", title: "Знайте о зимнем моратории", detail: "С 1 ноября по 31 марта выселять арендаторов запрещено, за исключениями, установленными законом. Процедуру выселения могут начать, но исполнят её только после окончания моратория." },
+      { id: "scams", title: "Не попадитесь мошенникам", detail: "Не переводите деньги до осмотра квартиры и подписания договора. Сверяйте собственника и составляйте опись состояния (état des lieux) при въезде и выезде." },
+    ],
+    links: [frRentDocs, frVisale, frDeposit, frRentControl, frParisRentControl, frInsurance, frWinter],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.health", theme: "health", icon: "Stethoscope",
+    title: "Франция: медицина и страховка",
+    summary: "PUMa и carte Vitale, лечащий врач, дополнительная страховка, C2S и AME.",
+    steps: [
+      { id: "puma", title: "Зарегистрируйтесь в Assurance Maladie", detail: "Работающие во Франции застрахованы в PUMa с начала работы; остальным нужна стабильная и законная резиденция. Свяжитесь с CPAM по месту жительства, чтобы завершить регистрацию." },
+      { id: "doctor", title: "Выберите лечащего врача", detail: "Заявите médecin traitant — врача, который ведёт вас и направляет к специалистам. Условия возмещения уточняйте на ameli.fr." },
+      { id: "mutuelle", title: "Оформите дополнительную страховку", detail: "Assurance Maladie возмещает часть расходов. Mutuelle (complémentaire santé) покрывает остаток; работодатель частного сектора обычно предлагает коллективную страховку." },
+      { id: "c2s", title: "Если доход низкий — C2S", detail: "Complémentaire santé solidaire — бесплатная или недорогая дополнительная страховка для людей с небольшим доходом. Иностранцам нужен действующий вид на жительство и более 3 месяцев проживания." },
+      { id: "ame", title: "Если статуса нет — AME", detail: "Государственная медпомощь AME предназначена для иностранцев без документов, проживающих во Франции более 3 месяцев, при доходе ниже порога. Дети защищены сразу." },
+      { id: "urgent", title: "Экстренная помощь", detail: "15 — скорая медицинская помощь (SAMU), 112 — единый европейский номер. Список дежурных аптек и врачей можно узнать в мэрии." },
+    ],
+    links: [frPUMa, frAmeli, frC2S, frAME, frEmergencyNumbers],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.school", theme: "family", icon: "GraduationCap",
+    title: "Франция: дети и школа",
+    summary: "Обязательное обучение с 3 лет, запись через мэрию и поддержка детей, не говорящих по-французски.",
+    steps: [
+      { id: "duty", title: "Обучение обязательно с 3 до 16 лет", detail: "Дети от 3 до 16 лет обязаны получать образование, а с 16 до 18 лет — учиться или работать по программе подготовки. Эти правила действуют независимо от гражданства." },
+      { id: "mairie", title: "Запишите ребёнка в мэрии", detail: "В детский сад (maternelle) и начальную школу записывают сначала в мэрии округа, затем в самой школе. В мэрии нужны документ ребёнка и подтверждение адреса; если их нет, допускается заявление под честное слово.",
+        checklist: ["Документ, удостоверяющий личность ребёнка", "Подтверждение адреса", "Сертификат о записи из мэрии — для школы", "Подтверждение обязательных прививок"] },
+      { id: "allophone", title: "Поддержка детей, не говорящих по-французски", detail: "Для детей от 6 лет, приехавших из-за границы, оценивают уровень знаний. Их зачисляют в обычный класс или в класс UPE2A с усиленным изучением французского." },
+      { id: "secondary", title: "Коллеж и лицей", detail: "Для записи в коллеж или лицей обратитесь в академию (rectorat) или службу образования вашего департамента — там оценят уровень и подберут школу." },
+    ],
+    links: [frSchoolDuty, frSchoolAbroad],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.driving", theme: "auto", icon: "Car",
+    title: "Франция: водительские права",
+    summary: "Сколько можно ездить с правами страны вне ЕС и как подать на обмен через ANTS.",
+    steps: [
+      { id: "valid", title: "Иностранные права действуют 1 год", detail: "Права страны вне ЕС/ЕЭЗ действуют во Франции 1 год с начала вашего обычного проживания. Чтобы ездить дольше, их нужно обменять." },
+      { id: "deadline", title: "Подайте на обмен в течение первого года", detail: "Срок отсчитывается от выдачи первого вида на жительство, от онлайн-валидации VLS-TS или от наклейки OFII. Продление ВНЖ срок не обновляет." },
+      { id: "reciprocity", title: "Проверьте список стран взаимности", detail: "Обменять можно только права стран, которые обменивают французские права. Если вашей страны нет в списке, придётся сдавать экзамены во Франции." },
+      { id: "ants", title: "Подайте заявление онлайн", detail: "Заявление подаётся на сайте France Titres (ANTS) с оплатой электронной гербовой маркой. Категория прав должна совпадать с французской." },
+      { id: "students", title: "Студентам обмен не нужен", detail: "Обладатели студенческой карты пребывания или карты RECE могут ездить по своим правам без обмена во время учёбы." },
+    ],
+    links: [frLicence, frANTS],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.status", theme: "language", icon: "IdCard",
+    title: "Франция: продление ВНЖ и карта резидента",
+    summary: "Сроки подачи на продление в ANEF, языковые требования с 2026 года, карта резидента и гражданство.",
+    steps: [
+      { id: "window", title: "Подавайте на продление вовремя", detail: "Через ANEF заявление подаётся не раньше чем за 4 месяца и не позже чем за 2 месяца до окончания визы или карты. Если продление пока подаётся в префектуре — в течение 2 месяцев до окончания. При опоздании без уважительной причины взимается дополнительный сбор." },
+      { id: "attestation", title: "Сохраните подтверждения подачи", detail: "После подачи в ANEF сразу приходит подтверждение подачи — это не документ на пребывание. Если досье полное и подано в срок, выдаётся подтверждение продления рассмотрения (attestation de prolongation d'instruction): оно подтверждает законное пребывание до решения." },
+      { id: "language", title: "Подготовьтесь к языковым требованиям", detail: "С 1 января 2026 года для первой многолетней карты пребывания нужен французский уровня A2, для первой карты резидента — B1, а также сдача гражданского экзамена. Уровень подтверждается тестом TCF или TEF или дипломом из официального списка." },
+      { id: "resident", title: "Карта резидента на 10 лет", detail: "Карту резидента обычно можно получить после 5 лет законного непрерывного проживания при стабильных ресурсах, знании французского и сдаче гражданского экзамена. Она действует 10 лет и продлевается." },
+      { id: "naturalisation", title: "Гражданство", detail: "Для натурализации обычно нужно не менее 5 лет проживания во Франции, французский уровня B2, сдача гражданского экзамена и собеседование. Для отдельных категорий срок короче." },
+    ],
+    links: [frANEF, frRenewal, frProlongation, frLanguage, frNaturalisation, frStayCards],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "fr.emergency", theme: "safety", icon: "Phone",
+    title: "Франция: экстренная помощь",
+    summary: "Номера экстренных служб и горячих линий Франции.",
+    steps: [
+      { id: "112", title: "112 — единый номер экстренных служб", detail: "Работает по всей Европе, бесплатно и круглосуточно." },
+      { id: "15-17-18", title: "15 — скорая, 17 — полиция, 18 — пожарные", detail: "15 — SAMU при угрозе здоровью, 17 — полиция и жандармерия, 18 — пожарные, в том числе при несчастных случаях." },
+      { id: "114", title: "114 — для глухих и тех, кто не может говорить", detail: "Связь по SMS, видео или в чате. Подходит и пострадавшим, которые не могут говорить вслух." },
+      { id: "115", title: "115 — экстренное жильё", detail: "Samu social помогает людям без жилья найти ночлег." },
+      { id: "hotlines", title: "Горячие линии помощи", detail: "119 — ребёнок в опасности, 3919 — помощь женщинам, пострадавшим от насилия (не экстренная служба), 3114 — профилактика суицида, круглосуточно и бесплатно." },
+      { id: "consulate", title: "Консульство вашей страны", detail: "При утере паспорта, аресте или чрезвычайной ситуации свяжитесь с посольством или консульством своей страны в Париже. Сохраните контакты заранее." },
+    ],
+    links: [frEmergencyNumbers, fr3114],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.first30", theme: "city", icon: "CalendarCheck",
+    title: "Турция: первые 30 дней",
+    summary: "Срок пребывания, e-İkamet, адрес, YKN и e-Devlet, телефон, налоговый номер и землетрясения.",
+    steps: [
+      { id: "stay", title: "Проверьте, сколько можно находиться без ВНЖ", detail: "Без вида на жительство можно оставаться в пределах срока визы или безвизового режима. Если планируете жить дольше или больше 90 дней — нужен ВНЖ (ikamet izni)." },
+      { id: "ikamet", title: "Подайте заявление на ВНЖ в e-İkamet", detail: "Заполните заявление в системе e-İkamet до окончания разрешённого срока, затем придите на приём в миграционную службу провинции с документами. Паспорт должен быть действителен на 60 дней дольше запрашиваемого ВНЖ.",
+        checklist: ["Паспорт и его копия", "Фотографии", "Договор аренды или адрес проживания", "Медицинская страховка", "Подтверждение средств"] },
+      { id: "address", title: "Зарегистрируйте адрес", detail: "Адрес должен быть в системе адресной регистрации. Получившие ВНЖ или разрешение на работу в консульстве регистрируются не позднее 20 рабочих дней после въезда. При переезде обновите адрес." },
+      { id: "ykn", title: "YKN и e-Devlet", detail: "С ВНЖ вы получаете номер иностранца YKN (11 цифр, обычно начинается с 99). С картой ВНЖ можно получить пароль e-Devlet в отделении PTT — он нужен для большинства онлайн-услуг." },
+      { id: "imei", title: "Зарегистрируйте телефон в течение 120 дней", detail: "Телефон, привезённый из-за границы, работает в турецких сетях 120 дней с даты въезда. Обладатели YKN регистрируют его только через e-Devlet после оплаты сбора; регистрация возможна раз в 3 года. Размер сбора проверьте на сайте GİB." },
+      { id: "tax", title: "Получите налоговый номер", detail: "Налоговый номер нужен для банка, аренды и коммунальных договоров. Иностранцы подают заявку онлайн на портале GİB." },
+      { id: "quake", title: "Подготовьтесь к землетрясению", detail: "Найдите ближайший пункт сбора в сервисе AFAD на e-Devlet, обсудите с семьёй план действий и держите тревожный рюкзак." },
+    ],
+    links: [trEIkamet, trGoc, trNonCitizens, trIMEI, trIMEIRegister, trTaxNumber, trAssembly],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.work", theme: "work", icon: "Briefcase",
+    title: "Турция: работа и налоги",
+    summary: "Разрешение на работу e-İzin, SGK, налоговый номер и куда обращаться при нарушениях.",
+    steps: [
+      { id: "permit", title: "Работа только с разрешением", detail: "Иностранцу нужно разрешение на работу (çalışma izni). Его оформляет работодатель через систему e-İzin Министерства труда. Действующее разрешение на работу считается видом на жительство." },
+      { id: "contract", title: "Заключите трудовой договор", detail: "Проверьте в договоре должность, зарплату, рабочее время и дату начала. Сохраните копию договора и расчётные листы." },
+      { id: "sgk", title: "Проверьте страхование SGK", detail: "Иностранцы, работающие по трудовому договору, застрахованы в SGK: это пенсионный стаж и медицина. Исключения возможны для граждан стран с соглашением о соцобеспечении. Свои записи проверяйте в e-Devlet." },
+      { id: "tax", title: "Налоги", detail: "Налог на доходы и взносы удерживает работодатель. Если у вас доходы вне зарплаты, уточните обязанность подавать декларацию в GİB." },
+      { id: "help", title: "Если нарушают права", detail: "По вопросам трудовых прав и SGK звоните на линию ALO 170 Министерства труда. Не работайте без разрешения: это может привести к отмене ВНЖ и запрету въезда." },
+    ],
+    links: [trWorkPermit, trCSGB, trSGKScope, trGIB, trIskur],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.housing", theme: "budget", icon: "House",
+    title: "Турция: жильё в Стамбуле",
+    summary: "Договор аренды, налоговый номер, коммунальные услуги, страхование от землетрясений и адрес.",
+    steps: [
+      { id: "contract", title: "Заключите письменный договор", detail: "Договор аренды (kira sözleşmesi) нужен для ВНЖ и регистрации адреса. Проверьте собственника по документу о праве собственности (tapu), сумму залога и порядок повышения аренды." },
+      { id: "address", title: "Проверьте, можно ли зарегистрироваться по адресу", detail: "Перед подписанием уточните в миграционной службе, принимают ли в этом районе адрес для ВНЖ иностранцев: в некоторых кварталах регистрация ограничена." },
+      { id: "utilities", title: "Переоформите коммунальные услуги", detail: "Электричество, газ и воду обычно переоформляют на арендатора. Для договоров понадобятся налоговый номер или YKN и договор аренды." },
+      { id: "dask", title: "Страхование от землетрясений", detail: "Обязательная страховка жилья от землетрясений (ZDS, бывшая DASK) оформляется на собственника. Арендатор не может оформить её на себя, но проверяют её при подключении электричества и воды — спросите полис у арендодателя." },
+      { id: "scams", title: "Не попадитесь мошенникам", detail: "Не переводите деньги до осмотра квартиры и проверки собственника. Сохраняйте договор, расписки и фото состояния жилья при заезде." },
+    ],
+    links: [trGoc, trDASK, trTaxNumber, trAssembly],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.health", theme: "health", icon: "Stethoscope",
+    title: "Турция: медицина и страховка",
+    summary: "Страховка для ВНЖ, SGK для работающих, добровольное GSS, запись к врачу и экстренная помощь.",
+    steps: [
+      { id: "insurance", title: "Страховка для ВНЖ", detail: "Медицинская страховка на весь срок требуется для большинства видов ВНЖ и для бессрочного ВНЖ. Требования к полису уточните на сайте миграционной службы." },
+      { id: "sgk", title: "Медицина через работу", detail: "Работающие по трудовому договору застрахованы в SGK и получают медицинскую помощь по общему медстрахованию." },
+      { id: "gss", title: "Добровольное GSS", detail: "Иностранцы, которые непрерывно живут в Турции не меньше года, могут по заявлению подключиться к общему медстрахованию (GSS) SGK." },
+      { id: "doctor", title: "Запись к врачу", detail: "В государственные больницы записываются через систему MHRS (сайт, приложение или телефон 182). Результаты анализов и рецепты видны в e-Nabız." },
+      { id: "112", title: "Экстренная помощь — 112", detail: "При угрозе жизни звоните 112. Аптеки ночью и в выходные работают по графику дежурств (nöbetçi eczane)." },
+    ],
+    links: [trGSS, trSGKScope, trSaglik, trENabiz, tr112],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.school", theme: "family", icon: "GraduationCap",
+    title: "Турция: дети и школа",
+    summary: "Семейный ВНЖ, запись в государственную школу, турецкий язык и признание дипломов.",
+    steps: [
+      { id: "family", title: "Семейный ВНЖ", detail: "Дети иностранца с ВНЖ получают семейный ВНЖ (aile ikamet izni). До 18 лет он даёт право учиться в начальной и средней школе без студенческого ВНЖ. Для семейного ВНЖ нужна медстраховка на всех членов семьи." },
+      { id: "enrol", title: "Запишите ребёнка в школу", detail: "За местом в государственной школе обращайтесь в ближайшую школу или районное управление образования (İlçe Milli Eğitim). Понадобятся документ ребёнка с YKN и документы о прежнем обучении." },
+      { id: "language", title: "Обучение на турецком", detail: "В государственных школах обучение идёт на турецком. Узнайте в школе о поддержке для детей, которые ещё не говорят по-турецки; есть также частные и международные школы." },
+      { id: "recognition", title: "Признание документов об образовании", detail: "Для перевода из иностранной школы может понадобиться признание (denklik) в управлении образования. Иностранные вузовские дипломы признаёт YÖK." },
+    ],
+    links: [trMEB, trIstanbulMEB, trYOK, trGoc],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.driving", theme: "auto", icon: "Car",
+    title: "Турция: водительские права",
+    summary: "Езда с иностранными правами и обмен на турецкие в управлении NVİ.",
+    steps: [
+      { id: "foreign", title: "Иностранные права", detail: "Иностранцы могут ездить по своим правам ограниченное время после въезда; живущим в Турции по ВНЖ права обычно нужно обменять. Точный срок для вашей ситуации уточните в NVİ." },
+      { id: "exchange", title: "Обмен на турецкие права", detail: "Обмен иностранных прав проводят управления NVİ (Nüfus ve Vatandaşlık İşleri) по записи. Обычно нужны оригинал прав с нотариальным переводом, медицинская справка и фото." },
+      { id: "translation", title: "Перевод", detail: "Переводы документов делают присяжные переводчики (yeminli tercüman) и заверяет нотариус." },
+      { id: "rules", title: "Правила дороги", detail: "Штрафы и баллы проверяйте в e-Devlet. При ДТП звоните 112." },
+    ],
+    links: [trNVI, trNonCitizens, tr112],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.status", theme: "language", icon: "IdCard",
+    title: "Турция: продление ВНЖ и бессрочный ВНЖ",
+    summary: "Сроки продления, перерывы в проживании, условия бессрочного ВНЖ и последствия просрочки.",
+    steps: [
+      { id: "renew", title: "Продлевайте ВНЖ вовремя", detail: "Заявление на продление подаётся в e-İkamet не раньше чем за 60 дней до окончания ВНЖ и в любом случае до его истечения. После подачи выдаётся документ, с которым можно оставаться в Турции до решения." },
+      { id: "gaps", title: "Следите за выездами", detail: "Выезды из Турции дольше 6 месяцев за год или больше 1 года за последние 5 лет прерывают проживание — прежние сроки не засчитываются." },
+      { id: "long", title: "Бессрочный ВНЖ", detail: "Бессрочный ВНЖ (uzun dönem ikamet izni) выдаётся после 8 лет непрерывного проживания по ВНЖ. Условия: без социальной помощи последние 3 года, достаточный и регулярный доход, действующая медстраховка. Обладателям гуманитарного ВНЖ и временной защиты переход недоступен." },
+      { id: "overstay", title: "Не допускайте просрочки", detail: "За нарушение срока пребывания при выезде взимается штраф и может быть установлен запрет на въезд." },
+    ],
+    links: [trEIkamet, trLaw6458, trGoc, trImmigrationGuide],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "tr.emergency", theme: "safety", icon: "Phone",
+    title: "Турция: экстренная помощь",
+    summary: "Номера экстренных служб и горячих линий Турции.",
+    steps: [
+      { id: "112", title: "112 — скорая, полиция, пожарные", detail: "Единый номер экстренных служб. Звонок бесплатный." },
+      { id: "170", title: "ALO 170 — трудовые права и SGK", detail: "Линия Министерства труда по вопросам работы и социального страхования." },
+      { id: "153", title: "153 — городские службы Стамбула", detail: "Линия мэрии Стамбула (İBB) по городским проблемам: транспорт, дороги, коммунальные службы." },
+      { id: "125", title: "ALO DASK 125", detail: "Вопросы по обязательному страхованию от землетрясений." },
+      { id: "quake", title: "Землетрясение", detail: "Заранее найдите пункт сбора в сервисе AFAD на e-Devlet. Во время толчков: «пригнись, укройся, держись»." },
+      { id: "consulate", title: "Консульство вашей страны", detail: "При утере паспорта, аресте или чрезвычайной ситуации обращайтесь в консульство своей страны в Стамбуле. Сохраните контакты заранее." },
+    ],
+    links: [tr112, trAFAD, trAssembly, trDASK],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.first30", theme: "city", icon: "CalendarCheck",
+    title: "ОАЭ: первые 30 дней",
+    summary: "Рабочая виза, медосмотр, Emirates ID, Ejari и DEWA, банк, SIM-карта и транспорт в Дубае.",
+    steps: [
+      { id: "visa", title: "Пройдите шаги резидентской визы", detail: "Для работников процесс запускает работодатель: разрешение на въезд, медосмотр, биометрия, Emirates ID и разрешение на проживание. Заявители от 18 лет проходят медосмотр и проверку безопасности.",
+        checklist: ["Паспорт", "Фотография", "Разрешение на въезд", "Медицинская страховка"] },
+      { id: "eid", title: "Получите Emirates ID", detail: "Emirates ID обязателен для всех резидентов, включая детей. Он нужен для банка, SIM-карты, аренды и госуслуг; срок карты совпадает со сроком визы." },
+      { id: "uaepass", title: "Настройте UAE PASS", detail: "UAE PASS — цифровая личность для входа на госпорталы, в том числе u.ae, и для подписания документов." },
+      { id: "ejari", title: "Зарегистрируйте аренду в Ejari", detail: "Договор аренды в Дубае регистрируют в Ejari Земельного департамента — на сайте, в приложении Dubai REST или в центрах Trustee. Регистрация обязательна для подключения коммунальных услуг." },
+      { id: "dewa", title: "Подключите электричество и воду", detail: "После регистрации в Ejari DEWA присылает письмо с данными о залоге и ссылкой на оплату." },
+      { id: "bank", title: "Откройте банковский счёт", detail: "Банки обычно просят Emirates ID, резидентскую визу, паспорт и справку о зарплате; иногда — подтверждение адреса." },
+      { id: "transport", title: "Купите карту nol", detail: "В метро, автобусах и трамвае Дубая платят картой nol. Именная карта Blue подходит резидентам; Gold даёт доступ в вагон Gold Class." },
+    ],
+    links: [aeICPFaq, aeWorkVisa, aeEmiratesID, aeEjari, aeUtilities, aeBanking, aeNol],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.work", theme: "work", icon: "Briefcase",
+    title: "ОАЭ: работа и налоги",
+    summary: "Разрешение MOHRE, срочный трудовой договор, WPS, ILOE, выплата при увольнении и отсутствие подоходного налога.",
+    steps: [
+      { id: "permit", title: "Работайте только с разрешением", detail: "Работать в ОАЭ без действующего разрешения на работу MOHRE незаконно. Заявление подаёт работодатель." },
+      { id: "contract", title: "Проверьте трудовой договор", detail: "В частном секторе заключаются срочные трудовые договоры. Сверьте должность и зарплату с оффером. Испытательный срок — не больше 6 месяцев." },
+      { id: "wps", title: "Зарплата через WPS", detail: "Компании, зарегистрированные в MOHRE, обязаны платить зарплату в срок через систему защиты заработной платы (WPS) — на банковский счёт." },
+      { id: "iloe", title: "Подпишитесь на ILOE", detail: "Страхование от потери работы (ILOE) обязательно для работников частного и федерального госсектора. За неподписку и неуплату взносов назначается штраф. Освобождены, например, инвесторы, домашние работники и лица младше 18 лет." },
+      { id: "gratuity", title: "Выплата при увольнении", detail: "После года работы положена выплата за выслугу (gratuity). Работодатель должен выплатить зарплату, остальные суммы и gratuity в течение 14 дней после окончания работы." },
+      { id: "tax", title: "Налоги", detail: "Подоходного налога для физических лиц в ОАЭ нет; действует НДС 5%. Налоговые обязанности в стране гражданства уточните отдельно." },
+      { id: "complaint", title: "Если нарушают права", detail: "Трудовые споры: колл-центр MOHRE 80084, сайт и приложение MOHRE. Сначала MOHRE пытается урегулировать спор, затем передаёт дело в суд." },
+    ],
+    links: [aeWorkPermits, aeContracts, aeWages, aeILOE, aeGratuity, aeTax, aeLabourDispute],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.housing", theme: "budget", icon: "House",
+    title: "ОАЭ: жильё в Дубае",
+    summary: "Договор аренды, Ejari, DEWA и защита от мошенников.",
+    steps: [
+      { id: "contract", title: "Подпишите договор аренды", detail: "Проверьте в договоре срок, сумму, количество платежей, залог и кто отвечает за обслуживание." },
+      { id: "ejari", title: "Зарегистрируйте договор в Ejari", detail: "Регистрация договора в Ejari обязательна. Подать заявку может арендатор — онлайн, в приложении Dubai REST или в центре Trustee. Ejari нужен для подключения DEWA; заверенный договор аренды понадобится и для семейной визы." },
+      { id: "dewa", title: "DEWA и залог", detail: "Электричество и воду подключают после Ejari: DEWA пришлёт письмо со ссылкой на оплату залога." },
+      { id: "scams", title: "Не попадитесь мошенникам", detail: "Не платите до осмотра жилья и проверки, что арендодатель или агент вправе сдавать объект. Сохраняйте договор, квитанции и фото при заезде." },
+    ],
+    links: [aeEjari, aeLeasing, aeUtilities],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.health", theme: "health", icon: "Stethoscope",
+    title: "ОАЭ: медицина и страховка",
+    summary: "Обязательная страховка в Дубае, медосмотр для визы и экстренная помощь.",
+    steps: [
+      { id: "insurance", title: "Страховка обязательна", detail: "В Дубае работодатель обязан застраховать работника, а спонсор — членов семьи. С 1 января 2025 года страховка работников частного сектора и домашних работников стала условием выдачи и продления ВНЖ по всей стране." },
+      { id: "medical", title: "Медосмотр для визы", detail: "Для резидентской визы заявители от 18 лет проходят медосмотр. В Дубае его проводят центры Dubai Health (Salem). При продлении все резиденты проходят скрининг на туберкулёз." },
+      { id: "network", title: "Пользуйтесь сетью страховщика", detail: "Уточните, какие клиники и аптеки входят в сеть вашей страховки и какую часть оплачиваете сами." },
+      { id: "emergency", title: "Экстренная помощь — 998", detail: "Скорая помощь — 998, полиция — 999. В экстренном случае помощь оказывают независимо от страховки." },
+    ],
+    links: [aeHealthInsurance, aeMedical, aeFitnessCentres, aeEmergencyNumbers],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.school", theme: "family", icon: "GraduationCap",
+    title: "ОАЭ: дети и школа",
+    summary: "Семейная виза, частные школы под надзором KHDA и условия приёма в государственные школы.",
+    steps: [
+      { id: "visa", title: "Оформите семейную визу", detail: "Резидент может спонсировать супруга, незамужних дочерей, сыновей до 25 лет и детей с особыми потребностями при минимальной зарплате, установленной ICP/GDRFA. Условия меняются — проверяйте на u.ae." },
+      { id: "private", title: "Частные школы", detail: "Большинство детей иностранцев учатся в частных школах. В Дубае их инспектирует KHDA: рейтинги от Outstanding до Very Weak, от рейтинга зависит допустимое повышение платы." },
+      { id: "public", title: "Государственные школы", detail: "Иностранцы могут учиться в государственных школах за плату и при условиях: например, родитель работает в госструктуре, высокие оценки, ограничение доли иностранных учеников. Обучение — на арабском." },
+      { id: "apply", title: "Подавайте заявки заранее", detail: "Места в популярных школах заканчиваются быстро. Подготовьте Emirates ID ребёнка, документы о прежнем обучении и прививках." },
+    ],
+    links: [aeFamilyVisa, aeKHDARole, aePrivateSchools, aePublicSchools],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.driving", theme: "auto", icon: "Car",
+    title: "ОАЭ: водительские права",
+    summary: "Когда можно ездить с иностранными правами, обмен в RTA и обучение в автошколе.",
+    steps: [
+      { id: "visitor", title: "Туристам", detail: "По визе посетителя в Дубае можно ездить только с правами стран GCC или стран из списка RTA." },
+      { id: "exchange", title: "Обмен прав для резидентов", detail: "Резиденты из примерно 60 стран из списка RTA могут обменять действующие права без экзаменов (нужна проверка зрения). Для части стран обмен доступен только гражданам этой страны и только для легковых авто; для некоторых нужен заверенный перевод." },
+      { id: "school", title: "Если обмен невозможен", detail: "Нужно пройти обучение в зарегистрированной автошколе и сдать все экзамены." },
+      { id: "salik", title: "Платные дороги и штрафы", detail: "Проезд через ворота Salik на дорогах Дубая платный. Штрафы проверяйте в приложении RTA или Dubai Police." },
+    ],
+    links: [aeLicence, aeLicenceExchange],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.status", theme: "language", icon: "IdCard",
+    title: "ОАЭ: продление визы и долгосрочный статус",
+    summary: "Продление визы и Emirates ID, льготный период, штрафы за просрочку, Golden и Green Visa.",
+    steps: [
+      { id: "renew", title: "Продлевайте визу и Emirates ID", detail: "Рабочая виза выдаётся на 2 года и продлевается. Emirates ID можно продлить за 6 месяцев до окончания; при отмене визы Emirates ID аннулируется автоматически." },
+      { id: "grace", title: "Льготный период", detail: "После отмены или окончания ВНЖ даётся льготный период — до 6 месяцев в зависимости от категории. За это время смените статус или выезжайте." },
+      { id: "fines", title: "Проверяйте штрафы", detail: "За просрочку пребывания начисляются штрафы. Проверить их можно на сайте GDRFA по номеру файла, Emirates ID или паспорта." },
+      { id: "longterm", title: "Golden и Green Visa", detail: "Постоянного ВНЖ в ОАЭ нет — долгосрочные визы продлеваемые. Golden Visa на 5 или 10 лет: инвесторы, предприниматели, таланты и редкие специалисты, выпускники. Green Visa на 5 лет: квалифицированные специалисты, фрилансеры, инвесторы." },
+    ],
+    links: [aeResidenceRules, aeEmiratesID, aeFines, aeGolden, aeGreen, aeGDRFA],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+  {
+    id: "ae.emergency", theme: "safety", icon: "Phone",
+    title: "ОАЭ: экстренная помощь",
+    summary: "Номера экстренных служб и горячих линий ОАЭ.",
+    steps: [
+      { id: "999", title: "999 — полиция", detail: "Экстренный вызов полиции, круглосуточно." },
+      { id: "998", title: "998 — скорая помощь", detail: "Вызов скорой медицинской помощи." },
+      { id: "997", title: "997 — пожарные (гражданская оборона)", detail: "Пожар и спасательные операции." },
+      { id: "991", title: "991 — DEWA", detail: "Аварии электро- и водоснабжения в Дубае." },
+      { id: "80084", title: "80084 — трудовые споры MOHRE", detail: "Бесплатная линия консультаций и трудовых жалоб." },
+      { id: "consulate", title: "Консульство вашей страны", detail: "При утере паспорта, аресте или чрезвычайной ситуации обращайтесь в консульство своей страны в Дубае. Сохраните контакты заранее." },
+    ],
+    links: [aeEmergencyNumbers, aeLabourDispute],
+    notice: COUNTRY_GUIDE_NOTICE,
+  },
+];
+
+const PREFIX: Partial<Record<CityID, string>> = { "new-york": "us", london: "uk", paris: "fr", istanbul: "tr", dubai: "ae" };
+
+/** Step-by-step guides for an international destination (iOS `GuideLibrary.guides(for:)`). */
+export const countryGuidesFor = (city: CityID): Guide[] => {
+  const prefix = PREFIX[city];
+  return prefix ? COUNTRY_GUIDES.filter((guide) => guide.id.startsWith(`${prefix}.`) && !guide.id.endsWith(".emergency")) : [];
+};
+
+/** Emergency numbers for an international destination (iOS `GuideLibrary.emergencyGuide(for:)`). */
+export const emergencyGuideFor = (city: CityID): Guide | undefined => {
+  const prefix = PREFIX[city];
+  return prefix ? COUNTRY_GUIDES.find((guide) => guide.id === `${prefix}.emergency`) : undefined;
+};

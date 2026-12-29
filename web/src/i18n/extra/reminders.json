@@ -1,0 +1,247 @@
+{
+  "В день срока": {
+    "en": "On the due date",
+    "kk": "Мерзім күні",
+    "tr": "Son gün",
+    "zh": "到期当天",
+    "hi": "समय-सीमा के दिन"
+  },
+  "За %lld дн.": {
+    "en": "%lld days before",
+    "kk": "%lld күн бұрын",
+    "tr": "%lld gün önce",
+    "zh": "提前 %lld 天",
+    "hi": "%lld दिन पहले"
+  },
+  "Напоминания о сроках": {
+    "en": "Deadline reminders",
+    "kk": "Мерзімдер туралы еске салғыштар",
+    "tr": "Son tarih hatırlatıcıları",
+    "zh": "期限提醒",
+    "hi": "समय-सीमा रिमाइंडर"
+  },
+  "Получайте напоминания о сроках регистрации, визы и документов на email и телефон — даже когда сайт и приложение закрыты.": {
+    "en": "Get reminders about registration, visa and document deadlines by email and on your phone — even when the website and the app are closed.",
+    "kk": "Тіркеу, виза және құжат мерзімдері туралы еске салуларды email мен телефонға алыңыз — сайт пен қосымша жабық болса да.",
+    "tr": "Kayıt, vize ve belge son tarihleriyle ilgili hatırlatmaları e-posta ve telefonunuza alın — site ve uygulama kapalıyken bile.",
+    "zh": "通过邮件和手机接收登记、签证和证件期限提醒——即使网站和应用已关闭。",
+    "hi": "पंजीकरण, वीज़ा और दस्तावेज़ों की समय-सीमा के रिमाइंडर ईमेल और फ़ोन पर पाएँ — तब भी, जब वेबसाइट और ऐप बंद हों।"
+  },
+  "Вы отписались от email-напоминаний. Включить их снова можно на этой странице.": {
+    "en": "You have unsubscribed from email reminders. You can turn them back on on this page.",
+    "kk": "Сіз email-еске салулардан бас тарттыңыз. Оларды осы бетте қайта қосуға болады.",
+    "tr": "E-posta hatırlatmalarından çıktınız. Bunları bu sayfadan yeniden açabilirsiniz.",
+    "zh": "您已退订邮件提醒。可以在此页面重新开启。",
+    "hi": "आपने ईमेल रिमाइंडर की सदस्यता छोड़ दी है। आप इन्हें इसी पेज पर फिर से चालू कर सकते हैं।"
+  },
+  "Войдите, чтобы получать напоминания": {
+    "en": "Sign in to get reminders",
+    "kk": "Еске салулар алу үшін кіріңіз",
+    "tr": "Hatırlatma almak için giriş yapın",
+    "zh": "登录以接收提醒",
+    "hi": "रिमाइंडर पाने के लिए साइन इन करें"
+  },
+  "Напоминания строятся по срокам из календаря легализации и проверки документов, сохранённым в вашем аккаунте на iPhone или на сайте.": {
+    "en": "Reminders are based on the deadlines from the legalization calendar and the document check saved to your account on iPhone or on the website.",
+    "kk": "Еске салулар iPhone-да немесе сайтта аккаунтыңызда сақталған заңдастыру күнтізбесі мен құжаттарды тексерудегі мерзімдер бойынша жасалады.",
+    "tr": "Hatırlatmalar, iPhone'da veya web sitesinde hesabınıza kaydedilen yasallaştırma takvimi ve belge kontrolündeki son tarihlere göre oluşturulur.",
+    "zh": "提醒依据您在 iPhone 或网站上保存到账户中的合法化日历和证件检查中的期限生成。",
+    "hi": "रिमाइंडर आपके खाते में iPhone या वेबसाइट पर सहेजे गए वैधीकरण कैलेंडर और दस्तावेज़ जाँच की समय-सीमाओं के आधार पर बनते हैं।"
+  },
+  "Каналы": {
+    "en": "Channels",
+    "kk": "Арналар",
+    "tr": "Kanallar",
+    "zh": "通知方式",
+    "hi": "चैनल"
+  },
+  "В аккаунте нет email — письма отправить некуда.": {
+    "en": "Your account has no email address, so there is nowhere to send emails.",
+    "kk": "Аккаунтта email жоқ — хат жіберетін жер жоқ.",
+    "tr": "Hesabınızda e-posta adresi yok, bu yüzden e-posta gönderilemez.",
+    "zh": "您的账户没有邮箱地址，无法发送邮件。",
+    "hi": "आपके खाते में कोई ईमेल नहीं है, इसलिए ईमेल भेजे नहीं जा सकते।"
+  },
+  "Push-уведомления в браузере": {
+    "en": "Browser push notifications",
+    "kk": "Браузердегі push-хабарламалар",
+    "tr": "Tarayıcı anlık bildirimleri",
+    "zh": "浏览器推送通知",
+    "hi": "ब्राउज़र पुश सूचनाएँ"
+  },
+  "Включены на этом устройстве.": {
+    "en": "Enabled on this device.",
+    "kk": "Осы құрылғыда қосулы.",
+    "tr": "Bu cihazda açık.",
+    "zh": "已在此设备上开启。",
+    "hi": "इस डिवाइस पर चालू हैं।"
+  },
+  "Уведомления запрещены в настройках браузера. Разрешите их для этого сайта и обновите страницу.": {
+    "en": "Notifications are blocked in your browser settings. Allow them for this site and reload the page.",
+    "kk": "Хабарламаларға браузер баптауларында тыйым салынған. Оларға осы сайт үшін рұқсат беріп, бетті жаңартыңыз.",
+    "tr": "Bildirimler tarayıcı ayarlarında engellenmiş. Bu site için izin verin ve sayfayı yenileyin.",
+    "zh": "浏览器设置中已禁止通知。请为本网站允许通知并刷新页面。",
+    "hi": "ब्राउज़र सेटिंग्स में सूचनाएँ बंद हैं। इस साइट के लिए अनुमति दें और पेज रीफ़्रेश करें।"
+  },
+  "На iPhone добавьте сайт на экран «Домой» (Поделиться → На экран «Домой»), откройте его оттуда и включите уведомления.": {
+    "en": "On iPhone, add the site to your Home Screen (Share → Add to Home Screen), open it from there and turn on notifications.",
+    "kk": "iPhone-да сайтты «Басты экранға» қосыңыз (Бөлісу → «Басты экранға»), оны сол жерден ашып, хабарламаларды қосыңыз.",
+    "tr": "iPhone'da siteyi Ana Ekrana ekleyin (Paylaş → Ana Ekrana Ekle), oradan açın ve bildirimleri açın.",
+    "zh": "在 iPhone 上，请将网站添加到主屏幕（分享 → 添加到主屏幕），从主屏幕打开后再开启通知。",
+    "hi": "iPhone पर साइट को होम स्क्रीन पर जोड़ें (शेयर → होम स्क्रीन पर जोड़ें), वहाँ से खोलें और सूचनाएँ चालू करें।"
+  },
+  "Этот браузер не поддерживает push-уведомления.": {
+    "en": "This browser does not support push notifications.",
+    "kk": "Бұл браузер push-хабарламаларды қолдамайды.",
+    "tr": "Bu tarayıcı anlık bildirimleri desteklemiyor.",
+    "zh": "此浏览器不支持推送通知。",
+    "hi": "यह ब्राउज़र पुश सूचनाओं का समर्थन नहीं करता।"
+  },
+  "Придут на это устройство, даже если вкладка закрыта.": {
+    "en": "They will arrive on this device even when the tab is closed.",
+    "kk": "Қойынды жабық болса да, осы құрылғыға келеді.",
+    "tr": "Sekme kapalı olsa bile bu cihaza gelir.",
+    "zh": "即使标签页已关闭，也会发送到此设备。",
+    "hi": "टैब बंद होने पर भी ये इस डिवाइस पर आएँगी।"
+  },
+  "Выключить": {
+    "en": "Turn off",
+    "kk": "Өшіру",
+    "tr": "Kapat",
+    "zh": "关闭",
+    "hi": "बंद करें"
+  },
+  "Включить": {
+    "en": "Turn on",
+    "kk": "Қосу",
+    "tr": "Aç",
+    "zh": "开启",
+    "hi": "चालू करें"
+  },
+  "Когда напоминать": {
+    "en": "When to remind",
+    "kk": "Қашан еске салу керек",
+    "tr": "Ne zaman hatırlatılsın",
+    "zh": "提醒时间",
+    "hi": "कब याद दिलाएँ"
+  },
+  "Напоминания отправляются раз в день, около 08:00 по времени Казахстана. Если срок добавлен поздно, придёт одно напоминание о ближайшем этапе.": {
+    "en": "Reminders are sent once a day, around 08:00 Kazakhstan time. If a deadline is added late, you will get one reminder for the nearest stage.",
+    "kk": "Еске салулар күніне бір рет, Қазақстан уақытымен шамамен 08:00-де жіберіледі. Мерзім кеш қосылса, ең жақын кезең туралы бір еске салу келеді.",
+    "tr": "Hatırlatmalar günde bir kez, Kazakistan saatiyle 08:00 civarında gönderilir. Son tarih geç eklenirse en yakın aşama için tek bir hatırlatma gelir.",
+    "zh": "提醒每天发送一次，约在哈萨克斯坦时间 08:00。如果期限添加得较晚，将只针对最近的阶段发送一次提醒。",
+    "hi": "रिमाइंडर दिन में एक बार, कज़ाख़स्तान समय के अनुसार लगभग 08:00 बजे भेजे जाते हैं। अगर समय-सीमा देर से जोड़ी गई, तो सबसे नज़दीकी चरण के लिए एक रिमाइंडर आएगा।"
+  },
+  "Отправить тестовое напоминание": {
+    "en": "Send a test reminder",
+    "kk": "Сынақ еске салуын жіберу",
+    "tr": "Test hatırlatması gönder",
+    "zh": "发送测试提醒",
+    "hi": "टेस्ट रिमाइंडर भेजें"
+  },
+  "О чём напоминаем": {
+    "en": "What we remind you about",
+    "kk": "Не туралы еске саламыз",
+    "tr": "Neleri hatırlatıyoruz",
+    "zh": "提醒内容",
+    "hi": "हम किस बारे में याद दिलाते हैं"
+  },
+  "Уведомление о прибытии, регистрация, окончание визы и статуса": {
+    "en": "Arrival notification, registration, visa and status expiry",
+    "kk": "Келу туралы хабарлама, тіркеу, виза мен мәртебенің аяқталуы",
+    "tr": "Varış bildirimi, kayıt, vize ve statü bitişi",
+    "zh": "抵达通知、登记、签证和身份到期",
+    "hi": "आगमन सूचना, पंजीकरण, वीज़ा और स्टेटस की समाप्ति"
+  },
+  "Сроки действия паспорта, ВНЖ и других документов": {
+    "en": "Expiry dates of your passport, residence permit and other documents",
+    "kk": "Төлқұжаттың, ықтиярхаттың және басқа құжаттардың жарамдылық мерзімдері",
+    "tr": "Pasaport, oturma izni ve diğer belgelerin geçerlilik süreleri",
+    "zh": "护照、居留许可及其他证件的有效期",
+    "hi": "पासपोर्ट, निवास परमिट और अन्य दस्तावेज़ों की वैधता तिथियाँ"
+  },
+  "Сроки синхронизируются с аккаунтом, когда вы вошли на iPhone или на сайте. Выполненные сроки не напоминаются. MigraHelp не подаёт документы за вас — проверяйте даты в официальных источниках.": {
+    "en": "Deadlines sync with your account when you are signed in on iPhone or on the website. Completed deadlines are not reminded. MigraHelp does not file documents for you — check dates with official sources.",
+    "kk": "iPhone-да немесе сайтта кірген кезде мерзімдер аккаунтпен синхрондалады. Орындалған мерзімдер туралы еске салынбайды. MigraHelp сіз үшін құжат тапсырмайды — күндерді ресми дереккөздерден тексеріңіз.",
+    "tr": "iPhone'da veya web sitesinde giriş yaptığınızda son tarihler hesabınızla senkronize edilir. Tamamlanan son tarihler hatırlatılmaz. MigraHelp sizin yerinize belge sunmaz — tarihleri resmi kaynaklardan kontrol edin.",
+    "zh": "在 iPhone 或网站上登录后，期限会与账户同步。已完成的期限不会提醒。MigraHelp 不会代您提交材料——请通过官方来源核实日期。",
+    "hi": "iPhone या वेबसाइट पर साइन इन होने पर समय-सीमाएँ आपके खाते से सिंक होती हैं। पूरी हो चुकी समय-सीमाओं का रिमाइंडर नहीं आता। MigraHelp आपकी ओर से दस्तावेज़ जमा नहीं करता — तारीख़ें आधिकारिक स्रोतों से जाँचें।"
+  },
+  "Ссылка для отписки недействительна. Войдите и отключите письма в настройках.": {
+    "en": "The unsubscribe link is invalid. Sign in and turn off emails in the settings.",
+    "kk": "Бас тарту сілтемесі жарамсыз. Кіріп, баптауларда хаттарды өшіріңіз.",
+    "tr": "Abonelikten çıkma bağlantısı geçersiz. Giriş yapın ve ayarlardan e-postaları kapatın.",
+    "zh": "退订链接无效。请登录后在设置中关闭邮件。",
+    "hi": "सदस्यता छोड़ने का लिंक अमान्य है। साइन इन करें और सेटिंग्स में ईमेल बंद करें।"
+  },
+  "Не удалось сохранить настройки. Попробуйте ещё раз.": {
+    "en": "Could not save the settings. Please try again.",
+    "kk": "Баптауларды сақтау мүмкін болмады. Қайталап көріңіз.",
+    "tr": "Ayarlar kaydedilemedi. Lütfen tekrar deneyin.",
+    "zh": "无法保存设置，请重试。",
+    "hi": "सेटिंग्स सहेजी नहीं जा सकीं। कृपया फिर से कोशिश करें।"
+  },
+  "Push-уведомления пока не настроены на сайте.": {
+    "en": "Push notifications are not set up on the website yet.",
+    "kk": "Сайтта push-хабарламалар әзірге бапталмаған.",
+    "tr": "Anlık bildirimler sitede henüz yapılandırılmadı.",
+    "zh": "网站尚未配置推送通知。",
+    "hi": "वेबसाइट पर पुश सूचनाएँ अभी सेट नहीं की गई हैं।"
+  },
+  "Push-уведомления включены на этом устройстве.": {
+    "en": "Push notifications are enabled on this device.",
+    "kk": "Push-хабарламалар осы құрылғыда қосылды.",
+    "tr": "Anlık bildirimler bu cihazda açıldı.",
+    "zh": "已在此设备上开启推送通知。",
+    "hi": "इस डिवाइस पर पुश सूचनाएँ चालू हो गई हैं।"
+  },
+  "Не удалось включить push-уведомления. Проверьте разрешения браузера и попробуйте ещё раз.": {
+    "en": "Could not enable push notifications. Check your browser permissions and try again.",
+    "kk": "Push-хабарламаларды қосу мүмкін болмады. Браузер рұқсаттарын тексеріп, қайталап көріңіз.",
+    "tr": "Anlık bildirimler açılamadı. Tarayıcı izinlerini kontrol edip tekrar deneyin.",
+    "zh": "无法开启推送通知。请检查浏览器权限后重试。",
+    "hi": "पुश सूचनाएँ चालू नहीं हो सकीं। ब्राउज़र अनुमतियाँ जाँचें और फिर से कोशिश करें।"
+  },
+  "Тестовое напоминание отправлено. Проверьте почту и уведомления.": {
+    "en": "Test reminder sent. Check your email and notifications.",
+    "kk": "Сынақ еске салуы жіберілді. Поштаңыз бен хабарламаларды тексеріңіз.",
+    "tr": "Test hatırlatması gönderildi. E-postanızı ve bildirimlerinizi kontrol edin.",
+    "zh": "测试提醒已发送。请查看邮箱和通知。",
+    "hi": "टेस्ट रिमाइंडर भेज दिया गया। अपना ईमेल और सूचनाएँ देखें।"
+  },
+  "Нечего отправить: включите письма или push-уведомления.": {
+    "en": "Nothing to send: turn on emails or push notifications.",
+    "kk": "Жіберетін ештеңе жоқ: хаттарды немесе push-хабарламаларды қосыңыз.",
+    "tr": "Gönderilecek bir şey yok: e-postaları veya anlık bildirimleri açın.",
+    "zh": "无可发送：请开启邮件或推送通知。",
+    "hi": "भेजने के लिए कुछ नहीं: ईमेल या पुश सूचनाएँ चालू करें।"
+  },
+  "Не удалось отправить тест.": {
+    "en": "Could not send the test.",
+    "kk": "Сынақты жіберу мүмкін болмады.",
+    "tr": "Test gönderilemedi.",
+    "zh": "无法发送测试。",
+    "hi": "टेस्ट भेजा नहीं जा सका।"
+  },
+  "Слишком много тестовых отправок. Попробуйте через час.": {
+    "en": "Too many test sends. Try again in an hour.",
+    "kk": "Сынақ жіберулер тым көп. Бір сағаттан кейін қайталап көріңіз.",
+    "tr": "Çok fazla test gönderimi yapıldı. Bir saat sonra tekrar deneyin.",
+    "zh": "测试发送次数过多，请一小时后再试。",
+    "hi": "बहुत अधिक टेस्ट भेजे गए। एक घंटे बाद फिर से कोशिश करें।"
+  },
+  "Получайте напоминания о сроках на email и телефон": {
+    "en": "Get deadline reminders by email and on your phone",
+    "kk": "Мерзімдер туралы еске салуларды email мен телефонға алыңыз",
+    "tr": "Son tarih hatırlatmalarını e-posta ve telefonunuza alın",
+    "zh": "通过邮件和手机接收期限提醒",
+    "hi": "समय-सीमा रिमाइंडर ईमेल और फ़ोन पर पाएँ"
+  },
+  "Даже когда сайт и приложение закрыты": {
+    "en": "Even when the website and the app are closed",
+    "kk": "Сайт пен қосымша жабық болса да",
+    "tr": "Site ve uygulama kapalıyken bile",
+    "zh": "即使网站和应用已关闭",
+    "hi": "तब भी, जब वेबसाइट और ऐप बंद हों"
+  }
+}

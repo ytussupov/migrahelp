@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MigraHelp — poster (English, Amir's layout)</title>
+<style>
+  /* A0 portrait in pt. English version of "MigraHelp_poster_RU_Amir 2.pdf".
+     The top 494 pt are covered by the official KIMEP header (compose.swift). */
+  :root {
+    --indigo: #2b2a7a;
+    --indigo-text: #2f2c8f;
+    --orange: #e8a24a;
+    --tint: #ecebf8;
+    --warm: #fbf0e0;
+    --bg: #f4f2ee;
+    --ink: #24252b;
+    --muted: #6b6c75;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 2384px; height: 3370px; overflow: hidden; }
+  body { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; color: var(--ink);
+         background: var(--bg); -webkit-font-smoothing: antialiased; display: flex; flex-direction: column; }
+  .ph { background: #fde7a6; padding: 0 6px; border-radius: 4px; }
+
+  /* ---------- Title band ---------- */
+  .band { margin-top: 494px; height: 322px; background: #fff; border-bottom: 7px solid var(--orange);
+          display: flex; align-items: center; padding: 0 96px; gap: 40px; flex: none; }
+  .icon { width: 180px; height: 180px; border-radius: 40px; }
+  .brand { flex: 1; }
+  .brand h1 { font-size: 104px; font-weight: 800; color: var(--indigo-text); letter-spacing: -2px; line-height: 1; }
+  .brand p { font-size: 40px; font-weight: 700; margin-top: 18px; }
+  .people { text-align: right; }
+  .person b { display: block; font-size: 35px; font-weight: 700; }
+  .person span { display: block; font-size: 25px; color: var(--muted); margin-top: 2px; }
+  .person + .person { margin-top: 18px; }
+  .track { display: inline-block; margin-top: 18px; background: var(--indigo); color: #fff; font-size: 22px; font-weight: 700;
+           padding: 9px 22px; border-radius: 30px; }
+
+  /* ---------- Columns ---------- */
+  main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 37px; padding: 46px 96px 84px; }
+  .col { display: flex; flex-direction: column; gap: 37px; }
+  .col > .card:last-child { flex: 1; }
+  .card { background: #fff; border-radius: 22px; overflow: hidden; }
+  .card h2 { background: var(--indigo); color: #fff; font-size: 40px; font-weight: 800; padding: 22px 34px;
+             display: flex; align-items: center; gap: 18px; }
+  .card h2 .n { width: 46px; height: 46px; border-radius: 50%; background: var(--orange); color: var(--indigo);
+                font-size: 26px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex: none; }
+  .body { padding: 30px 34px 34px; }
+  p, li { font-size: 29px; line-height: 1.5; }
+  p + p { margin-top: 10px; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  ul li { padding-left: 34px; position: relative; }
+  ul li::before { content: "•"; position: absolute; left: 8px; color: var(--indigo-text); font-weight: 700; }
+  ol { list-style: none; counter-reset: o; display: flex; flex-direction: column; gap: 6px; }
+  ol li { counter-increment: o; padding-left: 38px; position: relative; }
+  ol li::before { content: counter(o) "."; position: absolute; left: 0; color: var(--indigo-text); font-weight: 700; }
+  .lead { font-weight: 700; margin-top: 14px; }
+  h3 { font-size: 32px; font-weight: 800; color: var(--indigo-text); margin: 26px 0 12px; }
+  h3:first-child { margin-top: 0; }
+
+  /* ---------- Methodology steps ---------- */
+  .step { display: flex; align-items: center; gap: 26px; background: var(--tint); border-radius: 12px; padding: 16px 22px; font-size: 29px; }
+  .step b { color: var(--indigo-text); font-size: 31px; width: 24px; }
+  .step.dark { background: var(--indigo); color: #fff; } .step.dark b { color: var(--orange); }
+  .down { text-align: center; color: var(--indigo-text); font-size: 24px; line-height: 1; padding: 6px 0; }
+
+  /* ---------- Results ---------- */
+  .tiles3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .tiles2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+  .tile { background: var(--tint); border-radius: 14px; padding: 18px 18px 20px; }
+  .tile .v { font-size: 56px; font-weight: 800; color: var(--indigo-text); line-height: 1.05; }
+  .tile .c { font-size: 22px; line-height: 1.35; margin-top: 8px; }
+  .tile.warm { background: var(--warm); } .tile.warm .v { color: var(--ink); }
+  .demo { margin-top: 16px; }
+
+  /* ---------- References ---------- */
+  .refs { display: grid; grid-template-columns: 1fr 440px; gap: 30px; align-items: start; }
+  .refs li { font-size: 21px; line-height: 1.45; padding-left: 26px; }
+  .qr img { width: 440px; display: block; }
+  .qr p { font-size: 26px; text-align: center; margin-top: 8px; font-weight: 700; color: var(--indigo-text); }
+</style>
+</head>
+<body>
+
+<section class="band">
+  <img class="icon" src="icon.png" alt="">
+  <div class="brand">
+    <h1>MigraHelp</h1>
+    <p>Don’t guess, don’t struggle — MigraHelp with AI</p>
+  </div>
+  <div class="people">
+    <div class="person"><b>Amir Mukhametkali</b><span>Lyceum No. 28, Almaty</span></div>
+    <div class="person"><b>Yersain Tussupov</b><span>PhysTech Almaty School, Almaty</span></div>
+    <span class="track">Track: AI for Social Good</span>
+  </div>
+</section>
+
+<main>
+  <div class="col">
+    <section class="card">
+      <h2>Abstract</h2>
+      <div class="body">
+        <p>Migrants and kandas in Kazakhstan struggle to find accurate rules on registration, residence permits and other procedures, and general chatbots are often wrong. <b>MigraHelp</b> is an iOS app whose AI assistant answers only from official documents, cites the source of every answer and says so when no source exists. The app also checks contracts for risky clauses.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">1</span>Introduction</h2>
+      <div class="body">
+        <ul>
+          <li>In 2025, <b>16,805</b> people received kandas status; <b>1.16 million</b> have returned since 1991 [5].</li>
+          <li>Information is spread across government websites and chats and is often out of date.</li>
+          <li>A missed registration deadline can lead to a fine or deportation [4].</li>
+          <li>General chatbots can confidently give wrong answers [2].</li>
+        </ul>
+        <p class="lead">No existing tool answers in several languages and shows the source of every answer.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">2</span>Objectives</h2>
+      <div class="body">
+        <ol>
+          <li>Answer only from official sources, with a citation.</li>
+          <li>Find risky clauses in rental and employment contracts.</li>
+          <li>Support 5 languages: Kazakh, Russian, English, Chinese, Turkish.</li>
+          <li>Measure accuracy on real questions from migrants.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">★</span>Link to the track</h2>
+      <div class="body">
+        <p><b>Local communities:</b> we help migrants and kandas in Almaty.</p>
+        <p><b>Accessibility:</b> information in several languages, with a link to the source.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">5</span>Conclusion</h2>
+      <div class="body">
+        <p>Answering only from reviewed sources and refusing honestly makes AI more reliable for legal questions. The project helps migrants, kandas and their families.</p>
+        <p><b>Limitations:</b> the corpus is updated by hand; Almaty and iOS only for now; the app does not replace a lawyer.</p>
+        <p><b>Next:</b> other cities, Android, partnership with kandas adaptation centres.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="card">
+      <h2><span class="n">3</span>Methodology</h2>
+      <div class="body">
+        <h3>How the AI answers a question (RAG [1])</h3>
+        <div class="step"><b>1</b>The user asks a question in their own language</div>
+        <div class="down">↓</div>
+        <div class="step"><b>2</b>Search in a reviewed base of laws and government portals</div>
+        <div class="down">↓</div>
+        <div class="step dark"><b>3</b>The AI writes an answer only from the texts it found</div>
+        <div class="down">↓</div>
+        <div class="step"><b>4</b>Answer with a citation — or an honest refusal if no source exists</div>
+        <h3>Contract check</h3>
+        <p>Photo or PDF → text recognition (OCR) → search for relevant laws → report on risky clauses. The contract text is not stored.</p>
+        <h3>Technology</h3>
+        <p>SwiftUI (iOS), Supabase, an LLM API, OCR, 2GIS / Apple Maps. Protection against prompt injection [3].</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">4</span>Results</h2>
+      <div class="body">
+        <div class="tiles3">
+          <div class="tile"><div class="v">18</div><div class="c">server functions</div></div>
+          <div class="tile"><div class="v">20</div><div class="c">official sources</div></div>
+          <div class="tile"><div class="v">5</div><div class="c">languages</div></div>
+        </div>
+        <div class="tiles2">
+          <div class="tile warm"><div class="v">8</div><div class="c">place categories on the Almaty map</div></div>
+          <div class="tile warm"><div class="v">3</div><div class="c">contract types checked: rental, employment, other</div></div>
+        </div>
+        <p class="demo">Working iOS app, live demo at our table. <b>Coming soon to the App Store.</b></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>References</h2>
+      <div class="body refs">
+        <ol>
+          <li>Lewis, P. et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. <i>NeurIPS 33.</i></li>
+          <li>Ji, Z. et al. (2023). Survey of hallucination in natural language generation. <i>ACM Computing Surveys</i>, 55(12).</li>
+          <li>Greshake, K. et al. (2023). Not what you’ve signed up for: compromising real-world LLM-integrated applications with indirect prompt injection. <i>AISec '23.</i></li>
+          <li>Law of the Republic of Kazakhstan No. 477-IV “On Migration of the Population” (2011, as amended).</li>
+          <li>Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan, via Zakon.kz (28 January 2026). Kandas statistics for 2025.</li>
+        </ol>
+        <div class="qr"><img src="qr.png" alt="QR code: migrahelp-eight.vercel.app"><p>Scan to try MigraHelp</p></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+</body>
+</html>

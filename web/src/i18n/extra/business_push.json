@@ -1,0 +1,79 @@
+{
+  "Загрузите таблицу сотрудников в формате Excel (.xlsx) или CSV. Одна строка — один документ сотрудника (у сотрудника может быть несколько строк). Колонки распознаются автоматически: ФИО, Гражданство, Должность, Отдел, Документ, Номер (последние 4), Дата выдачи, Действует до.": {
+    "en": "Upload your employee table as Excel (.xlsx) or CSV. One row = one document of an employee (an employee may have several rows). Columns are detected automatically: Full name, Citizenship, Position, Department, Document, Number (last 4), Issue date, Valid until.",
+    "kk": "Қызметкерлер кестесін Excel (.xlsx) немесе CSV форматында жүктеңіз. Бір жол — қызметкердің бір құжаты (бір қызметкердің бірнеше жолы болуы мүмкін). Бағандар автоматты түрде анықталады: ТАӘ, Азаматтығы, Лауазымы, Бөлім, Құжат, Нөмір (соңғы 4), Берілген күні, Жарамдылық мерзімі.",
+    "tr": "Çalışan tablonuzu Excel (.xlsx) veya CSV olarak yükleyin. Bir satır = bir çalışanın bir belgesi (bir çalışanın birden fazla satırı olabilir). Sütunlar otomatik tanınır: Ad soyad, Vatandaşlık, Pozisyon, Departman, Belge, Numara (son 4), Veriliş tarihi, Geçerlilik sonu.",
+    "zh": "请以 Excel（.xlsx）或 CSV 格式上传员工表。每行 = 员工的一份证件（一名员工可以有多行）。系统会自动识别列：姓名、国籍、职位、部门、证件、号码（后 4 位）、签发日期、有效期至。",
+    "hi": "कर्मचारी तालिका Excel (.xlsx) या CSV में अपलोड करें। एक पंक्ति = कर्मचारी का एक दस्तावेज़ (एक कर्मचारी की कई पंक्तियाँ हो सकती हैं)। कॉलम अपने आप पहचाने जाते हैं: पूरा नाम, नागरिकता, पद, विभाग, दस्तावेज़, नंबर (अंतिम 4), जारी होने की तारीख, तक वैध।"
+  },
+  "Файл Excel можно загрузить как есть: первая строка листа — заголовки колонок. Даты — ячейки-даты Excel, ДД.ММ.ГГГГ или ГГГГ-ММ-ДД.": {
+    "en": "You can upload the Excel file as is: the first row of the sheet holds the column headers. Dates: Excel date cells, DD.MM.YYYY or YYYY-MM-DD.",
+    "kk": "Excel файлын сол күйінде жүктей беруге болады: парақтың бірінші жолы — баған тақырыптары. Күндер — Excel күн ұяшықтары, КК.АА.ЖЖЖЖ немесе ЖЖЖЖ-АА-КК.",
+    "tr": "Excel dosyasını olduğu gibi yükleyebilirsiniz: sayfanın ilk satırı sütun başlıklarıdır. Tarihler: Excel tarih hücreleri, GG.AA.YYYY veya YYYY-AA-GG.",
+    "zh": "可以直接上传 Excel 文件：工作表的第一行为列标题。日期可以是 Excel 日期单元格、DD.MM.YYYY 或 YYYY-MM-DD。",
+    "hi": "Excel फ़ाइल को जैसी है वैसी ही अपलोड कर सकते हैं: शीट की पहली पंक्ति में कॉलम शीर्षक हों। तारीखें: Excel की तारीख वाली सेल, DD.MM.YYYY या YYYY-MM-DD।"
+  },
+  "Этот формат Excel не поддерживается. Сохраните файл как «Книга Excel (.xlsx)» или CSV и загрузите снова.": {
+    "en": "This Excel format isn't supported. Save the file as “Excel Workbook (.xlsx)” or CSV and upload it again.",
+    "kk": "Бұл Excel форматына қолдау көрсетілмейді. Файлды «Excel кітабы (.xlsx)» немесе CSV ретінде сақтап, қайта жүктеңіз.",
+    "tr": "Bu Excel biçimi desteklenmiyor. Dosyayı “Excel Çalışma Kitabı (.xlsx)” veya CSV olarak kaydedip yeniden yükleyin.",
+    "zh": "不支持此 Excel 格式。请将文件另存为“Excel 工作簿（.xlsx）”或 CSV 后重新上传。",
+    "hi": "यह Excel फ़ॉर्मैट समर्थित नहीं है। फ़ाइल को “Excel वर्कबुक (.xlsx)” या CSV के रूप में सहेजें और फिर से अपलोड करें।"
+  },
+  "Файл слишком большой (максимум 5 МБ).": {
+    "en": "The file is too large (maximum 5 MB).",
+    "kk": "Файл тым үлкен (ең көбі 5 МБ).",
+    "tr": "Dosya çok büyük (en fazla 5 MB).",
+    "zh": "文件过大（最大 5 MB）。",
+    "hi": "फ़ाइल बहुत बड़ी है (अधिकतम 5 MB)।"
+  },
+  "Не удалось прочитать файл Excel. Проверьте, что это файл .xlsx, или сохраните его как CSV.": {
+    "en": "Couldn't read the Excel file. Make sure it is an .xlsx file, or save it as CSV.",
+    "kk": "Excel файлын оқу мүмкін болмады. Оның .xlsx файлы екенін тексеріңіз немесе оны CSV ретінде сақтаңыз.",
+    "tr": "Excel dosyası okunamadı. Dosyanın .xlsx olduğundan emin olun veya CSV olarak kaydedin.",
+    "zh": "无法读取 Excel 文件。请确认它是 .xlsx 文件，或将其另存为 CSV。",
+    "hi": "Excel फ़ाइल पढ़ी नहीं जा सकी। जाँचें कि यह .xlsx फ़ाइल है, या इसे CSV के रूप में सहेजें।"
+  },
+  "Лист Excel": {
+    "en": "Excel sheet",
+    "kk": "Excel парағы",
+    "tr": "Excel sayfası",
+    "zh": "Excel 工作表",
+    "hi": "Excel शीट"
+  },
+  "Лист %@": {
+    "en": "Sheet %@",
+    "kk": "%@-парақ",
+    "tr": "Sayfa %@",
+    "zh": "工作表 %@",
+    "hi": "शीट %@"
+  },
+  "Добавьте сотрудников вручную или импортируйте список из Excel или CSV.": {
+    "en": "Add employees manually or import a list from Excel or CSV.",
+    "kk": "Қызметкерлерді қолмен қосыңыз немесе тізімді Excel не CSV файлынан импорттаңыз.",
+    "tr": "Çalışanları elle ekleyin veya listeyi Excel ya da CSV'den içe aktarın.",
+    "zh": "手动添加员工，或从 Excel 或 CSV 导入名单。",
+    "hi": "कर्मचारियों को मैन्युअल रूप से जोड़ें या Excel या CSV से सूची आयात करें।"
+  },
+  "Включить уведомления в браузере": {
+    "en": "Turn on browser notifications",
+    "kk": "Браузерде хабарландыруларды қосу",
+    "tr": "Tarayıcı bildirimlerini aç",
+    "zh": "开启浏览器通知",
+    "hi": "ब्राउज़र सूचनाएँ चालू करें"
+  },
+  "Уведомление о документах, у которых подошёл срок, придёт на это устройство, даже если вкладка закрыта.": {
+    "en": "Alerts about documents that are due will arrive on this device, even when the tab is closed.",
+    "kk": "Мерзімі жақындаған құжаттар туралы хабарландыру бұл құрылғыға қойынды жабық болса да келеді.",
+    "tr": "Süresi yaklaşan belgelerle ilgili bildirimler, sekme kapalı olsa bile bu cihaza gelir.",
+    "zh": "即使标签页已关闭，证件到期提醒也会推送到此设备。",
+    "hi": "जिन दस्तावेज़ों की समय-सीमा आ गई है, उनकी सूचना इस डिवाइस पर आएगी, भले ही टैब बंद हो।"
+  },
+  "Уведомления о новых оплатах Kaspi и заявках бизнеса придут на это устройство, даже если вкладка закрыта.": {
+    "en": "Alerts about new Kaspi payments and business leads will arrive on this device, even when the tab is closed.",
+    "kk": "Жаңа Kaspi төлемдері мен бизнес өтінімдері туралы хабарландырулар бұл құрылғыға қойынды жабық болса да келеді.",
+    "tr": "Yeni Kaspi ödemeleri ve kurumsal talepler hakkındaki bildirimler, sekme kapalı olsa bile bu cihaza gelir.",
+    "zh": "即使标签页已关闭，新的 Kaspi 付款和企业咨询通知也会推送到此设备。",
+    "hi": "नए Kaspi भुगतानों और बिज़नेस आवेदनों की सूचनाएँ इस डिवाइस पर आएँगी, भले ही टैब बंद हो।"
+  }
+}

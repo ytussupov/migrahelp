@@ -1,0 +1,79 @@
+{
+  "Не удалось определить геопозицию. Можно искать без неё.": {
+    "en": "Couldn't determine your location. You can search without it.",
+    "kk": "Геолокацияны анықтау мүмкін болмады. Онсыз да іздеуге болады.",
+    "tr": "Konumunuz belirlenemedi. Konum olmadan da arayabilirsiniz.",
+    "zh": "无法确定您的位置。您也可以不使用定位进行搜索。",
+    "hi": "आपका स्थान निर्धारित नहीं हो सका। आप इसके बिना भी खोज सकते हैं।"
+  },
+  "Напоминание сохранено. Уведомления за 30, 7 и 1 день придут в приложении MigraHelp на iPhone с тем же аккаунтом. На компьютере скачайте событие календаря (.ics).": {
+    "en": "Reminder saved. Alerts 30, 7 and 1 day before will come from the MigraHelp app on an iPhone signed in to the same account. On a computer, download the calendar event (.ics).",
+    "kk": "Еске салғыш сақталды. 30, 7 және 1 күн бұрынғы хабарландырулар сол аккаунтпен кірген iPhone-дағы MigraHelp қолданбасына келеді. Компьютерде күнтізбе оқиғасын (.ics) жүктеп алыңыз.",
+    "tr": "Hatırlatıcı kaydedildi. 30, 7 ve 1 gün önceki bildirimler aynı hesapla giriş yapılmış iPhone'daki MigraHelp uygulamasından gelir. Bilgisayarda takvim etkinliğini (.ics) indirin.",
+    "zh": "提醒已保存。提前 30、7 和 1 天的通知将通过登录同一账户的 iPhone 上的 MigraHelp 应用发送。在电脑上，请下载日历事件（.ics）。",
+    "hi": "रिमाइंडर सहेजा गया। 30, 7 और 1 दिन पहले की सूचनाएँ उसी खाते से साइन इन किए गए iPhone पर MigraHelp ऐप में आएँगी। कंप्यूटर पर कैलेंडर इवेंट (.ics) डाउनलोड करें।"
+  },
+  "Укажите дату окончания документа — покажем, сколько осталось, и напомним заранее.": {
+    "en": "Enter the document's expiry date — we'll show how much time is left and remind you in advance.",
+    "kk": "Құжаттың аяқталу күнін көрсетіңіз — қанша уақыт қалғанын көрсетіп, алдын ала еске саламыз.",
+    "tr": "Belgenin son geçerlilik tarihini girin — ne kadar süre kaldığını gösterip önceden hatırlatalım.",
+    "zh": "输入证件的到期日期——我们会显示剩余时间并提前提醒您。",
+    "hi": "दस्तावेज़ की समाप्ति तिथि दर्ज करें — हम दिखाएँगे कि कितना समय बचा है और पहले से याद दिलाएँगे।"
+  },
+  "Дата хранится в вашем аккаунте MigraHelp. Сверяйте её с документом.": {
+    "en": "The date is stored in your MigraHelp account. Double-check it against the document.",
+    "kk": "Күн MigraHelp аккаунтыңызда сақталады. Оны құжатпен салыстырыңыз.",
+    "tr": "Tarih MigraHelp hesabınızda saklanır. Belgeyle karşılaştırarak kontrol edin.",
+    "zh": "日期保存在您的 MigraHelp 账户中。请与证件核对。",
+    "hi": "तिथि आपके MigraHelp खाते में सहेजी जाती है। इसे दस्तावेज़ से मिलाकर जाँचें।"
+  },
+  "Войдите, чтобы сверить документы из сейфа": {
+    "en": "Sign in to check the documents in your vault",
+    "kk": "Қоймадағы құжаттарды салыстыру үшін кіріңіз",
+    "tr": "Kasanızdaki belgeleri kontrol etmek için giriş yapın",
+    "zh": "登录以核对保险箱中的证件",
+    "hi": "अपनी तिजोरी के दस्तावेज़ जाँचने के लिए साइन इन करें"
+  },
+  "Скачать событие календаря (.ics)": {
+    "en": "Download calendar event (.ics)",
+    "kk": "Күнтізбе оқиғасын жүктеу (.ics)",
+    "tr": "Takvim etkinliğini indir (.ics)",
+    "zh": "下载日历事件（.ics）",
+    "hi": "कैलेंडर इवेंट डाउनलोड करें (.ics)"
+  },
+  "Скачать все сроки (.ics)": {
+    "en": "Download all deadlines (.ics)",
+    "kk": "Барлық мерзімдерді жүктеу (.ics)",
+    "tr": "Tüm son tarihleri indir (.ics)",
+    "zh": "下载全部期限（.ics）",
+    "hi": "सभी समय-सीमाएँ डाउनलोड करें (.ics)"
+  },
+  "Сформировать документ": {
+    "en": "Generate document",
+    "kk": "Құжатты жасау",
+    "tr": "Belgeyi oluştur",
+    "zh": "生成文件",
+    "hi": "दस्तावेज़ बनाएँ"
+  },
+  "Сохранить как PDF / распечатать": {
+    "en": "Save as PDF / print",
+    "kk": "PDF ретінде сақтау / басып шығару",
+    "tr": "PDF olarak kaydet / yazdır",
+    "zh": "另存为 PDF / 打印",
+    "hi": "PDF के रूप में सहेजें / प्रिंट करें"
+  },
+  "Не удалось подготовить черновик. Попробуйте ещё раз.": {
+    "en": "Couldn't prepare the draft. Please try again.",
+    "kk": "Жобаны дайындау мүмкін болмады. Қайталап көріңіз.",
+    "tr": "Taslak hazırlanamadı. Lütfen tekrar deneyin.",
+    "zh": "无法生成草稿，请重试。",
+    "hi": "मसौदा तैयार नहीं हो सका। कृपया फिर से प्रयास करें।"
+  },
+  "Звонок начнётся только после нажатия и подтверждения на вашем устройстве.": {
+    "en": "The call starts only after you tap and confirm it on your device.",
+    "kk": "Қоңырау тек басып, құрылғыңызда растағаннан кейін басталады.",
+    "tr": "Arama yalnızca dokunup cihazınızda onayladıktan sonra başlar.",
+    "zh": "只有在您点击并在设备上确认后才会拨打电话。",
+    "hi": "कॉल केवल टैप करने और आपके डिवाइस पर पुष्टि करने के बाद ही शुरू होगी।"
+  }
+}

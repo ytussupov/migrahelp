@@ -1,0 +1,121 @@
+{
+  "Premium активен": {
+    "en": "Premium is active",
+    "kk": "Premium белсенді",
+    "tr": "Premium etkin",
+    "zh": "Premium 已激活",
+    "hi": "Premium सक्रिय है"
+  },
+  "Веб-подписку, оформленную на сайте, можно отменить, написав в поддержку; она также отменяется при удалении аккаунта.": {
+    "en": "A subscription bought on the website can be canceled by writing to support; it is also canceled when you delete your account.",
+    "kk": "Сайтта рәсімделген веб-жазылымды қолдау қызметіне жазу арқылы тоқтатуға болады; ол аккаунтты жойғанда да тоқтатылады.",
+    "tr": "Web sitesinden alınan abonelik destek ekibine yazarak iptal edilebilir; hesabınızı sildiğinizde de iptal edilir.",
+    "zh": "在网站上购买的订阅可通过联系支持取消；删除账户时也会自动取消。",
+    "hi": "वेबसाइट पर ली गई सदस्यता सहायता टीम को लिखकर रद्द की जा सकती है; खाता हटाने पर भी यह रद्द हो जाती है।"
+  },
+  "Великобритания": {
+    "en": "United Kingdom",
+    "kk": "Ұлыбритания",
+    "tr": "Birleşik Krallık",
+    "zh": "英国",
+    "hi": "यूनाइटेड किंगडम"
+  },
+  "Франция": {
+    "en": "France",
+    "kk": "Франция",
+    "tr": "Fransa",
+    "zh": "法国",
+    "hi": "फ़्रांस"
+  },
+  "Вход через Apple": {
+    "en": "Sign in with Apple",
+    "kk": "Apple арқылы кіру",
+    "tr": "Apple ile giriş yap",
+    "zh": "通过 Apple 登录",
+    "hi": "Apple से साइन इन करें"
+  },
+  "Регистрация через Apple": {
+    "en": "Sign up with Apple",
+    "kk": "Apple арқылы тіркелу",
+    "tr": "Apple ile kaydol",
+    "zh": "通过 Apple 注册",
+    "hi": "Apple से साइन अप करें"
+  },
+  "Можно загрузить только PDF или изображение (JPEG, PNG, HEIC).": {
+    "en": "Only PDF or image files (JPEG, PNG, HEIC) can be uploaded.",
+    "kk": "Тек PDF немесе сурет (JPEG, PNG, HEIC) жүктеуге болады.",
+    "tr": "Yalnızca PDF veya görsel (JPEG, PNG, HEIC) yüklenebilir.",
+    "zh": "只能上传 PDF 或图片（JPEG、PNG、HEIC）。",
+    "hi": "केवल PDF या छवि (JPEG, PNG, HEIC) अपलोड की जा सकती है।"
+  },
+  "Файл больше 20 МБ.": {
+    "en": "The file is larger than 20 MB.",
+    "kk": "Файл 20 МБ-тан үлкен.",
+    "tr": "Dosya 20 MB'tan büyük.",
+    "zh": "文件大于 20 MB。",
+    "hi": "फ़ाइल 20 MB से बड़ी है।"
+  },
+  "Мы отправили письмо со ссылкой. Откройте его в этом браузере или введите код из письма.": {
+    "en": "We sent you an email with a link. Open it in this browser or enter the code from the email.",
+    "kk": "Сілтемесі бар хат жібердік. Оны осы браузерде ашыңыз немесе хаттағы кодты енгізіңіз.",
+    "tr": "Bağlantı içeren bir e-posta gönderdik. Bu tarayıcıda açın veya e-postadaki kodu girin.",
+    "zh": "我们已发送含链接的邮件。请在此浏览器中打开，或输入邮件中的验证码。",
+    "hi": "हमने लिंक वाला ईमेल भेजा है। इसे इसी ब्राउज़र में खोलें या ईमेल का कोड दर्ज करें।"
+  },
+  "На сайте Premium оплачивается картой через Stripe. Подписка продлевается автоматически каждый месяц; при удалении аккаунта веб-подписка отменяется.": {
+    "en": "On the website, Premium is paid by card via Stripe. The subscription renews automatically every month; deleting your account cancels the web subscription.",
+    "kk": "Сайтта Premium Stripe арқылы картамен төленеді. Жазылым ай сайын автоматты түрде ұзартылады; аккаунтты жойғанда веб-жазылым тоқтатылады.",
+    "tr": "Web sitesinde Premium, Stripe üzerinden kartla ödenir. Abonelik her ay otomatik yenilenir; hesabınızı silmek web aboneliğini iptal eder.",
+    "zh": "在网站上，Premium 通过 Stripe 用银行卡支付。订阅每月自动续订；删除账户会取消网页订阅。",
+    "hi": "वेबसाइट पर Premium का भुगतान Stripe के ज़रिए कार्ड से होता है। सदस्यता हर महीने अपने-आप नवीनीकृत होती है; खाता हटाने पर वेब सदस्यता रद्द हो जाती है।"
+  },
+  "Не удалось завершить вход. Откройте ссылку в том же браузере, где начинали вход, или введите код из письма.": {
+    "en": "Could not finish signing in. Open the link in the same browser where you started, or enter the code from the email.",
+    "kk": "Кіруді аяқтау мүмкін болмады. Сілтемені кіруді бастаған браузерде ашыңыз немесе хаттағы кодты енгізіңіз.",
+    "tr": "Giriş tamamlanamadı. Bağlantıyı girişe başladığınız tarayıcıda açın veya e-postadaki kodu girin.",
+    "zh": "无法完成登录。请在开始登录的同一浏览器中打开链接，或输入邮件中的验证码。",
+    "hi": "साइन इन पूरा नहीं हो सका। लिंक उसी ब्राउज़र में खोलें जहाँ आपने शुरू किया था, या ईमेल का कोड दर्ज करें।"
+  },
+  "Оплата отменена. Деньги не списаны.": {
+    "en": "Payment canceled. You were not charged.",
+    "kk": "Төлемнен бас тартылды. Ақша алынған жоқ.",
+    "tr": "Ödeme iptal edildi. Ücret alınmadı.",
+    "zh": "付款已取消，未产生扣款。",
+    "hi": "भुगतान रद्द किया गया। कोई राशि नहीं ली गई।"
+  },
+  "Оплата прошла. Premium станет активен в течение минуты.": {
+    "en": "Payment successful. Premium will be active within a minute.",
+    "kk": "Төлем өтті. Premium бір минут ішінде белсендіріледі.",
+    "tr": "Ödeme başarılı. Premium bir dakika içinde etkinleşecek.",
+    "zh": "付款成功。Premium 将在一分钟内激活。",
+    "hi": "भुगतान सफल रहा। Premium एक मिनट में सक्रिय हो जाएगा।"
+  },
+  "Повторить вход": {
+    "en": "Try signing in again",
+    "kk": "Қайта кіру",
+    "tr": "Tekrar giriş yap",
+    "zh": "重新登录",
+    "hi": "फिर से साइन इन करें"
+  },
+  "Подписка, оформленная на iPhone, управляется в настройках Apple ID.": {
+    "en": "A subscription bought on iPhone is managed in your Apple ID settings.",
+    "kk": "iPhone-да рәсімделген жазылым Apple ID баптауларында басқарылады.",
+    "tr": "iPhone'da alınan abonelik Apple Hesabı ayarlarından yönetilir.",
+    "zh": "在 iPhone 上购买的订阅请在 Apple ID 设置中管理。",
+    "hi": "iPhone पर ली गई सदस्यता Apple ID सेटिंग्स में प्रबंधित होती है।"
+  },
+  "Сессия хранится в этом браузере.": {
+    "en": "The session is stored in this browser.",
+    "kk": "Сеанс осы браузерде сақталады.",
+    "tr": "Oturum bu tarayıcıda saklanır.",
+    "zh": "会话保存在此浏览器中。",
+    "hi": "सत्र इसी ब्राउज़र में संग्रहीत है।"
+  },
+  "Ссылка для смены пароля устарела или открыта в другом браузере. Запросите новое письмо или введите код из письма.": {
+    "en": "The password reset link has expired or was opened in another browser. Request a new email or enter the code from the email.",
+    "kk": "Құпиясөзді ауыстыру сілтемесі ескірген немесе басқа браузерде ашылған. Жаңа хат сұратыңыз немесе хаттағы кодты енгізіңіз.",
+    "tr": "Şifre sıfırlama bağlantısının süresi dolmuş veya başka bir tarayıcıda açılmış. Yeni bir e-posta isteyin veya e-postadaki kodu girin.",
+    "zh": "重置密码链接已过期或在其他浏览器中打开。请重新发送邮件或输入邮件中的验证码。",
+    "hi": "पासवर्ड बदलने का लिंक पुराना हो गया है या किसी अन्य ब्राउज़र में खोला गया। नया ईमेल मँगाएँ या ईमेल का कोड दर्ज करें।"
+  }
+}

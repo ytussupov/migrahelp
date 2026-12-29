@@ -1,0 +1,667 @@
+{
+  "AI-проверка документа": {
+    "en": "AI document check",
+    "kk": "Құжатты AI арқылы тексеру",
+    "tr": "Yapay zekâ ile belge kontrolü",
+    "zh": "AI 文件检查",
+    "hi": "AI दस्तावेज़ जाँच"
+  },
+  "Загрузите фото, PDF или текст заявления — AI найдёт пустые поля, расхождения в написании имени, истёкшие даты, неверные форматы и отсутствие подписи, перевода или апостиля.": {
+    "en": "Upload a photo, PDF or the text of your application — AI will find empty fields, name spelling mismatches, expired dates, wrong formats and missing signatures, translations or apostilles.",
+    "kk": "Өтініштің фотосын, PDF-ін немесе мәтінін жүктеңіз — AI бос өрістерді, аты-жөнінің жазылуындағы сәйкессіздікті, мерзімі өткен күндерді, қате пішімдерді және қолтаңбаның, аударманың не апостильдің жоқтығын табады.",
+    "tr": "Başvurunuzun fotoğrafını, PDF'ini veya metnini yükleyin — yapay zekâ boş alanları, isim yazımındaki uyumsuzlukları, süresi geçmiş tarihleri, hatalı biçimleri ve eksik imza, tercüme veya apostili bulur.",
+    "zh": "上传申请的照片、PDF 或文本——AI 会找出空白字段、姓名拼写不一致、过期日期、格式错误以及缺少的签名、翻译或海牙认证。",
+    "hi": "अपने आवेदन की फ़ोटो, PDF या टेक्स्ट अपलोड करें — AI खाली फ़ील्ड, नाम की वर्तनी में अंतर, समाप्त तिथियाँ, गलत प्रारूप और गायब हस्ताक्षर, अनुवाद या एपोस्टिल ढूँढेगा।"
+  },
+  "Заявление или анкета": {
+    "en": "Application or form",
+    "kk": "Өтініш немесе сауалнама",
+    "tr": "Başvuru veya form",
+    "zh": "申请书或表格",
+    "hi": "आवेदन या फ़ॉर्म"
+  },
+  "Паспорт": {
+    "en": "Passport",
+    "kk": "Төлқұжат",
+    "tr": "Pasaport",
+    "zh": "护照",
+    "hi": "पासपोर्ट"
+  },
+  "Виза": {
+    "en": "Visa",
+    "kk": "Виза",
+    "tr": "Vize",
+    "zh": "签证",
+    "hi": "वीज़ा"
+  },
+  "Вид на жительство": {
+    "en": "Residence permit",
+    "kk": "Тұруға ықтиярхат",
+    "tr": "Oturma izni",
+    "zh": "居留许可",
+    "hi": "निवास परमिट"
+  },
+  "Разрешение на работу": {
+    "en": "Work permit",
+    "kk": "Жұмыс істеуге рұқсат",
+    "tr": "Çalışma izni",
+    "zh": "工作许可",
+    "hi": "वर्क परमिट"
+  },
+  "Миграционная карта / регистрация": {
+    "en": "Migration card / registration",
+    "kk": "Көші-қон картасы / тіркеу",
+    "tr": "Göç kartı / kayıt",
+    "zh": "移民卡 / 登记",
+    "hi": "माइग्रेशन कार्ड / पंजीकरण"
+  },
+  "Нотариальный перевод": {
+    "en": "Notarized translation",
+    "kk": "Нотариат куәландырған аударма",
+    "tr": "Noter onaylı tercüme",
+    "zh": "公证翻译",
+    "hi": "नोटरीकृत अनुवाद"
+  },
+  "Свидетельство (рождение, брак)": {
+    "en": "Certificate (birth, marriage)",
+    "kk": "Куәлік (туу, неке)",
+    "tr": "Belge (doğum, evlilik)",
+    "zh": "证明（出生、婚姻）",
+    "hi": "प्रमाणपत्र (जन्म, विवाह)"
+  },
+  "Диплом или аттестат": {
+    "en": "Diploma or school certificate",
+    "kk": "Диплом немесе аттестат",
+    "tr": "Diploma veya mezuniyet belgesi",
+    "zh": "毕业证书或学历证明",
+    "hi": "डिप्लोमा या प्रमाणपत्र"
+  },
+  "Выписка из банка / справка о доходах": {
+    "en": "Bank statement / proof of income",
+    "kk": "Банк үзінді көшірмесі / табыс туралы анықтама",
+    "tr": "Banka hesap dökümü / gelir belgesi",
+    "zh": "银行流水 / 收入证明",
+    "hi": "बैंक स्टेटमेंट / आय प्रमाण"
+  },
+  "Другой документ": {
+    "en": "Other document",
+    "kk": "Басқа құжат",
+    "tr": "Diğer belge",
+    "zh": "其他文件",
+    "hi": "अन्य दस्तावेज़"
+  },
+  "Казахстан": {
+    "en": "Kazakhstan",
+    "kk": "Қазақстан",
+    "tr": "Kazakistan",
+    "zh": "哈萨克斯坦",
+    "hi": "कज़ाखस्तान"
+  },
+  "Россия": {
+    "en": "Russia",
+    "kk": "Ресей",
+    "tr": "Rusya",
+    "zh": "俄罗斯",
+    "hi": "रूस"
+  },
+  "Узбекистан": {
+    "en": "Uzbekistan",
+    "kk": "Өзбекстан",
+    "tr": "Özbekistan",
+    "zh": "乌兹别克斯坦",
+    "hi": "उज़्बेकिस्तान"
+  },
+  "Кыргызстан": {
+    "en": "Kyrgyzstan",
+    "kk": "Қырғызстан",
+    "tr": "Kırgızistan",
+    "zh": "吉尔吉斯斯坦",
+    "hi": "किर्गिज़स्तान"
+  },
+  "Турция": {
+    "en": "Türkiye",
+    "kk": "Түркия",
+    "tr": "Türkiye",
+    "zh": "土耳其",
+    "hi": "तुर्किये"
+  },
+  "ОАЭ": {
+    "en": "UAE",
+    "kk": "БАӘ",
+    "tr": "BAE",
+    "zh": "阿联酋",
+    "hi": "यूएई"
+  },
+  "США": {
+    "en": "USA",
+    "kk": "АҚШ",
+    "tr": "ABD",
+    "zh": "美国",
+    "hi": "अमेरिका"
+  },
+  "Великобритания": {
+    "en": "United Kingdom",
+    "kk": "Ұлыбритания",
+    "tr": "Birleşik Krallık",
+    "zh": "英国",
+    "hi": "यूनाइटेड किंगडम"
+  },
+  "Франция": {
+    "en": "France",
+    "kk": "Франция",
+    "tr": "Fransa",
+    "zh": "法国",
+    "hi": "फ़्रांस"
+  },
+  "Германия": {
+    "en": "Germany",
+    "kk": "Германия",
+    "tr": "Almanya",
+    "zh": "德国",
+    "hi": "जर्मनी"
+  },
+  "Другая страна": {
+    "en": "Other country",
+    "kk": "Басқа ел",
+    "tr": "Başka bir ülke",
+    "zh": "其他国家",
+    "hi": "अन्य देश"
+  },
+  "Поддерживаются JPEG, PNG, WebP и PDF.": {
+    "en": "JPEG, PNG, WebP and PDF are supported.",
+    "kk": "JPEG, PNG, WebP және PDF қолдау көрсетіледі.",
+    "tr": "JPEG, PNG, WebP ve PDF desteklenir.",
+    "zh": "支持 JPEG、PNG、WebP 和 PDF。",
+    "hi": "JPEG, PNG, WebP और PDF समर्थित हैं।"
+  },
+  "Файл больше 8 МБ. Сожмите фото или загрузите меньше страниц.": {
+    "en": "The file is larger than 8 MB. Compress the photo or upload fewer pages.",
+    "kk": "Файл 8 МБ-тан үлкен. Фотоны сығыңыз немесе азырақ бет жүктеңіз.",
+    "tr": "Dosya 8 MB'tan büyük. Fotoğrafı sıkıştırın veya daha az sayfa yükleyin.",
+    "zh": "文件超过 8 MB。请压缩照片或减少上传页数。",
+    "hi": "फ़ाइल 8 MB से बड़ी है। फ़ोटो को कंप्रेस करें या कम पेज अपलोड करें।"
+  },
+  "Выберите файл документа.": {
+    "en": "Choose a document file.",
+    "kk": "Құжат файлын таңдаңыз.",
+    "tr": "Bir belge dosyası seçin.",
+    "zh": "请选择文件。",
+    "hi": "दस्तावेज़ फ़ाइल चुनें।"
+  },
+  "Вставьте текст документа (не короче 20 символов).": {
+    "en": "Paste the document text (at least 20 characters).",
+    "kk": "Құжат мәтінін қойыңыз (кемінде 20 таңба).",
+    "tr": "Belge metnini yapıştırın (en az 20 karakter).",
+    "zh": "请粘贴文件文本（至少 20 个字符）。",
+    "hi": "दस्तावेज़ का टेक्स्ट पेस्ट करें (कम से कम 20 अक्षर)।"
+  },
+  "Не удалось прочитать файл.": {
+    "en": "Couldn't read the file.",
+    "kk": "Файлды оқу мүмкін болмады.",
+    "tr": "Dosya okunamadı.",
+    "zh": "无法读取文件。",
+    "hi": "फ़ाइल पढ़ी नहीं जा सकी।"
+  },
+  "Premium: осталось проверок сегодня — %lld из %lld": {
+    "en": "Premium: checks left today — %lld of %lld",
+    "kk": "Premium: бүгін қалған тексерулер — %lld / %lld",
+    "tr": "Premium: bugün kalan kontrol — %lld / %lld",
+    "zh": "Premium：今日剩余检查次数 %lld / %lld",
+    "hi": "Premium: आज बची जाँचें — %lld में से %lld"
+  },
+  "Бесплатная проверка использована": {
+    "en": "Free check used",
+    "kk": "Тегін тексеру пайдаланылды",
+    "tr": "Ücretsiz kontrol kullanıldı",
+    "zh": "免费检查已用完",
+    "hi": "मुफ़्त जाँच इस्तेमाल हो चुकी है"
+  },
+  "Первая проверка — бесплатно": {
+    "en": "Your first check is free",
+    "kk": "Алғашқы тексеру — тегін",
+    "tr": "İlk kontrol ücretsiz",
+    "zh": "首次检查免费",
+    "hi": "पहली जाँच मुफ़्त है"
+  },
+  "Войдите, чтобы проверить документ. Первая проверка — бесплатно.": {
+    "en": "Sign in to check a document. Your first check is free.",
+    "kk": "Құжатты тексеру үшін кіріңіз. Алғашқы тексеру — тегін.",
+    "tr": "Belge kontrolü için giriş yapın. İlk kontrol ücretsiz.",
+    "zh": "登录即可检查文件。首次检查免费。",
+    "hi": "दस्तावेज़ जाँचने के लिए साइन इन करें। पहली जाँच मुफ़्त है।"
+  },
+  "Войти": {
+    "en": "Sign in",
+    "kk": "Кіру",
+    "tr": "Giriş yap",
+    "zh": "登录",
+    "hi": "साइन इन करें"
+  },
+  "Тип документа": {
+    "en": "Document type",
+    "kk": "Құжат түрі",
+    "tr": "Belge türü",
+    "zh": "文件类型",
+    "hi": "दस्तावेज़ का प्रकार"
+  },
+  "Куда подаёте": {
+    "en": "Where you are submitting",
+    "kk": "Қайда тапсырасыз",
+    "tr": "Nereye başvuruyorsunuz",
+    "zh": "提交到哪个国家",
+    "hi": "आप कहाँ जमा कर रहे हैं"
+  },
+  "Имя латиницей как в паспорте (необязательно)": {
+    "en": "Name in Latin letters as in your passport (optional)",
+    "kk": "Төлқұжаттағыдай латынша аты-жөні (міндетті емес)",
+    "tr": "Pasaporttaki gibi Latin harfleriyle ad (isteğe bağlı)",
+    "zh": "护照上的拉丁字母姓名（可选）",
+    "hi": "पासपोर्ट के अनुसार लैटिन अक्षरों में नाम (वैकल्पिक)"
+  },
+  "Фото или PDF": {
+    "en": "Photo or PDF",
+    "kk": "Фото немесе PDF",
+    "tr": "Fotoğraf veya PDF",
+    "zh": "照片或 PDF",
+    "hi": "फ़ोटो या PDF"
+  },
+  "Текст": {
+    "en": "Text",
+    "kk": "Мәтін",
+    "tr": "Metin",
+    "zh": "文本",
+    "hi": "टेक्स्ट"
+  },
+  "Убрать файл": {
+    "en": "Remove file",
+    "kk": "Файлды алып тастау",
+    "tr": "Dosyayı kaldır",
+    "zh": "移除文件",
+    "hi": "फ़ाइल हटाएँ"
+  },
+  "Выберите фото или PDF (до 8 МБ)": {
+    "en": "Choose a photo or PDF (up to 8 MB)",
+    "kk": "Фото немесе PDF таңдаңыз (8 МБ-қа дейін)",
+    "tr": "Fotoğraf veya PDF seçin (en fazla 8 MB)",
+    "zh": "选择照片或 PDF（最大 8 MB）",
+    "hi": "फ़ोटो या PDF चुनें (8 MB तक)"
+  },
+  "Снимайте при хорошем свете, без бликов, весь лист целиком.": {
+    "en": "Take the photo in good light, without glare, with the whole page in frame.",
+    "kk": "Жақсы жарықта, жарқылсыз, парақты толық түсіріңіз.",
+    "tr": "İyi ışıkta, parlama olmadan, sayfanın tamamını çekin.",
+    "zh": "请在光线充足、无反光的情况下拍摄完整页面。",
+    "hi": "अच्छी रोशनी में, बिना चमक के, पूरा पेज फ़्रेम में लेकर फ़ोटो लें।"
+  },
+  "Вставьте текст заявления или анкеты": {
+    "en": "Paste the text of the application or form",
+    "kk": "Өтініштің немесе сауалнаманың мәтінін қойыңыз",
+    "tr": "Başvurunun veya formun metnini yapıştırın",
+    "zh": "粘贴申请书或表格的文本",
+    "hi": "आवेदन या फ़ॉर्म का टेक्स्ट पेस्ट करें"
+  },
+  "Проверяю документ…": {
+    "en": "Checking the document…",
+    "kk": "Құжатты тексеріп жатырмын…",
+    "tr": "Belge kontrol ediliyor…",
+    "zh": "正在检查文件…",
+    "hi": "दस्तावेज़ जाँचा जा रहा है…"
+  },
+  "Проверить документ": {
+    "en": "Check document",
+    "kk": "Құжатты тексеру",
+    "tr": "Belgeyi kontrol et",
+    "zh": "检查文件",
+    "hi": "दस्तावेज़ जाँचें"
+  },
+  "Файл или текст отправляется провайдеру AI только для этой проверки и не сохраняется в MigraHelp. Номера документов в тексте маскируются. Не загружайте документы других людей без их согласия.": {
+    "en": "The file or text is sent to the AI provider only for this check and is not stored by MigraHelp. Document numbers in pasted text are masked. Don't upload other people's documents without their consent.",
+    "kk": "Файл немесе мәтін AI провайдеріне тек осы тексеру үшін жіберіледі және MigraHelp-те сақталмайды. Мәтіндегі құжат нөмірлері жасырылады. Басқа адамдардың құжаттарын олардың келісімінсіз жүктемеңіз.",
+    "tr": "Dosya veya metin yalnızca bu kontrol için yapay zekâ sağlayıcısına gönderilir ve MigraHelp'te saklanmaz. Metindeki belge numaraları maskelenir. Başkalarının belgelerini onların izni olmadan yüklemeyin.",
+    "zh": "文件或文本仅为本次检查发送给 AI 服务商，MigraHelp 不会保存。文本中的证件号码会被遮盖。未经他人同意，请勿上传他人的文件。",
+    "hi": "फ़ाइल या टेक्स्ट केवल इस जाँच के लिए AI प्रदाता को भेजा जाता है और MigraHelp में सहेजा नहीं जाता। टेक्स्ट में दस्तावेज़ नंबर छिपा दिए जाते हैं। दूसरों के दस्तावेज़ उनकी सहमति के बिना अपलोड न करें।"
+  },
+  "Что проверяет AI": {
+    "en": "What the AI checks",
+    "kk": "AI нені тексереді",
+    "tr": "Yapay zekâ neleri kontrol eder",
+    "zh": "AI 检查哪些内容",
+    "hi": "AI क्या जाँचता है"
+  },
+  "Пустые обязательные поля": {
+    "en": "Empty required fields",
+    "kk": "Толтырылмаған міндетті өрістер",
+    "tr": "Boş zorunlu alanlar",
+    "zh": "未填写的必填字段",
+    "hi": "खाली अनिवार्य फ़ील्ड"
+  },
+  "Написание ФИО и транслитерация как в паспорте": {
+    "en": "Name spelling and transliteration as in the passport",
+    "kk": "Аты-жөнінің жазылуы және төлқұжаттағыдай транслитерация",
+    "tr": "Pasaporttaki gibi ad yazımı ve transliterasyon",
+    "zh": "姓名拼写及与护照一致的音译",
+    "hi": "नाम की वर्तनी और पासपोर्ट के अनुसार लिप्यंतरण"
+  },
+  "Истёкшие и скоро истекающие даты": {
+    "en": "Expired and soon-to-expire dates",
+    "kk": "Мерзімі өткен және жақында өтетін күндер",
+    "tr": "Süresi geçmiş ve yakında dolacak tarihler",
+    "zh": "已过期和即将过期的日期",
+    "hi": "समाप्त और जल्द समाप्त होने वाली तिथियाँ"
+  },
+  "Форматы дат и номеров": {
+    "en": "Date and number formats",
+    "kk": "Күн мен нөмір пішімдері",
+    "tr": "Tarih ve numara biçimleri",
+    "zh": "日期和号码格式",
+    "hi": "तिथि और नंबर के प्रारूप"
+  },
+  "Подпись, дата, печать": {
+    "en": "Signature, date, stamp",
+    "kk": "Қолтаңба, күні, мөр",
+    "tr": "İmza, tarih, mühür",
+    "zh": "签名、日期、印章",
+    "hi": "हस्ताक्षर, तिथि, मुहर"
+  },
+  "Перевод, нотариальное заверение, апостиль": {
+    "en": "Translation, notarization, apostille",
+    "kk": "Аударма, нотариаттық куәландыру, апостиль",
+    "tr": "Tercüme, noter onayı, apostil",
+    "zh": "翻译、公证、海牙认证",
+    "hi": "अनुवाद, नोटरी सत्यापन, एपोस्टिल"
+  },
+  "AI может ошибаться. Это не юридическая консультация: окончательные требования определяет орган, который принимает документ.": {
+    "en": "AI can make mistakes. This is not legal advice: the final requirements are set by the authority that accepts the document.",
+    "kk": "AI қателесуі мүмкін. Бұл заң кеңесі емес: түпкілікті талаптарды құжатты қабылдайтын орган белгілейді.",
+    "tr": "Yapay zekâ hata yapabilir. Bu hukuki danışmanlık değildir: nihai şartları belgeyi kabul eden kurum belirler.",
+    "zh": "AI 可能出错。这不是法律建议：最终要求由接收文件的机构决定。",
+    "hi": "AI गलती कर सकता है। यह कानूनी सलाह नहीं है: अंतिम आवश्यकताएँ दस्तावेज़ स्वीकार करने वाली संस्था तय करती है।"
+  },
+  "Критично": {
+    "en": "Critical",
+    "kk": "Маңызды қате",
+    "tr": "Kritik",
+    "zh": "严重",
+    "hi": "गंभीर"
+  },
+  "Важно": {
+    "en": "Important",
+    "kk": "Маңызды",
+    "tr": "Önemli",
+    "zh": "重要",
+    "hi": "महत्वपूर्ण"
+  },
+  "Совет": {
+    "en": "Tip",
+    "kk": "Кеңес",
+    "tr": "İpucu",
+    "zh": "建议",
+    "hi": "सुझाव"
+  },
+  "Ошибок не найдено": {
+    "en": "No errors found",
+    "kk": "Қате табылмады",
+    "tr": "Hata bulunamadı",
+    "zh": "未发现错误",
+    "hi": "कोई त्रुटि नहीं मिली"
+  },
+  "Не удалось прочитать документ": {
+    "en": "Couldn't read the document",
+    "kk": "Құжатты оқу мүмкін болмады",
+    "tr": "Belge okunamadı",
+    "zh": "无法读取文件",
+    "hi": "दस्तावेज़ पढ़ा नहीं जा सका"
+  },
+  "Найдены замечания: %lld": {
+    "en": "Issues found: %lld",
+    "kk": "Табылған ескертулер: %lld",
+    "tr": "Bulunan sorunlar: %lld",
+    "zh": "发现问题：%lld",
+    "hi": "मिली समस्याएँ: %lld"
+  },
+  "Эта попытка не засчитана. Загрузите более чёткое фото.": {
+    "en": "This attempt was not counted. Upload a clearer photo.",
+    "kk": "Бұл әрекет есепке алынбады. Анығырақ фото жүктеңіз.",
+    "tr": "Bu deneme sayılmadı. Daha net bir fotoğraf yükleyin.",
+    "zh": "本次尝试不计入次数。请上传更清晰的照片。",
+    "hi": "यह प्रयास गिना नहीं गया। अधिक स्पष्ट फ़ोटो अपलोड करें।"
+  },
+  "Что исправить": {
+    "en": "What to fix",
+    "kk": "Нені түзету керек",
+    "tr": "Düzeltilecekler",
+    "zh": "需要修改的内容",
+    "hi": "क्या ठीक करना है"
+  },
+  "Дневной лимит проверок исчерпан. Попробуйте завтра.": {
+    "en": "You've reached today's check limit. Try again tomorrow.",
+    "kk": "Күндізгі тексеру лимиті таусылды. Ертең қайталап көріңіз.",
+    "tr": "Günlük kontrol sınırına ulaştınız. Yarın tekrar deneyin.",
+    "zh": "今日检查次数已用完。请明天再试。",
+    "hi": "आज की जाँच सीमा पूरी हो गई। कल फिर कोशिश करें।"
+  },
+  "Бесплатная проверка уже использована. Дальше — с Premium.": {
+    "en": "Your free check has already been used. Further checks require Premium.",
+    "kk": "Тегін тексеру пайдаланылып қойған. Әрі қарай — Premium арқылы.",
+    "tr": "Ücretsiz kontrolünüz kullanıldı. Sonraki kontroller için Premium gerekir.",
+    "zh": "免费检查已用完。后续检查需要 Premium。",
+    "hi": "आपकी मुफ़्त जाँच इस्तेमाल हो चुकी है। आगे की जाँच के लिए Premium चाहिए।"
+  },
+  "С Premium можно проверять документы каждый день — до 30 проверок в сутки.": {
+    "en": "With Premium you can check documents every day — up to 30 checks per day.",
+    "kk": "Premium арқылы құжаттарды күн сайын тексеруге болады — тәулігіне 30 тексеруге дейін.",
+    "tr": "Premium ile belgelerinizi her gün kontrol edebilirsiniz — günde en fazla 30 kontrol.",
+    "zh": "开通 Premium 后每天都可检查文件——每天最多 30 次。",
+    "hi": "Premium के साथ आप हर दिन दस्तावेज़ जाँच सकते हैं — प्रतिदिन 30 जाँच तक।"
+  },
+  "Попробовать Premium бесплатно": {
+    "en": "Try Premium for free",
+    "kk": "Premium-ді тегін байқап көру",
+    "tr": "Premium'u ücretsiz dene",
+    "zh": "免费试用 Premium",
+    "hi": "Premium मुफ़्त आज़माएँ"
+  },
+  "Открыть в Premium": {
+    "en": "Unlock with Premium",
+    "kk": "Premium-де ашу",
+    "tr": "Premium ile aç",
+    "zh": "通过 Premium 解锁",
+    "hi": "Premium में खोलें"
+  },
+  "Не удалось включить пробный период. Попробуйте позже.": {
+    "en": "Couldn't start the trial. Please try again later.",
+    "kk": "Сынақ кезеңін қосу мүмкін болмады. Кейінірек қайталап көріңіз.",
+    "tr": "Deneme süresi başlatılamadı. Lütfen daha sonra tekrar deneyin.",
+    "zh": "无法开启试用期。请稍后再试。",
+    "hi": "ट्रायल शुरू नहीं हो सका। कृपया बाद में फिर कोशिश करें।"
+  },
+  "Загрузите фото или PDF документа либо вставьте текст (не короче 20 символов).": {
+    "en": "Upload a photo or PDF of the document, or paste its text (at least 20 characters).",
+    "kk": "Құжаттың фотосын не PDF-ін жүктеңіз немесе мәтінін қойыңыз (кемінде 20 таңба).",
+    "tr": "Belgenin fotoğrafını veya PDF'ini yükleyin ya da metnini yapıştırın (en az 20 karakter).",
+    "zh": "请上传文件的照片或 PDF，或粘贴其文本（至少 20 个字符）。",
+    "hi": "दस्तावेज़ की फ़ोटो या PDF अपलोड करें, या उसका टेक्स्ट पेस्ट करें (कम से कम 20 अक्षर)।"
+  },
+  "Проверка фото и PDF пока не настроена на сервере. Вставьте текст документа.": {
+    "en": "Photo and PDF checks are not configured on the server yet. Paste the document text instead.",
+    "kk": "Фото мен PDF тексеру серверде әлі бапталмаған. Құжат мәтінін қойыңыз.",
+    "tr": "Fotoğraf ve PDF kontrolü sunucuda henüz yapılandırılmadı. Bunun yerine belge metnini yapıştırın.",
+    "zh": "服务器尚未配置照片和 PDF 检查。请改为粘贴文件文本。",
+    "hi": "सर्वर पर फ़ोटो और PDF जाँच अभी कॉन्फ़िगर नहीं है। इसके बजाय दस्तावेज़ का टेक्स्ट पेस्ट करें।"
+  },
+  "AI не настроен на сервере.": {
+    "en": "AI is not configured on the server.",
+    "kk": "AI серверде бапталмаған.",
+    "tr": "Yapay zekâ sunucuda yapılandırılmadı.",
+    "zh": "服务器未配置 AI。",
+    "hi": "सर्वर पर AI कॉन्फ़िगर नहीं है।"
+  },
+  "Лимиты проверки не настроены. Примените последние миграции базы данных.": {
+    "en": "Check limits are not configured. Apply the latest database migrations.",
+    "kk": "Тексеру лимиттері бапталмаған. Дерекқордың соңғы миграцияларын қолданыңыз.",
+    "tr": "Kontrol sınırları yapılandırılmadı. En son veritabanı geçişlerini uygulayın.",
+    "zh": "检查次数限制未配置。请应用最新的数据库迁移。",
+    "hi": "जाँच सीमाएँ कॉन्फ़िगर नहीं हैं। नवीनतम डेटाबेस माइग्रेशन लागू करें।"
+  },
+  "Не удалось проверить документ. Попробуйте ещё раз или загрузите более чёткое фото.": {
+    "en": "Couldn't check the document. Try again or upload a clearer photo.",
+    "kk": "Құжатты тексеру мүмкін болмады. Қайталап көріңіз немесе анығырақ фото жүктеңіз.",
+    "tr": "Belge kontrol edilemedi. Tekrar deneyin veya daha net bir fotoğraf yükleyin.",
+    "zh": "无法检查文件。请重试或上传更清晰的照片。",
+    "hi": "दस्तावेज़ जाँचा नहीं जा सका। फिर कोशिश करें या अधिक स्पष्ट फ़ोटो अपलोड करें।"
+  },
+  "Неверный формат файла.": {
+    "en": "Invalid file format.",
+    "kk": "Файл пішімі қате.",
+    "tr": "Geçersiz dosya biçimi.",
+    "zh": "文件格式无效。",
+    "hi": "अमान्य फ़ाइल प्रारूप।"
+  },
+  "Содержимое файла не совпадает с его типом.": {
+    "en": "The file contents don't match its type.",
+    "kk": "Файл мазмұны оның түріне сәйкес келмейді.",
+    "tr": "Dosya içeriği türüyle eşleşmiyor.",
+    "zh": "文件内容与其类型不符。",
+    "hi": "फ़ाइल की सामग्री उसके प्रकार से मेल नहीं खाती।"
+  },
+  "Слишком много запросов. Подождите минуту и попробуйте снова.": {
+    "en": "Too many requests. Wait a minute and try again.",
+    "kk": "Сұраулар тым көп. Бір минут күтіп, қайталап көріңіз.",
+    "tr": "Çok fazla istek. Bir dakika bekleyip tekrar deneyin.",
+    "zh": "请求过多。请等待一分钟后重试。",
+    "hi": "बहुत अधिक अनुरोध। एक मिनट रुककर फिर कोशिश करें।"
+  },
+  "Банк": {
+    "en": "Bank",
+    "kk": "Банк",
+    "tr": "Banka",
+    "zh": "银行",
+    "hi": "बैंक"
+  },
+  "Страховка": {
+    "en": "Insurance",
+    "kk": "Сақтандыру",
+    "tr": "Sigorta",
+    "zh": "保险",
+    "hi": "बीमा"
+  },
+  "eSIM и связь": {
+    "en": "eSIM and mobile",
+    "kk": "eSIM және байланыс",
+    "tr": "eSIM ve iletişim",
+    "zh": "eSIM 与通信",
+    "hi": "eSIM और मोबाइल"
+  },
+  "Жильё": {
+    "en": "Housing",
+    "kk": "Тұрғын үй",
+    "tr": "Konut",
+    "zh": "住房",
+    "hi": "आवास"
+  },
+  "Переводы документов": {
+    "en": "Document translation",
+    "kk": "Құжат аудармасы",
+    "tr": "Belge tercümesi",
+    "zh": "文件翻译",
+    "hi": "दस्तावेज़ अनुवाद"
+  },
+  "Денежные переводы": {
+    "en": "Money transfers",
+    "kk": "Ақша аударымдары",
+    "tr": "Para transferleri",
+    "zh": "汇款",
+    "hi": "मनी ट्रांसफ़र"
+  },
+  "Международные переводы и мультивалютный счёт.": {
+    "en": "International transfers and a multi-currency account.",
+    "kk": "Халықаралық аударымдар және мультивалюталық шот.",
+    "tr": "Uluslararası transferler ve çoklu döviz hesabı.",
+    "zh": "国际汇款和多币种账户。",
+    "hi": "अंतरराष्ट्रीय ट्रांसफ़र और मल्टी-करेंसी खाता।"
+  },
+  "Денежные переводы родным за границу.": {
+    "en": "Send money to family abroad.",
+    "kk": "Шетелдегі туыстарға ақша аудару.",
+    "tr": "Yurt dışındaki ailenize para gönderin.",
+    "zh": "向海外家人汇款。",
+    "hi": "विदेश में परिवार को पैसे भेजें।"
+  },
+  "eSIM с мобильным интернетом для поездок и первых дней после переезда.": {
+    "en": "eSIM with mobile data for trips and your first days after moving.",
+    "kk": "Сапарларға және көшкеннен кейінгі алғашқы күндерге арналған мобильді интернеті бар eSIM.",
+    "tr": "Seyahatler ve taşındıktan sonraki ilk günler için mobil internetli eSIM.",
+    "zh": "带移动数据的 eSIM，适合出行和搬迁后的头几天。",
+    "hi": "यात्रा और स्थानांतरण के बाद के शुरुआती दिनों के लिए मोबाइल डेटा वाला eSIM।"
+  },
+  "Медицинская страховка для путешественников и тех, кто живёт за границей. Проверьте, принимается ли полис для визы или ВНЖ.": {
+    "en": "Medical insurance for travellers and people living abroad. Check whether the policy is accepted for your visa or residence permit.",
+    "kk": "Саяхатшылар мен шетелде тұратындарға арналған медициналық сақтандыру. Полис виза немесе ықтиярхат үшін қабылданатынын тексеріңіз.",
+    "tr": "Seyahat edenler ve yurt dışında yaşayanlar için sağlık sigortası. Poliçenin vize veya oturma izni için kabul edilip edilmediğini kontrol edin.",
+    "zh": "面向旅行者和海外居住者的医疗保险。请确认该保单是否可用于签证或居留许可申请。",
+    "hi": "यात्रियों और विदेश में रहने वालों के लिए मेडिकल बीमा। जाँचें कि पॉलिसी आपके वीज़ा या निवास परमिट के लिए स्वीकार है या नहीं।"
+  },
+  "Онлайн-банк: счёт и карта через приложение. Требования к документам зависят от страны.": {
+    "en": "Online bank: account and card via the app. Document requirements depend on the country.",
+    "kk": "Онлайн-банк: қосымша арқылы шот пен карта. Құжат талаптары елге байланысты.",
+    "tr": "Çevrimiçi banka: uygulama üzerinden hesap ve kart. Belge şartları ülkeye göre değişir.",
+    "zh": "网上银行：通过应用开户和办卡。证件要求因国家而异。",
+    "hi": "ऑनलाइन बैंक: ऐप से खाता और कार्ड। दस्तावेज़ आवश्यकताएँ देश पर निर्भर करती हैं।"
+  },
+  "Банк и платёжное приложение в Казахстане. Условия для иностранцев уточняйте в отделении.": {
+    "en": "Bank and payment app in Kazakhstan. Ask at a branch about conditions for foreigners.",
+    "kk": "Қазақстандағы банк және төлем қосымшасы. Шетелдіктерге арналған шарттарды бөлімшеден нақтылаңыз.",
+    "tr": "Kazakistan'da banka ve ödeme uygulaması. Yabancılar için koşulları şubeden öğrenin.",
+    "zh": "哈萨克斯坦的银行和支付应用。外国人适用条件请到网点咨询。",
+    "hi": "कज़ाखस्तान में बैंक और पेमेंट ऐप। विदेशियों के लिए शर्तें शाखा में पूछें।"
+  },
+  "Банк в Казахстане с онлайн-открытием счёта. Условия для иностранцев уточняйте у банка.": {
+    "en": "Bank in Kazakhstan with online account opening. Check the conditions for foreigners with the bank.",
+    "kk": "Шотты онлайн ашуға болатын Қазақстандағы банк. Шетелдіктерге арналған шарттарды банктен нақтылаңыз.",
+    "tr": "Kazakistan'da çevrimiçi hesap açılabilen banka. Yabancılar için koşulları bankadan öğrenin.",
+    "zh": "哈萨克斯坦可在线开户的银行。外国人适用条件请向银行确认。",
+    "hi": "कज़ाखस्तान में ऑनलाइन खाता खोलने वाला बैंक। विदेशियों के लिए शर्तें बैंक से पूछें।"
+  },
+  "Объявления об аренде и продаже жилья в Казахстане.": {
+    "en": "Rental and sale listings in Kazakhstan.",
+    "kk": "Қазақстандағы тұрғын үйді жалға беру және сату хабарландырулары.",
+    "tr": "Kazakistan'da kiralık ve satılık konut ilanları.",
+    "zh": "哈萨克斯坦的租房和售房信息。",
+    "hi": "कज़ाखस्तान में किराये और बिक्री के आवास विज्ञापन।"
+  },
+  "Аренда жилья на средний срок для переезжающих.": {
+    "en": "Mid-term rentals for people relocating.",
+    "kk": "Көшіп келетіндерге орта мерзімді тұрғын үй жалдау.",
+    "tr": "Taşınanlar için orta vadeli kiralık konut.",
+    "zh": "为搬迁人士提供的中期租房。",
+    "hi": "स्थानांतरित होने वालों के लिए मध्यम अवधि का किराये का आवास।"
+  },
+  "Объявления об аренде и продаже жилья в Турции.": {
+    "en": "Rental and sale listings in Türkiye.",
+    "kk": "Түркиядағы тұрғын үйді жалға беру және сату хабарландырулары.",
+    "tr": "Türkiye'de kiralık ve satılık konut ilanları.",
+    "zh": "土耳其的租房和售房信息。",
+    "hi": "तुर्किये में किराये और बिक्री के आवास विज्ञापन।"
+  },
+  "Партнёрская ссылка": {
+    "en": "Partner link",
+    "kk": "Серіктес сілтемесі",
+    "tr": "Ortaklık bağlantısı",
+    "zh": "合作伙伴链接",
+    "hi": "पार्टनर लिंक"
+  },
+  "Если вы воспользуетесь партнёрской ссылкой, MigraHelp может получить вознаграждение. Условия услуг определяет партнёр.": {
+    "en": "If you use a partner link, MigraHelp may receive a commission. The terms of the service are set by the partner.",
+    "kk": "Серіктес сілтемесін пайдалансаңыз, MigraHelp сыйақы алуы мүмкін. Қызмет шарттарын серіктес белгілейді.",
+    "tr": "Bir ortaklık bağlantısı kullanırsanız MigraHelp komisyon alabilir. Hizmet koşullarını ortak belirler.",
+    "zh": "如果您使用合作伙伴链接，MigraHelp 可能会获得佣金。服务条款由合作伙伴决定。",
+    "hi": "यदि आप पार्टनर लिंक का उपयोग करते हैं, तो MigraHelp को कमीशन मिल सकता है। सेवा की शर्तें पार्टनर तय करता है।"
+  },
+  "Полезные сервисы": {
+    "en": "Useful services",
+    "kk": "Пайдалы сервистер",
+    "tr": "Faydalı hizmetler",
+    "zh": "实用服务",
+    "hi": "उपयोगी सेवाएँ"
+  }
+}

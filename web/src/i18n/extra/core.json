@@ -1,0 +1,44 @@
+{
+  "Пошаговый план легализации, сейф документов, MigraAI и карта нужных мест для переезда в Казахстан, Францию, Великобританию и США.": {
+    "en": "A step-by-step legalization plan, a document vault, MigraAI and a map of essential places for moving to Kazakhstan, France, the UK and the US.",
+    "kk": "Қазақстанға, Францияға, Ұлыбританияға және АҚШ-қа көшуге арналған заңдастырудың қадамдық жоспары, құжаттар қоймасы, MigraAI және қажетті орындар картасы.",
+    "tr": "Kazakistan, Fransa, Birleşik Krallık ve ABD'ye taşınmak için adım adım yasallaşma planı, belge kasası, MigraAI ve gerekli yerlerin haritası.",
+    "zh": "移居哈萨克斯坦、法国、英国和美国的分步合法居留计划、证件保险箱、MigraAI 以及重要地点地图。",
+    "hi": "कज़ाख़स्तान, फ़्रांस, यूके और अमेरिका जाने के लिए चरण-दर-चरण वैधीकरण योजना, दस्तावेज़ तिजोरी, MigraAI और ज़रूरी जगहों का मानचित्र।"
+  },
+  "Скачать в App Store": {
+    "en": "Download on the App Store",
+    "kk": "App Store-дан жүктеу",
+    "tr": "App Store'dan indir",
+    "zh": "在 App Store 下载",
+    "hi": "App Store से डाउनलोड करें"
+  },
+  "2ГИС пока недоступен. Показываем места из OpenStreetMap.": {
+    "en": "2GIS is unavailable right now. Showing places from OpenStreetMap.",
+    "kk": "2GIS әзірге қолжетімсіз. OpenStreetMap деректеріндегі орындарды көрсетеміз.",
+    "tr": "2GIS şu anda kullanılamıyor. OpenStreetMap'teki yerler gösteriliyor.",
+    "zh": "2GIS 暂时不可用。正在显示 OpenStreetMap 中的地点。",
+    "hi": "2GIS अभी उपलब्ध नहीं है। OpenStreetMap की जगहें दिखाई जा रही हैं।"
+  },
+  "Данные OpenStreetMap. Проверьте часы работы перед визитом.": {
+    "en": "OpenStreetMap data. Confirm opening hours before visiting.",
+    "kk": "OpenStreetMap деректері. Барар алдында жұмыс уақытын тексеріңіз.",
+    "tr": "OpenStreetMap verileri. Ziyaretten önce çalışma saatlerini kontrol edin.",
+    "zh": "OpenStreetMap 数据。前往前请确认营业时间。",
+    "hi": "OpenStreetMap डेटा। जाने से पहले खुलने का समय जाँच लें।"
+  },
+  "Войдите, чтобы пожаловаться на отзыв.": {
+    "en": "Sign in to report a review.",
+    "kk": "Пікірге шағым беру үшін кіріңіз.",
+    "tr": "Bir yorumu şikâyet etmek için giriş yapın.",
+    "zh": "登录后即可举报评价。",
+    "hi": "समीक्षा की शिकायत करने के लिए साइन इन करें।"
+  },
+  "OpenStreetMap · открытые данные": {
+    "en": "OpenStreetMap · open data",
+    "kk": "OpenStreetMap · ашық деректер",
+    "tr": "OpenStreetMap · açık veri",
+    "zh": "OpenStreetMap · 开放数据",
+    "hi": "OpenStreetMap · खुला डेटा"
+  }
+}

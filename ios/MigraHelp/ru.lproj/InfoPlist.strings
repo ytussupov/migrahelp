@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "MigraHelp";
+"NSLocationWhenInUseUsageDescription" = "MigraHelp использует геопозицию, чтобы найти ближайшие посольства и консульства в Картах. Координаты не сохраняются на сервере.";
+"NSCameraUsageDescription" = "Камера нужна, чтобы сфотографировать паспорт или миграционную карту и найти сроки действия. Фото обрабатывается только на устройстве.";
+"NSCalendarsUsageDescription" = "MigraHelp добавляет выбранный вами срок в календарь телефона. Приложение не читает ваши события.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "MigraHelp добавляет выбранный вами срок в календарь телефона. Приложение не читает ваши события.";

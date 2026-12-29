@@ -1,0 +1,21 @@
+{
+  "Код страны": { "en": "Country code", "kk": "Ел коды", "tr": "Ülke kodu", "zh": "国家/地区代码", "hi": "देश कोड" },
+  "Номер телефона": { "en": "Phone number", "kk": "Телефон нөмірі", "tr": "Telefon numarası", "zh": "手机号码", "hi": "फ़ोन नंबर" },
+  "Проверьте номер телефона": { "en": "Check the phone number", "kk": "Телефон нөмірін тексеріңіз", "tr": "Telefon numarasını kontrol edin", "zh": "请检查手机号码", "hi": "फ़ोन नंबर जाँचें" },
+  "Мы отправим код в Telegram или SMS на этот номер": { "en": "We'll send a code to this number via Telegram or SMS", "kk": "Бұл нөмірге кодты Telegram немесе SMS арқылы жібереміз", "tr": "Bu numaraya Telegram veya SMS ile bir kod göndereceğiz", "zh": "我们会通过 Telegram 或短信向该号码发送验证码", "hi": "हम इस नंबर पर Telegram या SMS से कोड भेजेंगे" },
+  "Получить код": { "en": "Get code", "kk": "Кодты алу", "tr": "Kodu al", "zh": "获取验证码", "hi": "कोड पाएँ" },
+  "Email": { "en": "Email", "kk": "Email", "tr": "E-posta", "zh": "邮箱", "hi": "ईमेल" },
+  "Телефон": { "en": "Phone", "kk": "Телефон", "tr": "Telefon", "zh": "手机", "hi": "फ़ोन" },
+  "Способ входа": { "en": "Sign-in method", "kk": "Кіру тәсілі", "tr": "Giriş yöntemi", "zh": "登录方式", "hi": "साइन-इन का तरीका" },
+  "или": { "en": "or", "kk": "немесе", "tr": "veya", "zh": "或", "hi": "या" },
+  "Введите код": { "en": "Enter the code", "kk": "Кодты енгізіңіз", "tr": "Kodu girin", "zh": "输入验证码", "hi": "कोड दर्ज करें" },
+  "Код придёт в Telegram или SMS. Введите его ниже.": { "en": "The code will arrive via Telegram or SMS. Enter it below.", "kk": "Код Telegram немесе SMS арқылы келеді. Оны төменге енгізіңіз.", "tr": "Kod Telegram veya SMS ile gelecek. Aşağıya girin.", "zh": "验证码将通过 Telegram 或短信发送，请在下方输入。", "hi": "कोड Telegram या SMS से आएगा। उसे नीचे दर्ज करें।" },
+  "Мы отправили код на вашу почту. Введите его ниже.": { "en": "We've sent a code to your email. Enter it below.", "kk": "Поштаңызға код жібердік. Оны төменге енгізіңіз.", "tr": "E-posta adresinize bir kod gönderdik. Aşağıya girin.", "zh": "我们已向您的邮箱发送验证码，请在下方输入。", "hi": "हमने आपके ईमेल पर कोड भेजा है। उसे नीचे दर्ज करें।" },
+  "Отправить код ещё раз": { "en": "Resend code", "kk": "Кодты қайта жіберу", "tr": "Kodu tekrar gönder", "zh": "重新发送验证码", "hi": "कोड दोबारा भेजें" },
+  "Код отправлен повторно.": { "en": "The code has been sent again.", "kk": "Код қайта жіберілді.", "tr": "Kod tekrar gönderildi.", "zh": "验证码已重新发送。", "hi": "कोड दोबारा भेज दिया गया है।" },
+  "Изменить номер": { "en": "Change number", "kk": "Нөмірді өзгерту", "tr": "Numarayı değiştir", "zh": "更换号码", "hi": "नंबर बदलें" },
+  "Войти по коду из письма": { "en": "Sign in with an email code", "kk": "Хаттағы кодпен кіру", "tr": "E-postadaki kodla giriş yap", "zh": "使用邮件验证码登录", "hi": "ईमेल कोड से साइन इन करें" },
+  "Вход по телефону временно недоступен. Войдите через email.": { "en": "Phone sign-in is temporarily unavailable. Please sign in with email.", "kk": "Телефон арқылы кіру уақытша қолжетімсіз. Email арқылы кіріңіз.", "tr": "Telefonla giriş geçici olarak kullanılamıyor. Lütfen e-posta ile giriş yapın.", "zh": "手机登录暂时不可用，请使用邮箱登录。", "hi": "फ़ोन से साइन-इन अस्थायी रूप से उपलब्ध नहीं है। कृपया ईमेल से साइन इन करें।" },
+  "Подождите минуту перед повторной отправкой": { "en": "Please wait a minute before requesting another code", "kk": "Қайта жіберу алдында бір минут күтіңіз", "tr": "Tekrar göndermeden önce bir dakika bekleyin", "zh": "请等待一分钟后再重新发送", "hi": "दोबारा भेजने से पहले एक मिनट प्रतीक्षा करें" },
+  "Код неверный или устарел. Запросите новый код.": { "en": "The code is incorrect or has expired. Request a new code.", "kk": "Код қате немесе мерзімі өткен. Жаңа код сұраңыз.", "tr": "Kod yanlış veya süresi dolmuş. Yeni bir kod isteyin.", "zh": "验证码错误或已过期，请重新获取。", "hi": "कोड गलत है या उसकी समय-सीमा समाप्त हो गई है। नया कोड माँगें।" }
+}

@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "L’appareil photo sert à numériser des documents localement sur votre appareil.";
+"NSLocationWhenInUseUsageDescription" = "La position sert à trouver les services et consulats à proximité. Elle n’est pas enregistrée sur nos serveurs.";
+"NSCalendarsUsageDescription" = "MigraHelp ajoute les échéances que vous sélectionnez à votre calendrier.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "MigraHelp ajoute les échéances que vous sélectionnez à votre calendrier.";

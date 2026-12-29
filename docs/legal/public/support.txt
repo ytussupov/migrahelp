@@ -1,0 +1,39 @@
+MIGRAHELP — ПОДДЕРЖКА / SUPPORT
+
+Email: {{SUPPORT_EMAIL}}
+Оператор / Operator: {{LEGAL_ENTITY_NAME}}, БИН / BIN {{LEGAL_ENTITY_BIN}}
+
+ЧАСТЫЕ ВОПРОСЫ
+
+Как удалить аккаунт?
+Приложение → Профиль → «Удалить аккаунт MigraHelp». Профиль, документы, семейный план и история чатов будут удалены.
+
+Как отменить подписку?
+Настройки iPhone → ваше имя → Подписки → MigraHelp. Удаление аккаунта подписку не отменяет.
+
+Не пришло письмо для подтверждения или сброса пароля?
+Проверьте папку «Спам». Если письма нет, напишите нам.
+
+Можно ли доверять ответам MigraAI?
+MigraAI даёт справочную информацию и может ошибаться. Важные требования проверяйте в официальных источниках.
+
+Политика конфиденциальности: https://bkuoztsipjzicrwqszbl.supabase.co/storage/v1/object/public/public-site/privacy.txt
+Условия использования: https://bkuoztsipjzicrwqszbl.supabase.co/storage/v1/object/public/public-site/terms.txt
+
+------------------------------------------------------------------------
+
+FAQ
+
+How do I delete my account?
+App → Profile → "Delete MigraHelp account". Your profile, documents, family plan and chat history are deleted.
+
+How do I cancel my subscription?
+iPhone Settings → your name → Subscriptions → MigraHelp. Deleting your account does not cancel it.
+
+No confirmation or password-reset email?
+Check your Spam folder. If it is not there, email us.
+
+Can I rely on MigraAI answers?
+MigraAI provides reference information and can be wrong. Confirm important requirements with official sources.
+
+Не указывайте в письмах номера паспорта и другие чувствительные данные. / Do not include passport numbers or other sensitive data in emails.

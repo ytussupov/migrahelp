@@ -1,0 +1,113 @@
+MIGRAHELP — УСЛОВИЯ ИСПОЛЬЗОВАНИЯ, ЛИЦЕНЗИЯ И ОПЛАТА
+(English version below)
+
+Дата вступления в силу: {{EFFECTIVE_DATE}}
+Оператор: {{LEGAL_ENTITY_NAME}}, БИН {{LEGAL_ENTITY_BIN}}, {{LEGAL_ENTITY_ADDRESS}}
+Контакт: {{SUPPORT_EMAIL}}
+
+Скачивая или используя MigraHelp, вы принимаете эти условия. Если вы не согласны — не используйте приложение.
+
+01. ЧТО ТАКОЕ MIGRAHELP
+MigraHelp — справочный информационный сервис о переезде и жизни в Казахстане: гиды, чек-листы, калькуляторы, карта, разговорник и AI-ассистент MigraAI.
+MigraHelp НЕ является юридической, медицинской, налоговой, финансовой или иммиграционной консультацией; не является государственным органом и не связан с ним; не подаёт документы от вашего имени и не представляет ваши интересы.
+Решения о статусе, визе, виде на жительство, гражданстве, субсидиях, регистрации, налогах и любые другие решения принимают только уполномоченные органы. Мы не гарантируем никакого результата.
+
+02. ТОЧНОСТЬ ИНФОРМАЦИИ
+Законы, сроки, суммы, квоты и требования часто меняются. Информация в приложении может быть неполной, устаревшей или неточной. Расчёты калькуляторов (зарплата, субсидии, дни пребывания) — ориентировочные. Справочник лекарств показывает действующее вещество и не является медицинской рекомендацией: не меняйте лечение без врача; в экстренной ситуации звоните 103 или 112.
+Перед любым действием проверяйте информацию на официальных сайтах (eGov.kz, adilet.zan.kz и др.), в ЦОН или у профильного специалиста. Вы принимаете решения самостоятельно и на свой риск.
+
+03. ОТВЕТЫ AI
+Ответы MigraAI и черновики документов создаются автоматически сторонними AI-моделями. Они могут содержать ошибки, неполные или вымышленные сведения. Вы обязаны проверить их перед использованием. Сообщить о проблемном ответе можно через меню ответа.
+
+04. ВАШ АККАУНТ И КОНТЕНТ
+Вы отвечаете за достоверность введённых данных, сохранность доступа к аккаунту и всё, что загружаете. Загружайте документы третьих лиц только с их согласия. Запрещено использовать сервис для незаконных целей, подделки документов, обмана госорганов, вмешательства в работу сервиса, обхода ограничений и автоматического сбора данных. Мы вправе ограничить или закрыть доступ при нарушении условий.
+
+05. СТОРОННИЕ СЕРВИСЫ И ПАРТНЁРЫ
+Приложение использует и содержит ссылки на сторонние сервисы (Apple, Supabase, AI-провайдеры, Карты, сайты госорганов, аптек, вузов). Мы не контролируем их и не отвечаем за их доступность, содержание и действия. Предложения партнёров помечены как реклама; условия услуг определяет партнёр, договор заключается напрямую с ним, и мы не отвечаем за его услуги.
+
+06. ОТКАЗ ОТ ГАРАНТИЙ
+Приложение предоставляется «как есть» и «по мере доступности», без каких-либо гарантий, явных или подразумеваемых, включая гарантии точности, полноты, пригодности для конкретной цели, бесперебойной и безошибочной работы, в максимальной степени, допускаемой законом.
+
+07. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ
+В максимальной степени, допускаемой применимым правом, {{LEGAL_ENTITY_NAME}}, его руководители, сотрудники и партнёры не несут ответственности за любые косвенные, случайные, особые или последующие убытки, упущенную выгоду, потерю данных, отказы, штрафы, депортацию, пропущенные сроки, расходы на лечение или иной ущерб, возникшие из-за использования или невозможности использования приложения, информации в нём, ответов AI или сторонних сервисов.
+Совокупная ответственность в любом случае ограничена суммой, которую вы заплатили за подписку MigraHelp за 12 месяцев до события, а для бесплатных пользователей — нулём.
+Ничто в этих условиях не ограничивает права, которые по закону не могут быть ограничены.
+
+08. ВОЗМЕЩЕНИЕ
+Вы соглашаетесь возместить оператору убытки и расходы (включая разумные расходы на юристов), возникшие из-за нарушения вами этих условий, закона или прав третьих лиц, в том числе из-за загруженных вами документов.
+
+09. ЛИЦЕНЗИЯ (EULA)
+Приложение предоставляется по лицензии, а не продаётся. Использование регулируется Стандартным лицензионным соглашением Apple: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ и этими условиями. Вам предоставляется непередаваемая лицензия на использование приложения на устройствах Apple, которыми вы владеете или управляете. Запрещено копировать, распространять, декомпилировать приложение и создавать производные работы. Название, логотип и содержимое MigraHelp принадлежат {{LEGAL_ENTITY_NAME}}. Лицензия прекращается автоматически при нарушении условий.
+
+10. ТАРИФЫ, ОПЛАТА И ВОЗВРАТЫ
+- Free — бесплатно: инструменты, гиды, карта и до 20 запросов MigraAI в месяц.
+- Premium — платная подписка $5.80 в месяц, до 500 запросов MigraAI в месяц. Цена в вашей валюте показывается в App Store до покупки.
+Подписки оформляются только через Apple. Оплата списывается с Apple ID при подтверждении. Подписка продлевается автоматически, если не отменить её минимум за 24 часа до конца текущего периода; отмена действует с конца оплаченного периода. Управление и отмена: Настройки iPhone → ваше имя → Подписки.
+Возвраты обрабатывает Apple: reportaproblem.apple.com. У нас нет доступа к вашим платёжным данным. Удаление аккаунта MigraHelp не отменяет подписку. Мы можем менять состав тарифов и лимиты; об изменениях цен Apple уведомляет заранее.
+
+11. ПРЕКРАЩЕНИЕ И ИЗМЕНЕНИЯ
+Вы можете в любой момент удалить аккаунт в профиле. Мы можем изменять, приостанавливать или прекращать работу сервиса и его функций. Мы можем обновлять эти условия; продолжение использования после изменений означает согласие с ними.
+
+12. ПРИМЕНИМОЕ ПРАВО
+Применяется право Республики Казахстан. Споры разрешаются в суде по месту нахождения оператора, если обязательные нормы страны вашего проживания не предусматривают иное.
+
+13. КОНТАКТЫ
+{{SUPPORT_EMAIL}}. По возвратам за покупки в App Store обращайтесь в поддержку Apple.
+
+
+========================================================================
+
+MIGRAHELP — TERMS OF USE, LICENSE AND PRICING
+
+Effective date: {{EFFECTIVE_DATE}}
+Operator: {{LEGAL_ENTITY_NAME}}, BIN {{LEGAL_ENTITY_BIN}}, {{LEGAL_ENTITY_ADDRESS}}
+Contact: {{SUPPORT_EMAIL}}
+
+By downloading or using MigraHelp, you agree to these terms. If you do not agree, do not use the app.
+
+01. WHAT MIGRAHELP IS
+MigraHelp is an informational reference service about relocating to and living in Kazakhstan: guides, checklists, calculators, a map, a phrasebook and the MigraAI assistant.
+MigraHelp is NOT legal, medical, tax, financial or immigration advice; it is not a government body and is not affiliated with one; it does not file documents on your behalf or represent you.
+Decisions on status, visas, residence, citizenship, subsidies, registration, taxes or anything else are made only by the competent authorities. We do not guarantee any outcome.
+
+02. ACCURACY
+Laws, deadlines, amounts, quotas and requirements change often. Information in the app may be incomplete, outdated or inaccurate. Calculator results (salary, subsidies, days of stay) are estimates. The medicine directory shows active ingredients and is not medical advice: do not change treatment without a doctor; in an emergency call 103 or 112.
+Before acting, verify information on official websites (eGov.kz, adilet.zan.kz, etc.), at a Public Service Center or with a qualified professional. You make your own decisions at your own risk.
+
+03. AI ANSWERS
+MigraAI answers and document drafts are generated automatically by third-party AI models and may contain errors, omissions or fabricated details. You must review them before use. You can report a problematic answer from its menu.
+
+04. YOUR ACCOUNT AND CONTENT
+You are responsible for the accuracy of the data you enter, keeping your account secure, and everything you upload. Upload other people's documents only with their consent. You may not use the service for unlawful purposes, document forgery, misleading authorities, interfering with the service, bypassing limits or automated data collection. We may restrict or terminate access for violations.
+
+05. THIRD-PARTY SERVICES AND PARTNERS
+The app uses and links to third-party services (Apple, Supabase, AI providers, Maps, government, pharmacy and university websites). We do not control them and are not responsible for their availability, content or actions. Partner offers are labelled as advertising; their terms are set by the partner, any contract is directly with the partner, and we are not responsible for their services.
+
+06. NO WARRANTY
+The app is provided "as is" and "as available", without warranties of any kind, express or implied, including accuracy, completeness, fitness for a particular purpose, or uninterrupted and error-free operation, to the maximum extent permitted by law.
+
+07. LIMITATION OF LIABILITY
+To the maximum extent permitted by applicable law, {{LEGAL_ENTITY_NAME}}, its officers, employees and partners are not liable for any indirect, incidental, special or consequential damages, lost profits, data loss, refusals, fines, deportation, missed deadlines, medical costs or other harm arising from the use of or inability to use the app, its information, AI answers or third-party services.
+Total liability is in any case limited to the amount you paid for a MigraHelp subscription in the 12 months before the event, and to zero for free users.
+Nothing in these terms limits rights that cannot be limited by law.
+
+08. INDEMNITY
+You agree to indemnify the operator against losses and costs (including reasonable legal fees) arising from your breach of these terms, the law or third-party rights, including documents you upload.
+
+09. LICENSE (EULA)
+The app is licensed, not sold. Its use is governed by Apple's Standard End User License Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ and these terms. You receive a non-transferable license to use the app on Apple devices you own or control. You may not copy, distribute, reverse-engineer the app or create derivative works. The MigraHelp name, logo and content belong to {{LEGAL_ENTITY_NAME}}. The license ends automatically if you breach these terms.
+
+10. PRICING, PAYMENT AND REFUNDS
+- Free — no charge: tools, guides, map and up to 20 MigraAI requests per month.
+- Premium — a paid subscription at $5.80 per month with up to 500 MigraAI requests per month. The price in your currency is shown in the App Store before purchase.
+Subscriptions are sold only through Apple. Payment is charged to your Apple ID at confirmation. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period; cancellation takes effect at the end of the paid period. Manage or cancel: iPhone Settings → your name → Subscriptions.
+Refunds are handled by Apple: reportaproblem.apple.com. We have no access to your payment details. Deleting your MigraHelp account does not cancel a subscription. We may change plan features and limits; Apple notifies you in advance of price changes.
+
+11. TERMINATION AND CHANGES
+You can delete your account at any time in Profile. We may change, suspend or discontinue the service or its features. We may update these terms; continued use after changes means you accept them.
+
+12. GOVERNING LAW
+These terms are governed by the law of the Republic of Kazakhstan. Disputes are resolved in the court at the operator's location, unless mandatory rules of your country of residence provide otherwise.
+
+13. CONTACT
+{{SUPPORT_EMAIL}}. For App Store purchase refunds, contact Apple Support.

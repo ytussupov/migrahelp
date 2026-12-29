@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* MigraHelpApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* MigraHelpApp.swift */; };
+		A00000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* ContentView.swift */; };
+		A00000000000000000000003 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* ChatView.swift */; };
+		A00000000000000000000004 /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* ChecklistView.swift */; };
+		A00000000000000000000005 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* ProfileView.swift */; };
+		A00000000000000000000006 /* MigraStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* MigraStore.swift */; };
+		A00000000000000000000007 /* MapExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* MapExploreView.swift */; };
+		A00000000000000000000008 /* DocumentVaultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* DocumentVaultView.swift */; };
+		A00000000000000000000009 /* SupabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* SupabaseService.swift */; };
+		A0000000000000000000000A /* LocationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000D /* LocationProvider.swift */; };
+		A0000000000000000000000B /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000E /* DashboardView.swift */; };
+		A0000000000000000000000C /* SupportToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000F /* SupportToolsView.swift */; };
+		A0000000000000000000000D /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = G00000000000000000000001 /* Localizable.strings */; };
+		A0000000000000000000000E /* SubscriptionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000015 /* SubscriptionStore.swift */; };
+		A0000000000000000000000F /* PrivacyTermsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000016 /* PrivacyTermsView.swift */; };
+		A00000000000000000000010 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000017 /* AuthView.swift */; };
+		A00000000000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000018 /* Assets.xcassets */; };
+		A00000000000000000000012 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000019 /* PrivacyInfo.xcprivacy */; };
+		A00000000000000000000013 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = G00000000000000000000002 /* InfoPlist.strings */; };
+		A00000000000000000000014 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001F /* AppConfig.swift */; };
+		A00000000000000000000015 /* ModulesData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000020 /* ModulesData.swift */; };
+		A00000000000000000000016 /* GuideKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000021 /* GuideKit.swift */; };
+		A00000000000000000000017 /* GuideLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000022 /* GuideLibrary.swift */; };
+		A00000000000000000000018 /* ServicesHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000023 /* ServicesHubView.swift */; };
+		A00000000000000000000019 /* DailyModulesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000024 /* DailyModulesViews.swift */; };
+		A0000000000000000000001A /* PhrasebookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000025 /* PhrasebookView.swift */; };
+		E60000000000000000000003 /* IntlPhrasebookData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E60000000000000000000004 /* IntlPhrasebookData.swift */; };
+		E60000000000000000000001 /* IntlPhrasebook.swift in Sources */ = {isa = PBXBuildFile; fileRef = E60000000000000000000002 /* IntlPhrasebook.swift */; };
+		A0000000000000000000001B /* KandasModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000026 /* KandasModule.swift */; };
+		A0000000000000000000001C /* PremiumKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000027 /* PremiumKit.swift */; };
+		A0000000000000000000001D /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000028 /* PaywallView.swift */; };
+		A0000000000000000000001E /* DocumentScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000029 /* DocumentScanView.swift */; };
+		A0000000000000000000001F /* DocumentScanScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002A /* DocumentScanScreen.swift */; };
+		A00000000000000000000020 /* SafetyModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002B /* SafetyModule.swift */; };
+		A00000000000000000000021 /* PlaceReviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002C /* PlaceReviews.swift */; };
+		A00000000000000000000022 /* AlmatyGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002D /* AlmatyGuide.swift */; };
+		A00000000000000000000023 /* LegalizationCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002E /* LegalizationCalendarView.swift */; };
+		E50000000000000000000001 /* InternationalTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50000000000000000000002 /* InternationalTools.swift */; };
+		A00000000000000000000024 /* MigrationPathsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000002F /* MigrationPathsView.swift */; };
+		A00000000000000000000025 /* NewYorkGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000B0 /* NewYorkGuide.swift */; };
+		E40000000000000000000001 /* CityGuidesTurkeyUAE.swift in Sources */ = {isa = PBXBuildFile; fileRef = E40000000000000000000002 /* CityGuidesTurkeyUAE.swift */; };
+		E20000000000000000000001 /* CountryGuides.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20000000000000000000002 /* CountryGuides.swift */; };
+		A000000000000000000000C1 /* CloudSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000C1 /* CloudSync.swift */; };
+		A000000000000000000000C2 /* RelocationServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = B000000000000000000000C2 /* RelocationServices.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* MigraHelpApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MigraHelpApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* MigraHelp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MigraHelp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000007 /* MigraStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MigraStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* MapExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapExploreView.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* DocumentVaultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000A /* SupabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseService.swift; sourceTree = "<group>"; };
+		B0000000000000000000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B0000000000000000000000C /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		B0000000000000000000000D /* LocationProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationProvider.swift; sourceTree = "<group>"; };
+		B0000000000000000000000E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000F /* SupportToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportToolsView.swift; sourceTree = "<group>"; };
+		B00000000000000000000010 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000011 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000012 /* kk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = kk; path = kk.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000013 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		B00000000000000000000014 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000015 /* SubscriptionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000016 /* PrivacyTermsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyTermsView.swift; sourceTree = "<group>"; };
+		B00000000000000000000017 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		B00000000000000000000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B00000000000000000000019 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B0000000000000000000001A /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B0000000000000000000001B /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B0000000000000000000001C /* kk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = kk; path = kk.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B0000000000000000000001D /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		B0000000000000000000001E /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B0000000000000000000001F /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		B00000000000000000000020 /* ModulesData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModulesData.swift; sourceTree = "<group>"; };
+		B00000000000000000000021 /* GuideKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideKit.swift; sourceTree = "<group>"; };
+		B00000000000000000000022 /* GuideLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideLibrary.swift; sourceTree = "<group>"; };
+		B00000000000000000000023 /* ServicesHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServicesHubView.swift; sourceTree = "<group>"; };
+		B00000000000000000000024 /* DailyModulesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyModulesViews.swift; sourceTree = "<group>"; };
+		B00000000000000000000025 /* PhrasebookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhrasebookView.swift; sourceTree = "<group>"; };
+		E60000000000000000000004 /* IntlPhrasebookData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntlPhrasebookData.swift; sourceTree = "<group>"; };
+		E60000000000000000000002 /* IntlPhrasebook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntlPhrasebook.swift; sourceTree = "<group>"; };
+		B00000000000000000000026 /* KandasModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KandasModule.swift; sourceTree = "<group>"; };
+		B00000000000000000000027 /* PremiumKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumKit.swift; sourceTree = "<group>"; };
+		B00000000000000000000028 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		B00000000000000000000029 /* DocumentScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScanView.swift; sourceTree = "<group>"; };
+		B0000000000000000000002A /* DocumentScanScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentScanScreen.swift; sourceTree = "<group>"; };
+		B0000000000000000000002B /* SafetyModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyModule.swift; sourceTree = "<group>"; };
+		B0000000000000000000002C /* PlaceReviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceReviews.swift; sourceTree = "<group>"; };
+		B0000000000000000000002D /* AlmatyGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlmatyGuide.swift; sourceTree = "<group>"; };
+		B0000000000000000000002E /* LegalizationCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalizationCalendarView.swift; sourceTree = "<group>"; };
+		E50000000000000000000002 /* InternationalTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternationalTools.swift; sourceTree = "<group>"; };
+		B0000000000000000000002F /* MigrationPathsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MigrationPathsView.swift; sourceTree = "<group>"; };
+		B000000000000000000000B0 /* NewYorkGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewYorkGuide.swift; sourceTree = "<group>"; };
+		E40000000000000000000002 /* CityGuidesTurkeyUAE.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityGuidesTurkeyUAE.swift; sourceTree = "<group>"; };
+		E20000000000000000000002 /* CountryGuides.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountryGuides.swift; sourceTree = "<group>"; };
+		B000000000000000000000C1 /* CloudSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSync.swift; sourceTree = "<group>"; };
+		B000000000000000000000C2 /* RelocationServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelocationServices.swift; sourceTree = "<group>"; };
+		B00000000000000000000030 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000031 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000032 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B00000000000000000000033 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B000000000000000000000A1 /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hi; path = hi.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B000000000000000000000A2 /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hi; path = hi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D00000000000000000000002 /* MigraHelp */,
+				D00000000000000000000003 /* Products */,
+				D00000000000000000000004 /* Config */,
+			);
+			sourceTree = "<group>";
+		};
+		D00000000000000000000002 /* MigraHelp */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001 /* MigraHelpApp.swift */,
+				B00000000000000000000002 /* ContentView.swift */,
+				B00000000000000000000003 /* ChatView.swift */,
+				B00000000000000000000004 /* ChecklistView.swift */,
+				B00000000000000000000005 /* ProfileView.swift */,
+				B00000000000000000000007 /* MigraStore.swift */,
+				B00000000000000000000008 /* MapExploreView.swift */,
+				B00000000000000000000009 /* DocumentVaultView.swift */,
+				B0000000000000000000000A /* SupabaseService.swift */,
+				B0000000000000000000000B /* Info.plist */,
+				B0000000000000000000000D /* LocationProvider.swift */,
+				B0000000000000000000000E /* DashboardView.swift */,
+				B0000000000000000000000F /* SupportToolsView.swift */,
+				B00000000000000000000015 /* SubscriptionStore.swift */,
+				B00000000000000000000016 /* PrivacyTermsView.swift */,
+				G00000000000000000000001 /* Localizable.strings */,
+				B00000000000000000000017 /* AuthView.swift */,
+				B0000000000000000000001F /* AppConfig.swift */,
+				B0000000000000000000002D /* AlmatyGuide.swift */,
+				B0000000000000000000002E /* LegalizationCalendarView.swift */,
+				E50000000000000000000002 /* InternationalTools.swift */,
+				B0000000000000000000002F /* MigrationPathsView.swift */,
+				B000000000000000000000B0 /* NewYorkGuide.swift */,
+				E40000000000000000000002 /* CityGuidesTurkeyUAE.swift */,
+				E20000000000000000000002 /* CountryGuides.swift */,
+				B000000000000000000000C1 /* CloudSync.swift */,
+				B000000000000000000000C2 /* RelocationServices.swift */,
+				B0000000000000000000002C /* PlaceReviews.swift */,
+				B0000000000000000000002B /* SafetyModule.swift */,
+				B0000000000000000000002A /* DocumentScanScreen.swift */,
+				B00000000000000000000029 /* DocumentScanView.swift */,
+				B00000000000000000000028 /* PaywallView.swift */,
+				B00000000000000000000027 /* PremiumKit.swift */,
+				B00000000000000000000026 /* KandasModule.swift */,
+				B00000000000000000000020 /* ModulesData.swift */,
+				B00000000000000000000021 /* GuideKit.swift */,
+				B00000000000000000000022 /* GuideLibrary.swift */,
+				B00000000000000000000023 /* ServicesHubView.swift */,
+				B00000000000000000000024 /* DailyModulesViews.swift */,
+				B00000000000000000000025 /* PhrasebookView.swift */,
+				E60000000000000000000004 /* IntlPhrasebookData.swift */,
+				E60000000000000000000002 /* IntlPhrasebook.swift */,
+				B00000000000000000000018 /* Assets.xcassets */,
+				B00000000000000000000019 /* PrivacyInfo.xcprivacy */,
+				G00000000000000000000002 /* InfoPlist.strings */,
+			);
+			path = MigraHelp;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000006 /* MigraHelp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000004 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000000C /* Config.xcconfig */,
+			);
+			name = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000000000000000000001 /* MigraHelp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00000000000000000000002 /* Build configuration list for PBXNativeTarget "MigraHelp" */;
+			buildPhases = (
+				C00000000000000000000002 /* Sources */,
+				C00000000000000000000001 /* Frameworks */,
+				C00000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MigraHelp;
+			productName = MigraHelp;
+			productReference = B00000000000000000000006 /* MigraHelp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = F00000000000000000000001 /* Build configuration list for PBXProject "MigraHelp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ru,
+				kk,
+				"zh-Hans",
+				tr,
+				hi,
+				fr,
+				ar,
+			);
+			mainGroup = D00000000000000000000001;
+			productRefGroup = D00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E00000000000000000000001 /* MigraHelp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C00000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000D /* Localizable.strings in Resources */,
+				A00000000000000000000011 /* Assets.xcassets in Resources */,
+				A00000000000000000000012 /* PrivacyInfo.xcprivacy in Resources */,
+				A00000000000000000000013 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C00000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* MigraHelpApp.swift in Sources */,
+				A00000000000000000000002 /* ContentView.swift in Sources */,
+				A00000000000000000000003 /* ChatView.swift in Sources */,
+				A00000000000000000000004 /* ChecklistView.swift in Sources */,
+				A00000000000000000000005 /* ProfileView.swift in Sources */,
+				A00000000000000000000006 /* MigraStore.swift in Sources */,
+				A00000000000000000000007 /* MapExploreView.swift in Sources */,
+				A00000000000000000000008 /* DocumentVaultView.swift in Sources */,
+				A00000000000000000000009 /* SupabaseService.swift in Sources */,
+				A0000000000000000000000A /* LocationProvider.swift in Sources */,
+				A0000000000000000000000B /* DashboardView.swift in Sources */,
+				A0000000000000000000000C /* SupportToolsView.swift in Sources */,
+				A0000000000000000000000E /* SubscriptionStore.swift in Sources */,
+				A0000000000000000000000F /* PrivacyTermsView.swift in Sources */,
+				A00000000000000000000010 /* AuthView.swift in Sources */,
+				A00000000000000000000014 /* AppConfig.swift in Sources */,
+				A00000000000000000000022 /* AlmatyGuide.swift in Sources */,
+				A00000000000000000000023 /* LegalizationCalendarView.swift in Sources */,
+				E50000000000000000000001 /* InternationalTools.swift in Sources */,
+				A00000000000000000000024 /* MigrationPathsView.swift in Sources */,
+				A00000000000000000000025 /* NewYorkGuide.swift in Sources */,
+				E40000000000000000000001 /* CityGuidesTurkeyUAE.swift in Sources */,
+				E20000000000000000000001 /* CountryGuides.swift in Sources */,
+				A000000000000000000000C1 /* CloudSync.swift in Sources */,
+				A000000000000000000000C2 /* RelocationServices.swift in Sources */,
+				A00000000000000000000021 /* PlaceReviews.swift in Sources */,
+				A00000000000000000000020 /* SafetyModule.swift in Sources */,
+				A0000000000000000000001F /* DocumentScanScreen.swift in Sources */,
+				A0000000000000000000001E /* DocumentScanView.swift in Sources */,
+				A0000000000000000000001D /* PaywallView.swift in Sources */,
+				A0000000000000000000001C /* PremiumKit.swift in Sources */,
+				A0000000000000000000001B /* KandasModule.swift in Sources */,
+				A00000000000000000000015 /* ModulesData.swift in Sources */,
+				A00000000000000000000016 /* GuideKit.swift in Sources */,
+				A00000000000000000000017 /* GuideLibrary.swift in Sources */,
+				A00000000000000000000018 /* ServicesHubView.swift in Sources */,
+				A00000000000000000000019 /* DailyModulesViews.swift in Sources */,
+				A0000000000000000000001A /* PhrasebookView.swift in Sources */,
+				E60000000000000000000003 /* IntlPhrasebookData.swift in Sources */,
+				E60000000000000000000001 /* IntlPhrasebook.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		G00000000000000000000001 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B00000000000000000000010 /* en */,
+				B00000000000000000000011 /* ru */,
+				B00000000000000000000012 /* kk */,
+				B00000000000000000000013 /* zh-Hans */,
+				B00000000000000000000014 /* tr */,
+				B000000000000000000000A1 /* hi */,
+				B00000000000000000000030 /* fr */,
+				B00000000000000000000031 /* ar */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000002 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B0000000000000000000001A /* en */,
+				B0000000000000000000001B /* ru */,
+				B0000000000000000000001C /* kk */,
+				B0000000000000000000001D /* zh-Hans */,
+				B0000000000000000000001E /* tr */,
+				B000000000000000000000A2 /* hi */,
+				B00000000000000000000032 /* fr */,
+				B00000000000000000000033 /* ar */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MigraHelp/MigraHelp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MigraHelp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.migrahelp.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPABASE_URL = "https://bkuoztsipjzicrwqszbl.supabase.co";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MigraHelp/MigraHelp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MigraHelp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.migrahelp.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPABASE_URL = "https://bkuoztsipjzicrwqszbl.supabase.co";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F00000000000000000000001 /* Build configuration list for PBXProject "MigraHelp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000003 /* Debug */,
+				F00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00000000000000000000002 /* Build configuration list for PBXNativeTarget "MigraHelp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000005 /* Debug */,
+				F00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000000000000000000002 /* Project object */;
+}

@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "MigraHelp";
+"NSLocationWhenInUseUsageDescription" = "MigraHelp, Haritalar'da yakındaki büyükelçilik ve konsoloslukları bulmak için konumunuzu kullanır. Koordinatlar sunucularımızda saklanmaz.";
+"NSCameraUsageDescription" = "Kamera, pasaportunuzun veya göç kartınızın fotoğrafını çekip geçerlilik tarihlerini bulmak için kullanılır. Fotoğraflar yalnızca cihazınızda işlenir.";
+"NSCalendarsUsageDescription" = "MigraHelp, seçtiğiniz son tarihi telefon takviminize ekler. Uygulama takvim etkinliklerinizi okumaz.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "MigraHelp, seçtiğiniz son tarihi telefon takviminize ekler. Uygulama takvim etkinliklerinizi okumaz.";

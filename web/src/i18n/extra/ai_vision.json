@@ -1,0 +1,51 @@
+{
+  "Файл будет временно передан AI-провайдеру %@ для извлечения полей. Проверьте результат по оригиналу. Номер документа не используйте без проверки.": {
+    "en": "The file will be temporarily sent to the AI provider %@ to extract the fields. Check the result against the original. Do not use the document number without checking it.",
+    "kk": "Өрістерді алу үшін файл уақытша %@ AI-провайдеріне жіберіледі. Нәтижені түпнұсқамен салыстырыңыз. Құжат нөмірін тексермей пайдаланбаңыз.",
+    "tr": "Alanları çıkarmak için dosya geçici olarak %@ yapay zekâ sağlayıcısına gönderilecek. Sonucu orijinal belgeyle karşılaştırın. Belge numarasını kontrol etmeden kullanmayın.",
+    "zh": "文件将临时发送给 AI 服务商 %@ 以提取字段。请对照原件核对结果。未经核对请勿使用证件号码。",
+    "hi": "फ़ील्ड निकालने के लिए फ़ाइल अस्थायी रूप से AI प्रदाता %@ को भेजी जाएगी। परिणाम को मूल दस्तावेज़ से मिलाएँ। जाँच किए बिना दस्तावेज़ संख्या का उपयोग न करें।"
+  },
+  "Если вы запускаете распознавание, проверку документа или договора, файл временно обрабатывается AI-провайдером %@ для извлечения полей. Это происходит только по вашему запросу.": {
+    "en": "When you run recognition, a document check or a contract review, the file is temporarily processed by the AI provider %@ to extract the fields. This happens only at your request.",
+    "kk": "Тану, құжатты немесе шартты тексеруді іске қосқанда, файл өрістерді алу үшін %@ AI-провайдерінде уақытша өңделеді. Бұл тек сіздің сұрауыңыз бойынша орындалады.",
+    "tr": "Tanıma, belge veya sözleşme kontrolü başlattığınızda dosya, alanları çıkarmak için %@ yapay zekâ sağlayıcısı tarafından geçici olarak işlenir. Bu yalnızca sizin isteğinizle gerçekleşir.",
+    "zh": "当您启动识别、文件检查或合同审查时，文件会由 AI 服务商 %@ 临时处理以提取字段。这只会在您主动请求时发生。",
+    "hi": "जब आप पहचान, दस्तावेज़ जाँच या अनुबंध समीक्षा शुरू करते हैं, तो फ़ील्ड निकालने के लिए फ़ाइल को AI प्रदाता %@ अस्थायी रूप से प्रोसेस करता है। यह केवल आपके अनुरोध पर होता है।"
+  },
+  "Не удалось подготовить изображение. Попробуйте другое фото.": {
+    "en": "Could not prepare the image. Try another photo.",
+    "kk": "Суретті дайындау мүмкін болмады. Басқа фото жүктеп көріңіз.",
+    "tr": "Görsel hazırlanamadı. Başka bir fotoğraf deneyin.",
+    "zh": "无法处理该图片。请换一张照片。",
+    "hi": "छवि तैयार नहीं की जा सकी। कोई दूसरी फ़ोटो आज़माएँ।"
+  },
+  "Загрузите фото или скриншот страницы вместо PDF": {
+    "en": "Upload a photo or a screenshot of the page instead of a PDF",
+    "kk": "PDF орнына беттің фотосын немесе скриншотын жүктеңіз",
+    "tr": "PDF yerine sayfanın fotoğrafını veya ekran görüntüsünü yükleyin",
+    "zh": "请上传页面照片或截图，而不是 PDF",
+    "hi": "PDF के बजाय पेज की फ़ोटो या स्क्रीनशॉट अपलोड करें"
+  },
+  "Изображение слишком большое для распознавания. Уменьшите фото (до 1600 px по длинной стороне) и попробуйте снова.": {
+    "en": "The image is too large to process. Reduce the photo (up to 1600 px on the long side) and try again.",
+    "kk": "Сурет тану үшін тым үлкен. Фотоны кішірейтіп (ұзын жағы 1600 px-ке дейін), қайта көріңіз.",
+    "tr": "Görsel işlenemeyecek kadar büyük. Fotoğrafı küçültün (uzun kenarı en fazla 1600 px) ve tekrar deneyin.",
+    "zh": "图片太大，无法识别。请缩小照片（长边不超过 1600 像素）后重试。",
+    "hi": "छवि पहचान के लिए बहुत बड़ी है। फ़ोटो छोटी करें (लंबी तरफ़ अधिकतम 1600 px) और फिर से कोशिश करें।"
+  },
+  "Можно отправить не больше 5 изображений за раз.": {
+    "en": "You can send no more than 5 images at a time.",
+    "kk": "Бір рет 5 суреттен артық жіберуге болмайды.",
+    "tr": "Tek seferde en fazla 5 görsel gönderebilirsiniz.",
+    "zh": "每次最多可发送 5 张图片。",
+    "hi": "एक बार में 5 से अधिक छवियाँ नहीं भेजी जा सकतीं।"
+  },
+  "Распознавание документов не настроено на сервере.": {
+    "en": "Document recognition is not configured on the server.",
+    "kk": "Құжаттарды тану серверде бапталмаған.",
+    "tr": "Belge tanıma sunucuda yapılandırılmamış.",
+    "zh": "服务器尚未配置文件识别功能。",
+    "hi": "सर्वर पर दस्तावेज़ पहचान कॉन्फ़िगर नहीं है।"
+  }
+}

@@ -1,0 +1,299 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* MigraHelpApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* MigraHelpApp.swift */; };
+		A00000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* ContentView.swift */; };
+		A00000000000000000000003 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* ChatView.swift */; };
+		A00000000000000000000004 /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* ChecklistView.swift */; };
+		A00000000000000000000005 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* ProfileView.swift */; };
+		A00000000000000000000006 /* MigraStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* MigraStore.swift */; };
+		A00000000000000000000007 /* MapExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* MapExploreView.swift */; };
+		A00000000000000000000008 /* DocumentVaultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* DocumentVaultView.swift */; };
+		A00000000000000000000009 /* SupabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* SupabaseService.swift */; };
+		A0000000000000000000000A /* LocationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000D /* LocationProvider.swift */; };
+		A0000000000000000000000B /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000E /* DashboardView.swift */; };
+		A0000000000000000000000C /* SupportToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000F /* SupportToolsView.swift */; };
+		A0000000000000000000000D /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = G00000000000000000000001 /* Localizable.strings */; };
+		A0000000000000000000000E /* SubscriptionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000015 /* SubscriptionStore.swift */; };
+		A0000000000000000000000F /* PrivacyTermsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000016 /* PrivacyTermsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* MigraHelpApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MigraHelpApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* MigraHelp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MigraHelp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000007 /* MigraStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MigraStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* MapExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapExploreView.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* DocumentVaultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000A /* SupabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseService.swift; sourceTree = "<group>"; };
+		B0000000000000000000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B0000000000000000000000C /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		B0000000000000000000000D /* LocationProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationProvider.swift; sourceTree = "<group>"; };
+		B0000000000000000000000E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000F /* SupportToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportToolsView.swift; sourceTree = "<group>"; };
+		B00000000000000000000010 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000011 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000012 /* kk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = kk; path = kk.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000013 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		B00000000000000000000014 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		B00000000000000000000015 /* SubscriptionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000016 /* PrivacyTermsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyTermsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D00000000000000000000002 /* MigraHelp */,
+				D00000000000000000000003 /* Products */,
+				D00000000000000000000004 /* Config */,
+			);
+			sourceTree = "<group>";
+		};
+		D00000000000000000000002 /* MigraHelp */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001 /* MigraHelpApp.swift */,
+				B00000000000000000000002 /* ContentView.swift */,
+				B00000000000000000000003 /* ChatView.swift */,
+				B00000000000000000000004 /* ChecklistView.swift */,
+				B00000000000000000000005 /* ProfileView.swift */,
+				B00000000000000000000007 /* MigraStore.swift */,
+				B00000000000000000000008 /* MapExploreView.swift */,
+				B00000000000000000000009 /* DocumentVaultView.swift */,
+				B0000000000000000000000A /* SupabaseService.swift */,
+				B0000000000000000000000B /* Info.plist */,
+				B0000000000000000000000D /* LocationProvider.swift */,
+				B0000000000000000000000E /* DashboardView.swift */,
+				B0000000000000000000000F /* SupportToolsView.swift */,
+				B00000000000000000000015 /* SubscriptionStore.swift */,
+				B00000000000000000000016 /* PrivacyTermsView.swift */,
+				G00000000000000000000001 /* Localizable.strings */,
+			);
+			path = MigraHelp;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000006 /* MigraHelp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000004 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000000C /* Config.xcconfig */,
+			);
+			name = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000000000000000000001 /* MigraHelp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00000000000000000000002 /* Build configuration list for PBXNativeTarget "MigraHelp" */;
+			buildPhases = (
+				C00000000000000000000002 /* Sources */,
+				C00000000000000000000001 /* Frameworks */,
+				C00000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MigraHelp;
+			productName = MigraHelp;
+			productReference = B00000000000000000000006 /* MigraHelp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = F00000000000000000000001 /* Build configuration list for PBXProject "MigraHelp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ru,
+				kk,
+				"zh-Hans",
+				tr,
+			);
+			mainGroup = D00000000000000000000001;
+			productRefGroup = D00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E00000000000000000000001 /* MigraHelp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C00000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000D /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C00000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* MigraHelpApp.swift in Sources */,
+				A00000000000000000000002 /* ContentView.swift in Sources */,
+				A00000000000000000000003 /* ChatView.swift in Sources */,
+				A00000000000000000000004 /* ChecklistView.swift in Sources */,
+				A00000000000000000000005 /* ProfileView.swift in Sources */,
+				A00000000000000000000006 /* MigraStore.swift in Sources */,
+				A00000000000000000000007 /* MapExploreView.swift in Sources */,
+				A00000000000000000000008 /* DocumentVaultView.swift in Sources */,
+				A00000000000000000000009 /* SupabaseService.swift in Sources */,
+				A0000000000000000000000A /* LocationProvider.swift in Sources */,
+				A0000000000000000000000B /* DashboardView.swift in Sources */,
+				A0000000000000000000000C /* SupportToolsView.swift in Sources */,
+				A0000000000000000000000E /* SubscriptionStore.swift in Sources */,
+				A0000000000000000000000F /* PrivacyTermsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		G00000000000000000000001 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B00000000000000000000010 /* en */,
+				B00000000000000000000011 /* ru */,
+				B00000000000000000000012 /* kk */,
+				B00000000000000000000013 /* zh-Hans */,
+				B00000000000000000000014 /* tr */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MigraHelp/MigraHelp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MigraHelp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.migrahelp.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPABASE_URL = "https://bkuoztsipjzicrwqszbl.supabase.co";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0000000000000000000000C /* Config.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MigraHelp/MigraHelp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MigraHelp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.migrahelp.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPABASE_URL = "https://bkuoztsipjzicrwqszbl.supabase.co";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F00000000000000000000001 /* Build configuration list for PBXProject "MigraHelp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000003 /* Debug */,
+				F00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00000000000000000000002 /* Build configuration list for PBXNativeTarget "MigraHelp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000005 /* Debug */,
+				F00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000000000000000000002 /* Project object */;
+}

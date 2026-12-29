@@ -1,0 +1,27 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+ios/**/DerivedData/
+**/xcuserdata/
+ios/build/
+
+# Secrets — never commit (examples are fine)
+.env*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.mobileprovision
+.vercel/
+supabase/.temp/
+supabase/.branches/
+
+# Local tooling / OS
+.DS_Store
+
+# Large media (keep videos out of git)
+marketing/*.mp4
+marketing/*.mov

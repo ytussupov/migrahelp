@@ -1,0 +1,108 @@
+project_id = "migrahelp"
+
+[api]
+enabled = true
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 17
+
+[storage]
+enabled = true
+file_size_limit = "50MiB"
+
+[auth]
+enabled = true
+site_url = "https://bkuoztsipjzicrwqszbl.supabase.co/storage/v1/object/public/public-site/support.txt"
+additional_redirect_urls = ["migrahelp://auth-callback", "migrahelp://**"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+# Off until a custom SMTP provider is configured (default Supabase email is rate-limited).
+enable_confirmations = false
+
+[auth.email.template.confirmation]
+subject = "Код подтверждения MigraHelp"
+content_path = "./supabase/templates/confirmation.html"
+
+[auth.email.template.recovery]
+subject = "Сброс пароля MigraHelp"
+content_path = "./supabase/templates/recovery.html"
+
+[functions.migra-ai]
+verify_jwt = false
+
+[functions.document-ocr]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.cloudpayments-webhook]
+verify_jwt = false
+
+[functions.cloudpayments-cancel]
+verify_jwt = false
+
+[functions.create-document-share]
+verify_jwt = false
+
+[functions.resolve-document-share]
+verify_jwt = false
+
+[functions.telegram-login]
+verify_jwt = false
+
+[functions.telegram-auth]
+verify_jwt = false
+
+[functions.knowledge-ingest]
+verify_jwt = false
+
+[functions.generate-letter]
+verify_jwt = false
+
+[functions.almaty-places]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false
+
+[functions.apple-link-credential]
+verify_jwt = false
+
+[functions.verify-apple-purchase]
+verify_jwt = false
+
+[functions.apple-server-notifications]
+verify_jwt = false
+
+[functions.app-config]
+verify_jwt = false
+
+[functions.city-guide]
+verify_jwt = false
+
+[functions.send-reminders]
+verify_jwt = false
+
+[functions.check-document]
+verify_jwt = false
+
+[functions.send-sms]
+verify_jwt = false
+
+[functions.org-reminders]
+verify_jwt = false
+
+[functions.org-document-ocr]
+verify_jwt = false
+
+[functions.admin-alerts]
+verify_jwt = false

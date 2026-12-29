@@ -1,0 +1,506 @@
+{
+  "MigraHelp бесплатный?": {
+    "en": "Is MigraHelp free?",
+    "kk": "MigraHelp тегін бе?",
+    "tr": "MigraHelp ücretsiz mi?",
+    "zh": "MigraHelp 免费吗？",
+    "hi": "क्या MigraHelp मुफ़्त है?"
+  },
+  "Да. Гиды, карта, калькуляторы, разговорники и чек-листы доступны бесплатно. Premium добавляет безлимитные вопросы MigraAI и расширенные проверки документов — оформлять его не обязательно.": {
+    "en": "Yes. Guides, the map, calculators, phrasebooks and checklists are free. Premium adds unlimited MigraAI questions and advanced document checks — it is entirely optional.",
+    "kk": "Иә. Нұсқаулықтар, карта, калькуляторлар, тілашарлар мен чек-парақтар тегін. Premium MigraAI-ға шексіз сұрақтар мен құжаттарды кеңейтілген тексеруді қосады — оны рәсімдеу міндетті емес.",
+    "tr": "Evet. Rehberler, harita, hesaplayıcılar, konuşma kılavuzları ve kontrol listeleri ücretsizdir. Premium, sınırsız MigraAI soruları ve gelişmiş belge kontrolleri ekler — almak zorunlu değildir.",
+    "zh": "是的。指南、地图、计算器、常用语手册和清单均可免费使用。Premium 提供无限次 MigraAI 提问和高级文件检查——完全自愿开通。",
+    "hi": "हाँ। गाइड, मैप, कैलकुलेटर, वाक्यांश-पुस्तिकाएँ और चेकलिस्ट मुफ़्त हैं। Premium असीमित MigraAI सवाल और उन्नत दस्तावेज़ जाँच जोड़ता है — इसे लेना ज़रूरी नहीं है।"
+  },
+  "Для каких стран есть информация?": {
+    "en": "Which countries are covered?",
+    "kk": "Қай елдер бойынша ақпарат бар?",
+    "tr": "Hangi ülkeler için bilgi var?",
+    "zh": "涵盖哪些国家？",
+    "hi": "किन देशों की जानकारी उपलब्ध है?"
+  },
+  "Казахстан (Алматы и Астана), США (Нью-Йорк), Великобритания (Лондон), Франция (Париж), Турция (Стамбул) и ОАЭ (Дубай).": {
+    "en": "Kazakhstan (Almaty and Astana), the USA (New York), the UK (London), France (Paris), Turkey (Istanbul) and the UAE (Dubai).",
+    "kk": "Қазақстан (Алматы және Астана), АҚШ (Нью-Йорк), Ұлыбритания (Лондон), Франция (Париж), Түркия (Стамбул) және БАӘ (Дубай).",
+    "tr": "Kazakistan (Almatı ve Astana), ABD (New York), Birleşik Krallık (Londra), Fransa (Paris), Türkiye (İstanbul) ve BAE (Dubai).",
+    "zh": "哈萨克斯坦（阿拉木图和阿斯塔纳）、美国（纽约）、英国（伦敦）、法国（巴黎）、土耳其（伊斯坦布尔）和阿联酋（迪拜）。",
+    "hi": "कज़ाख़स्तान (अल्माटी और अस्ताना), अमेरिका (न्यूयॉर्क), ब्रिटेन (लंदन), फ़्रांस (पेरिस), तुर्की (इस्तांबुल) और यूएई (दुबई)।"
+  },
+  "Зачем создавать аккаунт?": {
+    "en": "Why create an account?",
+    "kk": "Аккаунт не үшін керек?",
+    "tr": "Neden hesap oluşturmalıyım?",
+    "zh": "为什么要创建账户？",
+    "hi": "खाता क्यों बनाएँ?"
+  },
+  "Аккаунт сохраняет отмеченные шаги, документы и сроки и синхронизирует их между сайтом и приложением для iPhone. Читать гиды можно и без регистрации.": {
+    "en": "An account saves your completed steps, documents and deadlines and syncs them between the website and the iPhone app. You can read the guides without signing up.",
+    "kk": "Аккаунт белгіленген қадамдарды, құжаттар мен мерзімдерді сақтап, оларды сайт пен iPhone қолданбасы арасында синхрондайды. Нұсқаулықтарды тіркелмей-ақ оқуға болады.",
+    "tr": "Hesap, tamamlanan adımları, belgeleri ve son tarihleri kaydeder ve bunları web sitesi ile iPhone uygulaması arasında senkronize eder. Rehberleri kayıt olmadan da okuyabilirsiniz.",
+    "zh": "账户会保存你已完成的步骤、文件和期限，并在网站与 iPhone 应用之间同步。无需注册也可以阅读指南。",
+    "hi": "खाता आपके पूरे किए गए चरण, दस्तावेज़ और समय-सीमाएँ सहेजता है और उन्हें वेबसाइट व iPhone ऐप के बीच सिंक करता है। गाइड बिना रजिस्ट्रेशन के भी पढ़े जा सकते हैं।"
+  },
+  "MigraAI помогает разобраться в процедурах, но может ошибаться и не заменяет юриста или госорган. Перед подачей документов проверяйте требования на официальных сайтах — ссылки есть в каждом гиде.": {
+    "en": "MigraAI helps you understand procedures, but it can make mistakes and does not replace a lawyer or a government office. Before submitting documents, check the requirements on official websites — every guide links to them.",
+    "kk": "MigraAI рәсімдерді түсінуге көмектеседі, бірақ қателесуі мүмкін және заңгерді не мемлекеттік органды алмастырмайды. Құжат тапсырмас бұрын талаптарды ресми сайттардан тексеріңіз — әр нұсқаулықта сілтемелер бар.",
+    "tr": "MigraAI prosedürleri anlamanıza yardımcı olur, ancak hata yapabilir ve bir avukatın ya da resmi kurumun yerini tutmaz. Belge vermeden önce gereklilikleri resmi sitelerden kontrol edin — her rehberde bağlantılar var.",
+    "zh": "MigraAI 可以帮助你理解办理流程，但可能出错，也不能替代律师或政府机构。提交文件前，请在官方网站核实要求——每篇指南都附有链接。",
+    "hi": "MigraAI प्रक्रियाएँ समझने में मदद करता है, लेकिन ग़लती कर सकता है और वकील या सरकारी विभाग की जगह नहीं लेता। दस्तावेज़ जमा करने से पहले आधिकारिक वेबसाइटों पर आवश्यकताएँ जाँचें — हर गाइड में लिंक दिए गए हैं।"
+  },
+  "Как защищены мои документы?": {
+    "en": "How are my documents protected?",
+    "kk": "Құжаттарым қалай қорғалған?",
+    "tr": "Belgelerim nasıl korunuyor?",
+    "zh": "我的文件如何受到保护？",
+    "hi": "मेरे दस्तावेज़ कैसे सुरक्षित हैं?"
+  },
+  "Файлы хранятся в закрытом хранилище и доступны только вашему аккаунту. Вы можете удалить документы или весь аккаунт в профиле.": {
+    "en": "Files are kept in private storage and are accessible only to your account. You can delete documents or your whole account in your profile.",
+    "kk": "Файлдар жабық қоймада сақталады және тек сіздің аккаунтыңызға қолжетімді. Құжаттарды немесе бүкіл аккаунтты профильде жоюға болады.",
+    "tr": "Dosyalar özel depolamada tutulur ve yalnızca hesabınız tarafından erişilebilir. Belgeleri veya hesabınızın tamamını profilinizden silebilirsiniz.",
+    "zh": "文件保存在私密存储中，只有你的账户可以访问。你可以在个人资料中删除文件或整个账户。",
+    "hi": "फ़ाइलें निजी स्टोरेज में रखी जाती हैं और केवल आपके खाते से ही उपलब्ध होती हैं। आप प्रोफ़ाइल में दस्तावेज़ या पूरा खाता हटा सकते हैं।"
+  },
+  "На каких языках работает MigraHelp?": {
+    "en": "Which languages does MigraHelp support?",
+    "kk": "MigraHelp қай тілдерде жұмыс істейді?",
+    "tr": "MigraHelp hangi dillerde çalışıyor?",
+    "zh": "MigraHelp 支持哪些语言？",
+    "hi": "MigraHelp किन भाषाओं में उपलब्ध है?"
+  },
+  "На русском, английском, казахском, турецком, китайском и хинди. Язык можно сменить в меню сайта.": {
+    "en": "Russian, English, Kazakh, Turkish, Chinese and Hindi. You can change the language in the site menu.",
+    "kk": "Орыс, ағылшын, қазақ, түрік, қытай және хинди тілдерінде. Тілді сайт мәзірінен ауыстыруға болады.",
+    "tr": "Rusça, İngilizce, Kazakça, Türkçe, Çince ve Hintçe. Dili site menüsünden değiştirebilirsiniz.",
+    "zh": "俄语、英语、哈萨克语、土耳其语、中文和印地语。可以在网站菜单中切换语言。",
+    "hi": "रूसी, अंग्रेज़ी, कज़ाख़, तुर्की, चीनी और हिंदी। भाषा साइट मेनू में बदली जा सकती है।"
+  },
+  "Сейф для документов: сроки действия, напоминания и проверка по фото.": {
+    "en": "A document vault: expiry dates, reminders and photo checks.",
+    "kk": "Құжаттар сейфі: жарамдылық мерзімі, еске салғыштар және фото арқылы тексеру.",
+    "tr": "Belge kasası: geçerlilik tarihleri, hatırlatıcılar ve fotoğrafla kontrol.",
+    "zh": "文件保险箱：有效期、提醒和拍照检查。",
+    "hi": "दस्तावेज़ तिजोरी: वैधता तिथियाँ, रिमाइंडर और फ़ोटो से जाँच।"
+  },
+  "Календарь легализации с напоминаниями за 30, 14 и 3 дня до срока.": {
+    "en": "A legalization calendar with reminders 30, 14 and 3 days before each deadline.",
+    "kk": "Мерзімге 30, 14 және 3 күн қалғанда еске салатын заңдастыру күнтізбесі.",
+    "tr": "Son tarihten 30, 14 ve 3 gün önce hatırlatma yapan yasallaşma takvimi.",
+    "zh": "合法化日历，在截止日期前 30、14 和 3 天提醒你。",
+    "hi": "वैधीकरण कैलेंडर, जो हर समय-सीमा से 30, 14 और 3 दिन पहले याद दिलाता है।"
+  },
+  "ЦОНы, миграционные службы, банки, клиники и консульства на карте города.": {
+    "en": "Service centres, migration offices, banks, clinics and consulates on the city map.",
+    "kk": "ХҚКО, көші-қон қызметтері, банктер, емханалар мен консулдықтар қала картасында.",
+    "tr": "Hizmet merkezleri, göç idareleri, bankalar, klinikler ve konsolosluklar şehir haritasında.",
+    "zh": "城市地图上的政务服务中心、移民机构、银行、诊所和领事馆。",
+    "hi": "शहर के मैप पर सेवा केंद्र, प्रवासन कार्यालय, बैंक, क्लिनिक और वाणिज्य दूतावास।"
+  },
+  "Инструкции по ВНЖ, работе, медицине и учёбе со ссылками на официальные сайты.": {
+    "en": "Instructions on residence permits, work, healthcare and study, with links to official websites.",
+    "kk": "Тұруға ықтиярхат, жұмыс, медицина және оқу бойынша ресми сайттарға сілтемелері бар нұсқаулар.",
+    "tr": "Oturma izni, çalışma, sağlık ve eğitim hakkında resmi sitelere bağlantılı talimatlar.",
+    "zh": "关于居留许可、工作、医疗和学习的说明，并附官方网站链接。",
+    "hi": "निवास परमिट, काम, स्वास्थ्य और पढ़ाई पर निर्देश, आधिकारिक वेबसाइटों के लिंक के साथ।"
+  },
+  "Фразы для госорганов, врача, банка и транспорта на местном языке.": {
+    "en": "Phrases for government offices, doctors, banks and transport in the local language.",
+    "kk": "Мемлекеттік органдарға, дәрігерге, банкке және көлікке арналған жергілікті тілдегі сөз тіркестері.",
+    "tr": "Resmi kurumlar, doktor, banka ve ulaşım için yerel dilde ifadeler.",
+    "zh": "用当地语言应对政府机构、医生、银行和交通的常用语。",
+    "hi": "सरकारी दफ़्तर, डॉक्टर, बैंक और परिवहन के लिए स्थानीय भाषा में वाक्यांश।"
+  },
+  "Калькуляторы": {
+    "en": "Calculators",
+    "kk": "Калькуляторлар",
+    "tr": "Hesaplayıcılar",
+    "zh": "计算器",
+    "hi": "कैलकुलेटर"
+  },
+  "Зарплата после налогов, дни пребывания и расходы на переезд.": {
+    "en": "Take-home pay, days of stay and relocation costs.",
+    "kk": "Салықтан кейінгі жалақы, болу күндері және көшу шығындары.",
+    "tr": "Vergi sonrası maaş, kalış günleri ve taşınma masrafları.",
+    "zh": "税后工资、停留天数和搬迁费用。",
+    "hi": "टैक्स के बाद वेतन, ठहरने के दिन और स्थानांतरण का खर्च।"
+  },
+  "Выберите страну и город": {
+    "en": "Choose your country and city",
+    "kk": "Елді және қаланы таңдаңыз",
+    "tr": "Ülkenizi ve şehrinizi seçin",
+    "zh": "选择国家和城市",
+    "hi": "देश और शहर चुनें"
+  },
+  "Мы покажем требования, службы и маршрут именно для вашего направления.": {
+    "en": "We show the requirements, offices and route for your specific destination.",
+    "kk": "Біз дәл сіздің бағытыңызға арналған талаптарды, қызметтерді және маршрутты көрсетеміз.",
+    "tr": "Gideceğiniz yere özel gereklilikleri, kurumları ve yol haritasını gösteririz.",
+    "zh": "我们会展示与你目的地相关的要求、机构和路线。",
+    "hi": "हम आपकी मंज़िल के लिए ज़रूरी शर्तें, दफ़्तर और रास्ता दिखाते हैं।"
+  },
+  "Получите пошаговый план": {
+    "en": "Get a step-by-step plan",
+    "kk": "Қадамдық жоспар алыңыз",
+    "tr": "Adım adım plan alın",
+    "zh": "获取分步计划",
+    "hi": "चरण-दर-चरण योजना पाएँ"
+  },
+  "Отмечайте выполненные шаги, храните документы и получайте напоминания о сроках.": {
+    "en": "Tick off completed steps, store documents and get deadline reminders.",
+    "kk": "Орындалған қадамдарды белгілеңіз, құжаттарды сақтаңыз және мерзімдер туралы еске салғыштар алыңыз.",
+    "tr": "Tamamlanan adımları işaretleyin, belgeleri saklayın ve son tarih hatırlatmaları alın.",
+    "zh": "勾选已完成的步骤，保存文件，并接收期限提醒。",
+    "hi": "पूरे हुए चरणों पर निशान लगाएँ, दस्तावेज़ सहेजें और समय-सीमा के रिमाइंडर पाएँ।"
+  },
+  "Спрашивайте MigraAI": {
+    "en": "Ask MigraAI",
+    "kk": "MigraAI-дан сұраңыз",
+    "tr": "MigraAI'ya sorun",
+    "zh": "向 MigraAI 提问",
+    "hi": "MigraAI से पूछें"
+  },
+  "Если что-то непонятно — задайте вопрос и получите понятное объяснение следующего шага.": {
+    "en": "If something is unclear, ask a question and get a plain explanation of your next step.",
+    "kk": "Бірдеңе түсініксіз болса — сұрақ қойып, келесі қадамның түсінікті түсіндірмесін алыңыз.",
+    "tr": "Bir şey anlaşılmazsa soru sorun ve bir sonraki adımın anlaşılır bir açıklamasını alın.",
+    "zh": "如有不明白的地方，提出问题，即可获得下一步的清晰解释。",
+    "hi": "कुछ समझ न आए तो सवाल पूछें और अगले चरण की आसान व्याख्या पाएँ।"
+  },
+  "Каждый гид ссылается на государственные сайты: eGov, USCIS, GOV.UK, France-Visas, e-Devlet, ICP. Требования меняются — мы показываем, где их проверить.": {
+    "en": "Every guide links to government websites: eGov, USCIS, GOV.UK, France-Visas, e-Devlet, ICP. Requirements change — we show you where to check them.",
+    "kk": "Әр нұсқаулық мемлекеттік сайттарға сілтейді: eGov, USCIS, GOV.UK, France-Visas, e-Devlet, ICP. Талаптар өзгереді — біз оларды қайдан тексеруге болатынын көрсетеміз.",
+    "tr": "Her rehber resmi sitelere bağlantı verir: eGov, USCIS, GOV.UK, France-Visas, e-Devlet, ICP. Gereklilikler değişir — nereden kontrol edeceğinizi gösteririz.",
+    "zh": "每篇指南都链接到政府网站：eGov、USCIS、GOV.UK、France-Visas、e-Devlet、ICP。要求会变化——我们会告诉你在哪里核实。",
+    "hi": "हर गाइड सरकारी वेबसाइटों से जुड़ा है: eGov, USCIS, GOV.UK, France-Visas, e-Devlet, ICP। आवश्यकताएँ बदलती रहती हैं — हम बताते हैं कि उन्हें कहाँ जाँचें।"
+  },
+  "Защита данных": {
+    "en": "Data protection",
+    "kk": "Деректерді қорғау",
+    "tr": "Veri koruma",
+    "zh": "数据保护",
+    "hi": "डेटा सुरक्षा"
+  },
+  "Документы хранятся в закрытом хранилище и доступны только вам. Аккаунт и данные можно удалить в профиле в любой момент.": {
+    "en": "Documents are kept in private storage and are visible only to you. You can delete your account and data in your profile at any time.",
+    "kk": "Құжаттар жабық қоймада сақталады және тек сізге қолжетімді. Аккаунт пен деректерді профильде кез келген уақытта жоюға болады.",
+    "tr": "Belgeler özel depolamada tutulur ve yalnızca size açıktır. Hesabınızı ve verilerinizi istediğiniz zaman profilinizden silebilirsiniz.",
+    "zh": "文件保存在私密存储中，只有你本人可以查看。你可以随时在个人资料中删除账户和数据。",
+    "hi": "दस्तावेज़ निजी स्टोरेज में रखे जाते हैं और केवल आपको दिखते हैं। आप किसी भी समय प्रोफ़ाइल में खाता और डेटा हटा सकते हैं।"
+  },
+  "Бесплатный план": {
+    "en": "Free plan",
+    "kk": "Тегін жоспар",
+    "tr": "Ücretsiz plan",
+    "zh": "免费方案",
+    "hi": "मुफ़्त प्लान"
+  },
+  "Гиды, карта, калькуляторы и чек-листы бесплатны. Premium — по желанию, для безлимитного MigraAI и расширенных проверок.": {
+    "en": "Guides, the map, calculators and checklists are free. Premium is optional — for unlimited MigraAI and advanced checks.",
+    "kk": "Нұсқаулықтар, карта, калькуляторлар мен чек-парақтар тегін. Premium — қалауыңыз бойынша, шексіз MigraAI мен кеңейтілген тексерулер үшін.",
+    "tr": "Rehberler, harita, hesaplayıcılar ve kontrol listeleri ücretsizdir. Premium isteğe bağlıdır — sınırsız MigraAI ve gelişmiş kontroller için.",
+    "zh": "指南、地图、计算器和清单均免费。Premium 可自愿开通，提供无限次 MigraAI 和高级检查。",
+    "hi": "गाइड, मैप, कैलकुलेटर और चेकलिस्ट मुफ़्त हैं। Premium वैकल्पिक है — असीमित MigraAI और उन्नत जाँच के लिए।"
+  },
+  "Пошаговый план легализации, сейф документов, MigraAI и карта нужных мест для переезда в Казахстан, США, Великобританию, Францию, Турцию и ОАЭ.": {
+    "en": "A step-by-step legalization plan, a document vault, MigraAI and a map of essential places for moving to Kazakhstan, the USA, the UK, France, Turkey and the UAE.",
+    "kk": "Қазақстанға, АҚШ-қа, Ұлыбританияға, Францияға, Түркияға және БАӘ-ге көшуге арналған заңдастырудың қадамдық жоспары, құжаттар сейфі, MigraAI және қажетті орындар картасы.",
+    "tr": "Kazakistan, ABD, Birleşik Krallık, Fransa, Türkiye ve BAE'ye taşınmak için adım adım yasallaşma planı, belge kasası, MigraAI ve gerekli yerlerin haritası.",
+    "zh": "为移居哈萨克斯坦、美国、英国、法国、土耳其和阿联酋提供分步合法化计划、文件保险箱、MigraAI 以及必去地点地图。",
+    "hi": "कज़ाख़स्तान, अमेरिका, ब्रिटेन, फ़्रांस, तुर्की और यूएई जाने के लिए चरण-दर-चरण वैधीकरण योजना, दस्तावेज़ तिजोरी, MigraAI और ज़रूरी जगहों का मैप।"
+  },
+  "Помощник для переезда и легализации": {
+    "en": "Your relocation and legalization assistant",
+    "kk": "Көшу және заңдастыру көмекшісі",
+    "tr": "Taşınma ve yasallaşma asistanınız",
+    "zh": "搬迁与合法化助手",
+    "hi": "स्थानांतरण और वैधीकरण सहायक"
+  },
+  "Переезд без хаоса: план, документы и ответы — в одном месте": {
+    "en": "Move without the chaos: your plan, documents and answers in one place",
+    "kk": "Көшу — бейберекетсіз: жоспар, құжаттар және жауаптар бір жерде",
+    "tr": "Kaossuz taşınma: plan, belgeler ve cevaplar tek yerde",
+    "zh": "告别混乱的搬迁：计划、文件和解答，一站搞定",
+    "hi": "बिना उलझन के स्थानांतरण: योजना, दस्तावेज़ और जवाब — एक ही जगह"
+  },
+  "MigraHelp ведёт по шагам легализации в Казахстане, США, Великобритании, Франции, Турции и ОАЭ: что оформить, в каком порядке и где — со ссылками на официальные источники.": {
+    "en": "MigraHelp walks you through legalization in Kazakhstan, the USA, the UK, France, Turkey and the UAE: what to apply for, in what order and where — with links to official sources.",
+    "kk": "MigraHelp Қазақстан, АҚШ, Ұлыбритания, Франция, Түркия және БАӘ-де заңдастыру қадамдарымен жүргізеді: не рәсімдеу керек, қандай ретпен және қайда — ресми дереккөздерге сілтемелермен.",
+    "tr": "MigraHelp, Kazakistan, ABD, Birleşik Krallık, Fransa, Türkiye ve BAE'de yasallaşma adımlarında size rehberlik eder: neyi, hangi sırayla ve nerede yapmanız gerektiğini resmi kaynak bağlantılarıyla gösterir.",
+    "zh": "MigraHelp 一步步带你完成在哈萨克斯坦、美国、英国、法国、土耳其和阿联酋的合法化：办理什么、按什么顺序、去哪里办——并附官方来源链接。",
+    "hi": "MigraHelp कज़ाख़स्तान, अमेरिका, ब्रिटेन, फ़्रांस, तुर्की और यूएई में वैधीकरण के हर चरण में मार्गदर्शन करता है: क्या बनवाना है, किस क्रम में और कहाँ — आधिकारिक स्रोतों के लिंक के साथ।"
+  },
+  "Начать бесплатно": {
+    "en": "Start for free",
+    "kk": "Тегін бастау",
+    "tr": "Ücretsiz başla",
+    "zh": "免费开始",
+    "hi": "मुफ़्त शुरू करें"
+  },
+  "Выбрать страну": {
+    "en": "Choose a country",
+    "kk": "Елді таңдау",
+    "tr": "Ülke seç",
+    "zh": "选择国家",
+    "hi": "देश चुनें"
+  },
+  "Регистрация по email": {
+    "en": "Sign up with email",
+    "kk": "Email арқылы тіркелу",
+    "tr": "E-posta ile kayıt",
+    "zh": "使用邮箱注册",
+    "hi": "ईमेल से रजिस्ट्रेशन"
+  },
+  "6 языков интерфейса": {
+    "en": "6 interface languages",
+    "kk": "Интерфейстің 6 тілі",
+    "tr": "6 arayüz dili",
+    "zh": "6 种界面语言",
+    "hi": "इंटरफ़ेस की 6 भाषाएँ"
+  },
+  "Куда вы переезжаете?": {
+    "en": "Where are you moving?",
+    "kk": "Қайда көшесіз?",
+    "tr": "Nereye taşınıyorsunuz?",
+    "zh": "你要搬去哪里？",
+    "hi": "आप कहाँ जा रहे हैं?"
+  },
+  "Выберите город — откроются официальные сервисы, гиды и карта нужных мест.": {
+    "en": "Pick a city to see official services, guides and a map of essential places.",
+    "kk": "Қаланы таңдаңыз — ресми сервистер, нұсқаулықтар және қажетті орындар картасы ашылады.",
+    "tr": "Bir şehir seçin — resmi hizmetler, rehberler ve gerekli yerlerin haritası açılır.",
+    "zh": "选择城市，即可查看官方服务、指南和必去地点地图。",
+    "hi": "शहर चुनें — आधिकारिक सेवाएँ, गाइड और ज़रूरी जगहों का मैप खुल जाएगा।"
+  },
+  "Открыть карту": {
+    "en": "Open the map",
+    "kk": "Картаны ашу",
+    "tr": "Haritayı aç",
+    "zh": "打开地图",
+    "hi": "मैप खोलें"
+  },
+  "Всё, что нужно после переезда": {
+    "en": "Everything you need after the move",
+    "kk": "Көшкеннен кейін қажеттінің бәрі",
+    "tr": "Taşındıktan sonra ihtiyacınız olan her şey",
+    "zh": "搬迁后所需的一切",
+    "hi": "स्थानांतरण के बाद ज़रूरी सब कुछ"
+  },
+  "Инструменты, которые заменяют десятки вкладок, чатов и заметок.": {
+    "en": "Tools that replace dozens of tabs, chats and notes.",
+    "kk": "Ондаған қойындыны, чатты және жазбаны алмастыратын құралдар.",
+    "tr": "Onlarca sekme, sohbet ve notun yerini alan araçlar.",
+    "zh": "取代数十个标签页、聊天群和笔记的工具。",
+    "hi": "ऐसे टूल जो दर्जनों टैब, चैट और नोट्स की जगह लेते हैं।"
+  },
+  "Ответы на вопросы о визах, статусе и документах простым языком — с учётом вашей страны.": {
+    "en": "Plain-language answers about visas, status and documents — tailored to your country.",
+    "kk": "Виза, мәртебе және құжаттар туралы сұрақтарға қарапайым тілмен жауап — еліңізді ескере отырып.",
+    "tr": "Vize, statü ve belgelerle ilgili sorulara sade bir dille, ülkenize göre cevaplar.",
+    "zh": "用通俗语言解答签证、身份和文件问题——结合你所在的国家。",
+    "hi": "वीज़ा, स्टेटस और दस्तावेज़ों से जुड़े सवालों के आसान भाषा में जवाब — आपके देश के अनुसार।"
+  },
+  "Как это работает": {
+    "en": "How it works",
+    "kk": "Бұл қалай жұмыс істейді",
+    "tr": "Nasıl çalışır",
+    "zh": "使用方式",
+    "hi": "यह कैसे काम करता है"
+  },
+  "Честно и прозрачно": {
+    "en": "Honest and transparent",
+    "kk": "Адал әрі ашық",
+    "tr": "Dürüst ve şeffaf",
+    "zh": "诚实透明",
+    "hi": "ईमानदार और पारदर्शी"
+  },
+  "MigraHelp — справочный сервис, а не юридическая фирма: мы не подаём документы за вас и не гарантируем результат.": {
+    "en": "MigraHelp is an information service, not a law firm: we do not submit documents on your behalf and do not guarantee outcomes.",
+    "kk": "MigraHelp — анықтамалық сервис, заң фирмасы емес: біз құжаттарды сіздің атыңыздан тапсырмаймыз және нәтижеге кепілдік бермейміз.",
+    "tr": "MigraHelp bir hukuk bürosu değil, bilgi hizmetidir: belgelerinizi sizin adınıza vermeyiz ve sonuç garanti etmeyiz.",
+    "zh": "MigraHelp 是信息参考服务，而非律师事务所：我们不会代你提交文件，也不保证结果。",
+    "hi": "MigraHelp एक सूचना सेवा है, कानूनी फ़र्म नहीं: हम आपकी ओर से दस्तावेज़ जमा नहीं करते और परिणाम की गारंटी नहीं देते।"
+  },
+  "Как мы используем данные": {
+    "en": "How we use data",
+    "kk": "Деректерді қалай пайдаланамыз",
+    "tr": "Verileri nasıl kullanıyoruz",
+    "zh": "我们如何使用数据",
+    "hi": "हम डेटा का उपयोग कैसे करते हैं"
+  },
+  "Не нашли ответ? Напишите нам — ссылка «Поддержка» внизу страницы.": {
+    "en": "Didn't find an answer? Write to us — see “Support” at the bottom of the page.",
+    "kk": "Жауап таппадыңыз ба? Бізге жазыңыз — «Қолдау» сілтемесі беттің төменгі жағында.",
+    "tr": "Cevap bulamadınız mı? Bize yazın — “Destek” bağlantısı sayfanın altında.",
+    "zh": "没有找到答案？请联系我们——页面底部有“支持”链接。",
+    "hi": "जवाब नहीं मिला? हमें लिखें — “सहायता” लिंक पेज के नीचे है।"
+  },
+  "Начните план переезда сегодня": {
+    "en": "Start your relocation plan today",
+    "kk": "Көшу жоспарын бүгін бастаңыз",
+    "tr": "Taşınma planınıza bugün başlayın",
+    "zh": "今天就开始你的搬迁计划",
+    "hi": "आज ही अपनी स्थानांतरण योजना शुरू करें"
+  },
+  "Регистрация занимает минуту. Прогресс сохранится на всех устройствах.": {
+    "en": "Signing up takes a minute. Your progress is saved across all your devices.",
+    "kk": "Тіркелу бір минут алады. Прогресс барлық құрылғыда сақталады.",
+    "tr": "Kayıt bir dakika sürer. İlerlemeniz tüm cihazlarınızda kaydedilir.",
+    "zh": "注册只需一分钟。进度会在所有设备上保存。",
+    "hi": "रजिस्ट्रेशन में एक मिनट लगता है। आपकी प्रगति सभी डिवाइस पर सहेजी जाएगी।"
+  },
+  "Главное меню": {
+    "en": "Main menu",
+    "kk": "Басты мәзір",
+    "tr": "Ana menü",
+    "zh": "主菜单",
+    "hi": "मुख्य मेनू"
+  },
+  "Страны": {
+    "en": "Countries",
+    "kk": "Елдер",
+    "tr": "Ülkeler",
+    "zh": "国家",
+    "hi": "देश"
+  },
+  "Открыть меню": {
+    "en": "Open menu",
+    "kk": "Мәзірді ашу",
+    "tr": "Menüyü aç",
+    "zh": "打开菜单",
+    "hi": "मेनू खोलें"
+  },
+  "Установить приложение": {
+    "en": "Install app",
+    "kk": "Қолданбаны орнату",
+    "tr": "Uygulamayı yükle",
+    "zh": "安装应用",
+    "hi": "ऐप इंस्टॉल करें"
+  },
+  "Продукт": {
+    "en": "Product",
+    "kk": "Өнім",
+    "tr": "Ürün",
+    "zh": "产品",
+    "hi": "उत्पाद"
+  },
+  "Правовая информация": {
+    "en": "Legal",
+    "kk": "Құқықтық ақпарат",
+    "tr": "Yasal bilgiler",
+    "zh": "法律信息",
+    "hi": "कानूनी जानकारी"
+  },
+  "Поддержка": {
+    "en": "Support",
+    "kk": "Қолдау",
+    "tr": "Destek",
+    "zh": "支持",
+    "hi": "सहायता"
+  },
+  "Справочная информация, а не юридическая консультация. Проверяйте требования на официальных сайтах.": {
+    "en": "General information, not legal advice. Check requirements on official websites.",
+    "kk": "Анықтамалық ақпарат, заң кеңесі емес. Талаптарды ресми сайттардан тексеріңіз.",
+    "tr": "Genel bilgidir, hukuki danışmanlık değildir. Gereklilikleri resmi sitelerden kontrol edin.",
+    "zh": "仅供参考，不构成法律意见。请在官方网站核实要求。",
+    "hi": "यह सामान्य जानकारी है, कानूनी सलाह नहीं। आवश्यकताएँ आधिकारिक वेबसाइटों पर जाँचें।"
+  },
+  "Создайте бесплатный аккаунт — сохраните прогресс": {
+    "en": "Create a free account to save your progress",
+    "kk": "Тегін аккаунт ашыңыз — прогресіңізді сақтаңыз",
+    "tr": "Ücretsiz hesap oluşturun — ilerlemenizi kaydedin",
+    "zh": "创建免费账户，保存你的进度",
+    "hi": "मुफ़्त खाता बनाएँ — अपनी प्रगति सहेजें"
+  },
+  "Отмеченные шаги, документы и сроки сохранятся и будут доступны на всех устройствах.": {
+    "en": "Your completed steps, documents and deadlines are saved and available on all your devices.",
+    "kk": "Белгіленген қадамдар, құжаттар мен мерзімдер сақталып, барлық құрылғыда қолжетімді болады.",
+    "tr": "Tamamlanan adımlar, belgeler ve son tarihler kaydedilir ve tüm cihazlarınızda kullanılabilir.",
+    "zh": "已完成的步骤、文件和期限会被保存，并可在所有设备上访问。",
+    "hi": "पूरे किए गए चरण, दस्तावेज़ और समय-सीमाएँ सहेजी जाएँगी और सभी डिवाइस पर उपलब्ध रहेंगी।"
+  },
+  "Скопировать ссылку": {
+    "en": "Copy link",
+    "kk": "Сілтемені көшіру",
+    "tr": "Bağlantıyı kopyala",
+    "zh": "复制链接",
+    "hi": "लिंक कॉपी करें"
+  },
+  "Поделиться": {
+    "en": "Share",
+    "kk": "Бөлісу",
+    "tr": "Paylaş",
+    "zh": "分享",
+    "hi": "शेयर करें"
+  },
+  "Ссылка скопирована": {
+    "en": "Link copied",
+    "kk": "Сілтеме көшірілді",
+    "tr": "Bağlantı kopyalandı",
+    "zh": "链接已复制",
+    "hi": "लिंक कॉपी हो गया"
+  },
+  "Перейти к содержимому": {
+    "en": "Skip to content",
+    "kk": "Мазмұнға өту",
+    "tr": "İçeriğe geç",
+    "zh": "跳至内容",
+    "hi": "सामग्री पर जाएँ"
+  },
+  "Регистрация через Google": {
+    "en": "Sign up with Google",
+    "kk": "Google арқылы тіркелу",
+    "tr": "Google ile kaydol",
+    "zh": "使用 Google 注册",
+    "hi": "Google से साइन अप करें"
+  },
+  "Вход через Google": {
+    "en": "Sign in with Google",
+    "kk": "Google арқылы кіру",
+    "tr": "Google ile giriş yap",
+    "zh": "使用 Google 登录",
+    "hi": "Google से साइन इन करें"
+  },
+  "Казахстан · США · Великобритания · Франция · Турция · ОАЭ": {
+    "en": "Kazakhstan · USA · UK · France · Turkey · UAE",
+    "kk": "Қазақстан · АҚШ · Ұлыбритания · Франция · Түркия · БАӘ",
+    "tr": "Kazakistan · ABD · Birleşik Krallık · Fransa · Türkiye · BAE",
+    "zh": "哈萨克斯坦 · 美国 · 英国 · 法国 · 土耳其 · 阿联酋",
+    "hi": "कज़ाख़स्तान · अमेरिका · ब्रिटेन · फ़्रांस · तुर्की · यूएई"
+  },
+  "%@, %@: переезд, документы, работа, жильё и банк": {
+    "en": "%@, %@: relocation, documents, work, housing and banking",
+    "kk": "%@, %@: көшу, құжаттар, жұмыс, тұрғын үй және банк",
+    "tr": "%@, %@: taşınma, belgeler, iş, konut ve banka",
+    "zh": "%@，%@：搬迁、文件、工作、住房和银行",
+    "hi": "%@, %@: स्थानांतरण, दस्तावेज़, काम, आवास और बैंक"
+  },
+  "Сервисы для переезда: гиды, карта, калькуляторы и разговорники": {
+    "en": "Relocation services: guides, map, calculators and phrasebooks",
+    "kk": "Көшуге арналған сервистер: нұсқаулықтар, карта, калькуляторлар және тілашарлар",
+    "tr": "Taşınma hizmetleri: rehberler, harita, hesaplayıcılar ve konuşma kılavuzları",
+    "zh": "搬迁服务：指南、地图、计算器和常用语手册",
+    "hi": "स्थानांतरण सेवाएँ: गाइड, मैप, कैलकुलेटर और वाक्यांश-पुस्तिकाएँ"
+  },
+  "Пошаговые гиды по документам, карта нужных мест, калькуляторы и разговорники для Казахстана, США, Великобритании, Франции, Турции и ОАЭ.": {
+    "en": "Step-by-step document guides, a map of essential places, calculators and phrasebooks for Kazakhstan, the USA, the UK, France, Turkey and the UAE.",
+    "kk": "Қазақстан, АҚШ, Ұлыбритания, Франция, Түркия және БАӘ үшін құжаттар бойынша қадамдық нұсқаулықтар, қажетті орындар картасы, калькуляторлар мен тілашарлар.",
+    "tr": "Kazakistan, ABD, Birleşik Krallık, Fransa, Türkiye ve BAE için adım adım belge rehberleri, gerekli yerlerin haritası, hesaplayıcılar ve konuşma kılavuzları.",
+    "zh": "面向哈萨克斯坦、美国、英国、法国、土耳其和阿联酋的分步办证指南、必去地点地图、计算器和常用语手册。",
+    "hi": "कज़ाख़स्तान, अमेरिका, ब्रिटेन, फ़्रांस, तुर्की और यूएई के लिए दस्तावेज़ों की चरण-दर-चरण गाइड, ज़रूरी जगहों का मैप, कैलकुलेटर और वाक्यांश-पुस्तिकाएँ।"
+  },
+  "Аналитика сайта": {
+    "en": "Website analytics",
+    "kk": "Сайт аналитикасы",
+    "tr": "Site analitiği",
+    "zh": "网站分析",
+    "hi": "वेबसाइट एनालिटिक्स"
+  },
+  "Сайт использует Vercel Web Analytics и Speed Insights, чтобы считать посещения страниц и измерять скорость загрузки. Они работают без cookie, не собирают персональные данные и не отслеживают вас на других сайтах.": {
+    "en": "The website uses Vercel Web Analytics and Speed Insights to count page visits and measure loading speed. They work without cookies, do not collect personal data and do not track you across other websites.",
+    "kk": "Сайт беттерге кіру санын есептеу және жүктелу жылдамдығын өлшеу үшін Vercel Web Analytics пен Speed Insights қолданады. Олар cookie-сіз жұмыс істейді, жеке деректерді жинамайды және сізді басқа сайттарда бақыламайды.",
+    "tr": "Site, sayfa ziyaretlerini saymak ve yükleme hızını ölçmek için Vercel Web Analytics ve Speed Insights kullanır. Bunlar çerez kullanmaz, kişisel veri toplamaz ve sizi başka sitelerde izlemez.",
+    "zh": "本网站使用 Vercel Web Analytics 和 Speed Insights 统计页面访问量并测量加载速度。它们不使用 Cookie，不收集个人数据，也不会在其他网站上追踪你。",
+    "hi": "वेबसाइट पेज विज़िट गिनने और लोडिंग स्पीड मापने के लिए Vercel Web Analytics और Speed Insights का उपयोग करती है। ये कुकी के बिना काम करते हैं, व्यक्तिगत डेटा एकत्र नहीं करते और आपको अन्य वेबसाइटों पर ट्रैक नहीं करते।"
+  }
+}

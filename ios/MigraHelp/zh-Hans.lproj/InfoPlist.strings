@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "MigraHelp";
+"NSLocationWhenInUseUsageDescription" = "MigraHelp 使用您的位置在地图中查找附近的大使馆和领事馆。坐标不会存储在我们的服务器上。";
+"NSCameraUsageDescription" = "相机用于拍摄护照或移民卡并查找有效期。照片仅在您的设备上处理。";
+"NSCalendarsUsageDescription" = "MigraHelp 会将您选择的截止日期添加到手机日历。应用不会读取您的日历事件。";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "MigraHelp 会将您选择的截止日期添加到手机日历。应用不会读取您的日历事件。";

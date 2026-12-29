@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "تُستخدم الكاميرا لمسح المستندات محلياً على جهازك.";
+"NSLocationWhenInUseUsageDescription" = "يُستخدم موقعك للعثور على الخدمات والقنصليات القريبة، ولا يُحفظ على خوادمنا.";
+"NSCalendarsUsageDescription" = "يضيف MigraHelp المواعيد النهائية التي تختارها إلى التقويم.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "يضيف MigraHelp المواعيد النهائية التي تختارها إلى التقويم.";

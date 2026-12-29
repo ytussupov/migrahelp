@@ -1,0 +1,1507 @@
+{
+  "CSV: колонки %@. Даты — ГГГГ-ММ-ДД или ДД.ММ.ГГГГ. Из номера сохраняются только последние 4 символа.": {
+    "en": "CSV columns: %@. Dates as YYYY-MM-DD or DD.MM.YYYY. Only the last 4 characters of a number are kept.",
+    "kk": "CSV бағандары: %@. Күндер — ЖЖЖЖ-АА-КК немесе КК.АА.ЖЖЖЖ. Нөмірдің тек соңғы 4 таңбасы сақталады.",
+    "tr": "CSV sütunları: %@. Tarihler YYYY-AA-GG veya GG.AA.YYYY biçiminde. Numaranın yalnızca son 4 karakteri saklanır.",
+    "zh": "CSV 列：%@。日期格式为 YYYY-MM-DD 或 DD.MM.YYYY。证件号码只保存最后 4 位。",
+    "hi": "CSV कॉलम: %@। तारीख़ें YYYY-MM-DD या DD.MM.YYYY में। नंबर के केवल अंतिम 4 अक्षर सहेजे जाते हैं।"
+  },
+  "Email (необязательно)": {
+    "en": "Email (optional)",
+    "kk": "Email (міндетті емес)",
+    "tr": "E-posta (isteğe bağlı)",
+    "zh": "电子邮箱（可选）",
+    "hi": "ईमेल (वैकल्पिक)"
+  },
+  "MigraHelp для бизнеса": {
+    "en": "MigraHelp for Business",
+    "kk": "Бизнеске арналған MigraHelp",
+    "tr": "İşletmeler için MigraHelp",
+    "zh": "MigraHelp 企业版",
+    "hi": "व्यवसायों के लिए MigraHelp"
+  },
+  "MigraHelp для бизнеса и университетов": {
+    "en": "MigraHelp for businesses and universities",
+    "kk": "Бизнес пен университеттерге арналған MigraHelp",
+    "tr": "İşletmeler ve üniversiteler için MigraHelp",
+    "zh": "面向企业和高校的 MigraHelp",
+    "hi": "व्यवसायों और विश्वविद्यालयों के लिए MigraHelp"
+  },
+  "Администратор": {
+    "en": "Admin",
+    "kk": "Әкімші",
+    "tr": "Yönetici",
+    "zh": "管理员",
+    "hi": "एडमिन"
+  },
+  "Активен": {
+    "en": "Active",
+    "kk": "Белсенді",
+    "tr": "Aktif",
+    "zh": "在职/在读",
+    "hi": "सक्रिय"
+  },
+  "Без срока": {
+    "en": "No expiry date",
+    "kk": "Мерзімсіз",
+    "tr": "Süresiz",
+    "zh": "无有效期",
+    "hi": "कोई समाप्ति तिथि नहीं"
+  },
+  "Без сроков": {
+    "en": "No dates",
+    "kk": "Мерзімдері жоқ",
+    "tr": "Tarih yok",
+    "zh": "无日期",
+    "hi": "कोई तारीख़ नहीं"
+  },
+  "Ближайший срок": {
+    "en": "Next expiry",
+    "kk": "Ең жақын мерзім",
+    "tr": "En yakın süre",
+    "zh": "最近到期",
+    "hi": "निकटतम समाप्ति"
+  },
+  "Больше %@ человек, помощь с импортом списка и приоритетная поддержка. Стоимость зависит от количества людей.": {
+    "en": "More than %@ people, help importing your list and priority support. The price depends on the number of people.",
+    "kk": "%@ адамнан көп, тізімді импорттауға көмек және басым қолдау. Құны адам санына байланысты.",
+    "tr": "%@ kişiden fazlası, liste aktarımında yardım ve öncelikli destek. Fiyat kişi sayısına bağlıdır.",
+    "zh": "超过 %@ 人，协助导入名单，优先支持。价格取决于人数。",
+    "hi": "%@ से अधिक लोग, सूची इम्पोर्ट करने में मदद और प्राथमिकता सहायता। कीमत लोगों की संख्या पर निर्भर करती है।"
+  },
+  "В порядке": {
+    "en": "OK",
+    "kk": "Тәртіпте",
+    "tr": "Sorun yok",
+    "zh": "正常",
+    "hi": "ठीक है"
+  },
+  "В файле нет строк с колонкой full_name.": {
+    "en": "The file has no rows with a full_name column.",
+    "kk": "Файлда full_name бағаны бар жолдар жоқ.",
+    "tr": "Dosyada full_name sütunu olan satır yok.",
+    "zh": "文件中没有包含 full_name 列的行。",
+    "hi": "फ़ाइल में full_name कॉलम वाली कोई पंक्ति नहीं है।"
+  },
+  "Ваша роль": {
+    "en": "Your role",
+    "kk": "Сіздің рөліңіз",
+    "tr": "Rolünüz",
+    "zh": "您的角色",
+    "hi": "आपकी भूमिका"
+  },
+  "Вид на жительство": {
+    "en": "Permanent residence permit",
+    "kk": "Тұруға ықтиярхат",
+    "tr": "Daimi oturma izni",
+    "zh": "永久居留证",
+    "hi": "स्थायी निवास परमिट"
+  },
+  "Владелец": {
+    "en": "Owner",
+    "kk": "Иесі",
+    "tr": "Sahip",
+    "zh": "所有者",
+    "hi": "मालिक"
+  },
+  "Вовремя продлевайте документы и регистрацию в Казахстане и других странах, чтобы избежать штрафов и проблем с выездом.": {
+    "en": "Renew documents and registration on time in Kazakhstan and other countries to avoid fines and problems leaving the country.",
+    "kk": "Айыппұлдар мен елден шығу кезіндегі қиындықтардың алдын алу үшін Қазақстанда және басқа елдерде құжаттар мен тіркеуді уақытында ұзартыңыз.",
+    "tr": "Para cezalarından ve ülkeden çıkışta sorun yaşamaktan kaçınmak için Kazakistan'da ve diğer ülkelerde belgeleri ve kaydı zamanında yenileyin.",
+    "zh": "在哈萨克斯坦及其他国家按时续签证件和登记，避免罚款和出境问题。",
+    "hi": "जुर्माने और देश छोड़ते समय समस्याओं से बचने के लिए कज़ाख़स्तान और अन्य देशों में दस्तावेज़ और पंजीकरण समय पर नवीनीकृत करें।"
+  },
+  "Войдите с email, на который пришло приглашение, чтобы присоединиться к организации.": {
+    "en": "Sign in with the email the invitation was sent to in order to join the organization.",
+    "kk": "Ұйымға қосылу үшін шақыру келген email арқылы кіріңіз.",
+    "tr": "Kuruluşa katılmak için davetin gönderildiği e-posta ile giriş yapın.",
+    "zh": "请使用收到邀请的邮箱登录以加入该组织。",
+    "hi": "संगठन से जुड़ने के लिए उसी ईमेल से साइन इन करें जिस पर आमंत्रण भेजा गया था।"
+  },
+  "Все сроки": {
+    "en": "All dates",
+    "kk": "Барлық мерзімдер",
+    "tr": "Tüm süreler",
+    "zh": "全部期限",
+    "hi": "सभी तारीख़ें"
+  },
+  "Все сроки в одном месте": {
+    "en": "All deadlines in one place",
+    "kk": "Барлық мерзімдер бір жерде",
+    "tr": "Tüm süreler tek yerde",
+    "zh": "所有期限一目了然",
+    "hi": "सभी समय-सीमाएँ एक जगह"
+  },
+  "Все статусы": {
+    "en": "All statuses",
+    "kk": "Барлық мәртебелер",
+    "tr": "Tüm durumlar",
+    "zh": "全部状态",
+    "hi": "सभी स्थितियाँ"
+  },
+  "Вы потеряете доступ к данным организации.": {
+    "en": "You will lose access to the organization's data.",
+    "kk": "Ұйым деректеріне қолжетімділігіңізді жоғалтасыз.",
+    "tr": "Kuruluşun verilerine erişiminizi kaybedeceksiniz.",
+    "zh": "您将无法再访问该组织的数据。",
+    "hi": "आप संगठन के डेटा तक पहुँच खो देंगे।"
+  },
+  "Вы присоединились к организации.": {
+    "en": "You have joined the organization.",
+    "kk": "Сіз ұйымға қосылдыңыз.",
+    "tr": "Kuruluşa katıldınız.",
+    "zh": "您已加入该组织。",
+    "hi": "आप संगठन में शामिल हो गए हैं।"
+  },
+  "Выбыл": {
+    "en": "Left",
+    "kk": "Шығып кетті",
+    "tr": "Ayrıldı",
+    "zh": "已离开",
+    "hi": "चले गए"
+  },
+  "Выдан": {
+    "en": "Issued",
+    "kk": "Берілген",
+    "tr": "Veriliş",
+    "zh": "签发",
+    "hi": "जारी"
+  },
+  "Дата выдачи": {
+    "en": "Issue date",
+    "kk": "Берілген күні",
+    "tr": "Veriliş tarihi",
+    "zh": "签发日期",
+    "hi": "जारी करने की तारीख़"
+  },
+  "Дата окончания раньше даты выдачи.": {
+    "en": "The expiry date is earlier than the issue date.",
+    "kk": "Аяқталу күні берілген күннен ерте.",
+    "tr": "Bitiş tarihi veriliş tarihinden önce.",
+    "zh": "到期日期早于签发日期。",
+    "hi": "समाप्ति तिथि जारी करने की तारीख़ से पहले है।"
+  },
+  "Действует до": {
+    "en": "Valid until",
+    "kk": "Жарамдылық мерзімі",
+    "tr": "Geçerlilik",
+    "zh": "有效期至",
+    "hi": "तक मान्य"
+  },
+  "До %@ человек в организации. Все функции кабинета, команда и экспорт CSV.": {
+    "en": "Up to %@ people per organization. All dashboard features, team and CSV export.",
+    "kk": "Ұйымда %@ адамға дейін. Кабинеттің барлық мүмкіндіктері, команда және CSV экспорты.",
+    "tr": "Kuruluş başına %@ kişiye kadar. Tüm panel özellikleri, ekip ve CSV dışa aktarımı.",
+    "zh": "每个组织最多 %@ 人。包含所有后台功能、团队协作和 CSV 导出。",
+    "hi": "प्रति संगठन %@ लोगों तक। डैशबोर्ड की सभी सुविधाएँ, टीम और CSV एक्सपोर्ट।"
+  },
+  "Добавить человека": {
+    "en": "Add person",
+    "kk": "Адам қосу",
+    "tr": "Kişi ekle",
+    "zh": "添加人员",
+    "hi": "व्यक्ति जोड़ें"
+  },
+  "Добавьте иностранных сотрудников или студентов вручную или импортируйте CSV.": {
+    "en": "Add foreign employees or students manually or import a CSV.",
+    "kk": "Шетелдік қызметкерлерді немесе студенттерді қолмен қосыңыз не CSV импорттаңыз.",
+    "tr": "Yabancı çalışanları veya öğrencileri elle ekleyin ya da CSV içe aktarın.",
+    "zh": "手动添加外籍员工或学生，或导入 CSV。",
+    "hi": "विदेशी कर्मचारियों या छात्रों को मैन्युअल रूप से जोड़ें या CSV इम्पोर्ट करें।"
+  },
+  "Документов": {
+    "en": "Documents",
+    "kk": "Құжаттар",
+    "tr": "Belgeler",
+    "zh": "证件数",
+    "hi": "दस्तावेज़"
+  },
+  "Документов пока нет.": {
+    "en": "No documents yet.",
+    "kk": "Әзірге құжаттар жоқ.",
+    "tr": "Henüz belge yok.",
+    "zh": "暂无证件。",
+    "hi": "अभी कोई दस्तावेज़ नहीं।"
+  },
+  "Документов: %@": {
+    "en": "Documents: %@",
+    "kk": "Құжаттар: %@",
+    "tr": "Belgeler: %@",
+    "zh": "证件：%@",
+    "hi": "दस्तावेज़: %@"
+  },
+  "Должность / программа": {
+    "en": "Position / program",
+    "kk": "Лауазымы / бағдарлама",
+    "tr": "Pozisyon / program",
+    "zh": "职位 / 专业",
+    "hi": "पद / प्रोग्राम"
+  },
+  "Достигнут лимит людей для вашего тарифа. Чтобы добавить больше, перейдите на Pro.": {
+    "en": "You've reached the people limit for your plan. Upgrade to Pro to add more.",
+    "kk": "Тарифіңіздегі адам санының шегіне жеттіңіз. Көбірек қосу үшін Pro-ға өтіңіз.",
+    "tr": "Planınızın kişi sınırına ulaştınız. Daha fazla eklemek için Pro'ya geçin.",
+    "zh": "已达到当前方案的人数上限。如需添加更多，请升级到 Pro。",
+    "hi": "आप अपनी योजना की लोगों की सीमा तक पहुँच गए हैं। और जोड़ने के लिए Pro पर जाएँ।"
+  },
+  "Другой документ": {
+    "en": "Other document",
+    "kk": "Басқа құжат",
+    "tr": "Diğer belge",
+    "zh": "其他证件",
+    "hi": "अन्य दस्तावेज़"
+  },
+  "Загрузите список из Excel или выгрузите таблицу для отчёта за пару кликов.": {
+    "en": "Upload a list from Excel or export the table for a report in a couple of clicks.",
+    "kk": "Excel-ден тізімді жүктеңіз немесе есепке арналған кестені бірнеше рет басу арқылы экспорттаңыз.",
+    "tr": "Excel'den liste yükleyin veya rapor için tabloyu birkaç tıklamayla dışa aktarın.",
+    "zh": "从 Excel 导入名单，或一键导出表格用于报告。",
+    "hi": "Excel से सूची अपलोड करें या कुछ क्लिक में रिपोर्ट के लिए तालिका एक्सपोर्ट करें।"
+  },
+  "Заметки": {
+    "en": "Notes",
+    "kk": "Жазбалар",
+    "tr": "Notlar",
+    "zh": "备注",
+    "hi": "नोट्स"
+  },
+  "Импорт CSV": {
+    "en": "Import CSV",
+    "kk": "CSV импорттау",
+    "tr": "CSV içe aktar",
+    "zh": "导入 CSV",
+    "hi": "CSV इम्पोर्ट करें"
+  },
+  "Импорт и экспорт CSV": {
+    "en": "CSV import and export",
+    "kk": "CSV импорты мен экспорты",
+    "tr": "CSV içe ve dışa aktarma",
+    "zh": "CSV 导入与导出",
+    "hi": "CSV इम्पोर्ट और एक्सपोर्ट"
+  },
+  "Импорт: добавлено людей — %@, документов — %@.": {
+    "en": "Import: %@ people and %@ documents added.",
+    "kk": "Импорт: %@ адам және %@ құжат қосылды.",
+    "tr": "İçe aktarma: %@ kişi ve %@ belge eklendi.",
+    "zh": "导入完成：已添加 %@ 人、%@ 份证件。",
+    "hi": "इम्पोर्ट: %@ लोग और %@ दस्तावेज़ जोड़े गए।"
+  },
+  "Имя": {
+    "en": "Name",
+    "kk": "Аты",
+    "tr": "Ad",
+    "zh": "姓名",
+    "hi": "नाम"
+  },
+  "Иностранные сотрудники, разрешения на работу и регистрация": {
+    "en": "Foreign employees, work permits and registration",
+    "kk": "Шетелдік қызметкерлер, жұмысқа рұқсаттар және тіркеу",
+    "tr": "Yabancı çalışanlar, çalışma izinleri ve kayıt",
+    "zh": "外籍员工、工作许可和登记",
+    "hi": "विदेशी कर्मचारी, वर्क परमिट और पंजीकरण"
+  },
+  "Истекает в течение 30 дней": {
+    "en": "Expiring within 30 days",
+    "kk": "30 күн ішінде аяқталады",
+    "tr": "30 gün içinde sona eriyor",
+    "zh": "30 天内到期",
+    "hi": "30 दिनों में समाप्त"
+  },
+  "Истекает в течение 60 дней": {
+    "en": "Expiring within 60 days",
+    "kk": "60 күн ішінде аяқталады",
+    "tr": "60 gün içinde sona eriyor",
+    "zh": "60 天内到期",
+    "hi": "60 दिनों में समाप्त"
+  },
+  "Истекает в течение 90 дней": {
+    "en": "Expiring within 90 days",
+    "kk": "90 күн ішінде аяқталады",
+    "tr": "90 gün içinde sona eriyor",
+    "zh": "90 天内到期",
+    "hi": "90 दिनों में समाप्त"
+  },
+  "Истекло": {
+    "en": "Expired",
+    "kk": "Мерзімі өтті",
+    "tr": "Süresi doldu",
+    "zh": "已过期",
+    "hi": "समाप्त"
+  },
+  "Кабинет для HR и международных отделов: все визы, разрешения и регистрации в одном месте и предупреждения до истечения сроков.": {
+    "en": "A dashboard for HR and international offices: all visas, permits and registrations in one place, with alerts before they expire.",
+    "kk": "HR және халықаралық бөлімдерге арналған кабинет: барлық визалар, рұқсаттар мен тіркеулер бір жерде және мерзімі біткенге дейін ескертулер.",
+    "tr": "İK ve uluslararası ofisler için panel: tüm vizeler, izinler ve kayıtlar tek yerde, süreleri dolmadan uyarılar.",
+    "zh": "为人力资源部门和国际处打造的后台：所有签证、许可和登记集中管理，到期前及时提醒。",
+    "hi": "HR और अंतरराष्ट्रीय कार्यालयों के लिए डैशबोर्ड: सभी वीज़ा, परमिट और पंजीकरण एक जगह, समाप्ति से पहले अलर्ट के साथ।"
+  },
+  "Кабинет организации": {
+    "en": "Organization dashboard",
+    "kk": "Ұйым кабинеті",
+    "tr": "Kuruluş paneli",
+    "zh": "组织后台",
+    "hi": "संगठन डैशबोर्ड"
+  },
+  "Клиенты и их документы под контролем в одном кабинете": {
+    "en": "Clients and their documents under control in one dashboard",
+    "kk": "Клиенттер мен олардың құжаттары бір кабинетте бақылауда",
+    "tr": "Müşteriler ve belgeleri tek panelde kontrol altında",
+    "zh": "在一个后台中管理客户及其证件",
+    "hi": "ग्राहक और उनके दस्तावेज़ एक डैशबोर्ड में नियंत्रण में"
+  },
+  "Команда": {
+    "en": "Team",
+    "kk": "Команда",
+    "tr": "Ekip",
+    "zh": "团队",
+    "hi": "टीम"
+  },
+  "Компания, университет или агентство. Вы станете владельцем и сможете пригласить коллег.": {
+    "en": "A company, university or agency. You will become the owner and can invite colleagues.",
+    "kk": "Компания, университет немесе агенттік. Сіз иесі боласыз және әріптестерді шақыра аласыз.",
+    "tr": "Şirket, üniversite veya ajans. Sahibi siz olacaksınız ve meslektaşlarınızı davet edebileceksiniz.",
+    "zh": "公司、高校或机构。您将成为所有者，并可邀请同事。",
+    "hi": "कंपनी, विश्वविद्यालय या एजेंसी। आप मालिक बनेंगे और सहकर्मियों को आमंत्रित कर सकेंगे।"
+  },
+  "Контактный email": {
+    "en": "Contact email",
+    "kk": "Байланыс email",
+    "tr": "İletişim e-postası",
+    "zh": "联系邮箱",
+    "hi": "संपर्क ईमेल"
+  },
+  "Копировать ссылку": {
+    "en": "Copy link",
+    "kk": "Сілтемені көшіру",
+    "tr": "Bağlantıyı kopyala",
+    "zh": "复制链接",
+    "hi": "लिंक कॉपी करें"
+  },
+  "Людей в организации": {
+    "en": "People in organization",
+    "kk": "Ұйымдағы адамдар",
+    "tr": "Kuruluştaki kişiler",
+    "zh": "组织人数",
+    "hi": "संगठन में लोग"
+  },
+  "Люди и документы": {
+    "en": "People & documents",
+    "kk": "Адамдар мен құжаттар",
+    "tr": "Kişiler ve belgeler",
+    "zh": "人员与证件",
+    "hi": "लोग और दस्तावेज़"
+  },
+  "Международный отдел: студенческие визы, регистрация, страховки": {
+    "en": "International office: student visas, registration, insurance",
+    "kk": "Халықаралық бөлім: студенттік визалар, тіркеу, сақтандыру",
+    "tr": "Uluslararası ofis: öğrenci vizeleri, kayıt, sigorta",
+    "zh": "国际处：学生签证、登记、保险",
+    "hi": "अंतरराष्ट्रीय कार्यालय: छात्र वीज़ा, पंजीकरण, बीमा"
+  },
+  "Минимум персональных данных": {
+    "en": "Minimal personal data",
+    "kk": "Жеке деректер барынша аз",
+    "tr": "Asgari kişisel veri",
+    "zh": "最少的个人数据",
+    "hi": "न्यूनतम व्यक्तिगत डेटा"
+  },
+  "Можно создать не больше 5 организаций.": {
+    "en": "You can create up to 5 organizations.",
+    "kk": "5-тен артық ұйым құруға болмайды.",
+    "tr": "En fazla 5 kuruluş oluşturabilirsiniz.",
+    "zh": "最多可创建 5 个组织。",
+    "hi": "आप अधिकतम 5 संगठन बना सकते हैं।"
+  },
+  "Наблюдатель": {
+    "en": "Viewer",
+    "kk": "Бақылаушы",
+    "tr": "Görüntüleyici",
+    "zh": "查看者",
+    "hi": "दर्शक"
+  },
+  "Название": {
+    "en": "Name",
+    "kk": "Атауы",
+    "tr": "Ad",
+    "zh": "名称",
+    "hi": "नाम"
+  },
+  "Не вводите полные номера паспортов и других документов: в кабинете хранятся только последние 4 символа и даты. MigraHelp не заменяет консультацию юриста и не подаёт документы за вас.": {
+    "en": "Do not enter full passport or other document numbers: the dashboard stores only the last 4 characters and dates. MigraHelp does not replace legal advice and does not file documents on your behalf.",
+    "kk": "Төлқұжаттар мен басқа құжаттардың толық нөмірлерін енгізбеңіз: кабинетте тек соңғы 4 таңба мен күндер сақталады. MigraHelp заңгер кеңесін алмастырмайды және құжаттарды сіздің атыңыздан тапсырмайды.",
+    "tr": "Pasaport ve diğer belgelerin tam numaralarını girmeyin: panelde yalnızca son 4 karakter ve tarihler saklanır. MigraHelp hukuki danışmanlığın yerini tutmaz ve sizin adınıza belge başvurusu yapmaz.",
+    "zh": "请勿输入护照或其他证件的完整号码：后台只保存最后 4 位和日期。MigraHelp 不能替代律师咨询，也不会代您提交材料。",
+    "hi": "पासपोर्ट या अन्य दस्तावेज़ों के पूरे नंबर दर्ज न करें: डैशबोर्ड केवल अंतिम 4 अक्षर और तारीख़ें सहेजता है। MigraHelp कानूनी सलाह का विकल्प नहीं है और आपकी ओर से दस्तावेज़ जमा नहीं करता।"
+  },
+  "Не вводите полный номер паспорта или документа — достаточно последних 4 символов.": {
+    "en": "Do not enter the full passport or document number — the last 4 characters are enough.",
+    "kk": "Төлқұжаттың немесе құжаттың толық нөмірін енгізбеңіз — соңғы 4 таңба жеткілікті.",
+    "tr": "Pasaportun veya belgenin tam numarasını girmeyin — son 4 karakter yeterlidir.",
+    "zh": "请勿输入完整的护照或证件号码——最后 4 位即可。",
+    "hi": "पासपोर्ट या दस्तावेज़ का पूरा नंबर दर्ज न करें — अंतिम 4 अक्षर पर्याप्त हैं।"
+  },
+  "Новая организация": {
+    "en": "New organization",
+    "kk": "Жаңа ұйым",
+    "tr": "Yeni kuruluş",
+    "zh": "新建组织",
+    "hi": "नया संगठन"
+  },
+  "Новый человек": {
+    "en": "New person",
+    "kk": "Жаңа адам",
+    "tr": "Yeni kişi",
+    "zh": "新增人员",
+    "hi": "नया व्यक्ति"
+  },
+  "Ожидают принятия": {
+    "en": "Pending invitations",
+    "kk": "Қабылдауды күтуде",
+    "tr": "Kabul bekleyenler",
+    "zh": "待接受的邀请",
+    "hi": "स्वीकृति लंबित"
+  },
+  "Организация": {
+    "en": "Organization",
+    "kk": "Ұйым",
+    "tr": "Kuruluş",
+    "zh": "组织",
+    "hi": "संगठन"
+  },
+  "Оставить заявку": {
+    "en": "Submit a request",
+    "kk": "Өтінім қалдыру",
+    "tr": "Talep gönder",
+    "zh": "提交申请",
+    "hi": "अनुरोध भेजें"
+  },
+  "Открыть": {
+    "en": "Open",
+    "kk": "Ашу",
+    "tr": "Aç",
+    "zh": "打开",
+    "hi": "खोलें"
+  },
+  "Открыть кабинет": {
+    "en": "Open dashboard",
+    "kk": "Кабинетті ашу",
+    "tr": "Paneli aç",
+    "zh": "进入后台",
+    "hi": "डैशबोर्ड खोलें"
+  },
+  "Отозвать": {
+    "en": "Revoke",
+    "kk": "Кері қайтару",
+    "tr": "İptal et",
+    "zh": "撤销",
+    "hi": "रद्द करें"
+  },
+  "Оформляется": {
+    "en": "Onboarding",
+    "kk": "Рәсімделуде",
+    "tr": "İşlemde",
+    "zh": "办理中",
+    "hi": "प्रक्रिया में"
+  },
+  "Паспорта, визы, разрешения на работу, РВП, регистрации и страховки всех иностранных сотрудников и студентов — в одной таблице.": {
+    "en": "Passports, visas, work permits, temporary residence permits, registrations and insurance of all foreign employees and students — in one table.",
+    "kk": "Барлық шетелдік қызметкерлер мен студенттердің төлқұжаттары, визалары, жұмысқа рұқсаттары, УТР, тіркеулері мен сақтандырулары — бір кестеде.",
+    "tr": "Tüm yabancı çalışan ve öğrencilerin pasaportları, vizeleri, çalışma izinleri, geçici oturma izinleri, kayıtları ve sigortaları tek tabloda.",
+    "zh": "所有外籍员工和学生的护照、签证、工作许可、临时居留证、登记和保险——集中在一张表中。",
+    "hi": "सभी विदेशी कर्मचारियों और छात्रों के पासपोर्ट, वीज़ा, वर्क परमिट, अस्थायी निवास परमिट, पंजीकरण और बीमा — एक तालिका में।"
+  },
+  "Поиск по имени, гражданству, должности": {
+    "en": "Search by name, citizenship, position",
+    "kk": "Аты, азаматтығы, лауазымы бойынша іздеу",
+    "tr": "Ad, vatandaşlık, pozisyona göre ara",
+    "zh": "按姓名、国籍、职位搜索",
+    "hi": "नाम, नागरिकता, पद से खोजें"
+  },
+  "Пока никого нет": {
+    "en": "No one here yet",
+    "kk": "Әзірге ешкім жоқ",
+    "tr": "Henüz kimse yok",
+    "zh": "暂无人员",
+    "hi": "अभी यहाँ कोई नहीं है"
+  },
+  "Покинуть": {
+    "en": "Leave",
+    "kk": "Шығу",
+    "tr": "Ayrıl",
+    "zh": "退出",
+    "hi": "छोड़ें"
+  },
+  "Покинуть организацию": {
+    "en": "Leave organization",
+    "kk": "Ұйымнан шығу",
+    "tr": "Kuruluştan ayrıl",
+    "zh": "退出组织",
+    "hi": "संगठन छोड़ें"
+  },
+  "Покинуть организацию?": {
+    "en": "Leave the organization?",
+    "kk": "Ұйымнан шығасыз ба?",
+    "tr": "Kuruluştan ayrılsın mı?",
+    "zh": "要退出该组织吗？",
+    "hi": "संगठन छोड़ें?"
+  },
+  "Последние 4 символа номера": {
+    "en": "Last 4 characters of the number",
+    "kk": "Нөмірдің соңғы 4 таңбасы",
+    "tr": "Numaranın son 4 karakteri",
+    "zh": "号码最后 4 位",
+    "hi": "नंबर के अंतिम 4 अक्षर"
+  },
+  "Предупреждения об истечении": {
+    "en": "Expiry alerts",
+    "kk": "Мерзімнің аяқталуы туралы ескертулер",
+    "tr": "Süre dolum uyarıları",
+    "zh": "到期提醒",
+    "hi": "समाप्ति अलर्ट"
+  },
+  "Пригласите коллег из HR или международного отдела с правами администратора или наблюдателя.": {
+    "en": "Invite colleagues from HR or the international office as admins or viewers.",
+    "kk": "HR немесе халықаралық бөлімдегі әріптестерді әкімші не бақылаушы ретінде шақырыңыз.",
+    "tr": "İK'dan veya uluslararası ofisten meslektaşlarınızı yönetici ya da görüntüleyici olarak davet edin.",
+    "zh": "邀请人力资源部门或国际处的同事，赋予管理员或查看者权限。",
+    "hi": "HR या अंतरराष्ट्रीय कार्यालय के सहकर्मियों को एडमिन या दर्शक के रूप में आमंत्रित करें।"
+  },
+  "Пригласить коллегу": {
+    "en": "Invite a colleague",
+    "kk": "Әріптесті шақыру",
+    "tr": "Meslektaş davet et",
+    "zh": "邀请同事",
+    "hi": "सहकर्मी को आमंत्रित करें"
+  },
+  "Приглашение недействительно или истекло. Попросите коллегу создать новое.": {
+    "en": "The invitation is invalid or has expired. Ask your colleague to create a new one.",
+    "kk": "Шақыру жарамсыз немесе мерзімі өткен. Әріптесіңізден жаңасын жасауын сұраңыз.",
+    "tr": "Davet geçersiz veya süresi dolmuş. Meslektaşınızdan yeni bir davet oluşturmasını isteyin.",
+    "zh": "邀请无效或已过期。请让同事重新创建。",
+    "hi": "आमंत्रण अमान्य है या समाप्त हो गया है। अपने सहकर्मी से नया बनाने को कहें।"
+  },
+  "Приглашение отправлено на другой email. Войдите в аккаунт с этим адресом.": {
+    "en": "This invitation was sent to a different email. Sign in with that address.",
+    "kk": "Шақыру басқа email-ге жіберілген. Сол мекенжаймен аккаунтқа кіріңіз.",
+    "tr": "Bu davet farklı bir e-postaya gönderildi. O adresle giriş yapın.",
+    "zh": "该邀请发送给了其他邮箱。请使用该邮箱登录。",
+    "hi": "यह आमंत्रण किसी दूसरे ईमेल पर भेजा गया था। उस पते से साइन इन करें।"
+  },
+  "РВП": {
+    "en": "Temporary residence permit",
+    "kk": "Уақытша тұруға рұқсат (УТР)",
+    "tr": "Geçici oturma izni",
+    "zh": "临时居留许可",
+    "hi": "अस्थायी निवास परमिट"
+  },
+  "Работа в команде": {
+    "en": "Teamwork",
+    "kk": "Командалық жұмыс",
+    "tr": "Ekip çalışması",
+    "zh": "团队协作",
+    "hi": "टीमवर्क"
+  },
+  "Работодателям и HR": {
+    "en": "For employers and HR",
+    "kk": "Жұмыс берушілер мен HR үшін",
+    "tr": "İşverenler ve İK için",
+    "zh": "雇主与人力资源",
+    "hi": "नियोक्ताओं और HR के लिए"
+  },
+  "Разрешение на работу": {
+    "en": "Work permit",
+    "kk": "Жұмысқа рұқсат",
+    "tr": "Çalışma izni",
+    "zh": "工作许可",
+    "hi": "वर्क परमिट"
+  },
+  "Регистрация (временная прописка)": {
+    "en": "Registration (temporary address)",
+    "kk": "Тіркеу (уақытша тіркелу)",
+    "tr": "Kayıt (geçici ikamet kaydı)",
+    "zh": "住址登记（临时登记）",
+    "hi": "पंजीकरण (अस्थायी पता)"
+  },
+  "Релокационное агентство": {
+    "en": "Relocation agency",
+    "kk": "Релокациялық агенттік",
+    "tr": "Taşınma ajansı",
+    "zh": "移居服务机构",
+    "hi": "रीलोकेशन एजेंसी"
+  },
+  "Релокационным агентствам": {
+    "en": "For relocation agencies",
+    "kk": "Релокациялық агенттіктерге",
+    "tr": "Taşınma ajansları için",
+    "zh": "移居服务机构",
+    "hi": "रीलोकेशन एजेंसियों के लिए"
+  },
+  "Роль": {
+    "en": "Role",
+    "kk": "Рөлі",
+    "tr": "Rol",
+    "zh": "角色",
+    "hi": "भूमिका"
+  },
+  "Сводка документов, истекающих в ближайшие 30, 60 и 90 дней, с цветовой разметкой: красный, жёлтый, зелёный.": {
+    "en": "A summary of documents expiring in the next 30, 60 and 90 days, color-coded red, amber and green.",
+    "kk": "Алдағы 30, 60 және 90 күнде мерзімі аяқталатын құжаттардың қызыл, сары, жасыл түспен белгіленген жиынтығы.",
+    "tr": "Önümüzdeki 30, 60 ve 90 gün içinde süresi dolacak belgelerin kırmızı, sarı ve yeşil renk kodlu özeti.",
+    "zh": "汇总未来 30、60、90 天内到期的证件，并以红、黄、绿三色标注。",
+    "hi": "अगले 30, 60 और 90 दिनों में समाप्त होने वाले दस्तावेज़ों का सारांश, लाल, पीले और हरे रंग में।"
+  },
+  "Скачать шаблон": {
+    "en": "Download template",
+    "kk": "Үлгіні жүктеу",
+    "tr": "Şablonu indir",
+    "zh": "下载模板",
+    "hi": "टेम्पलेट डाउनलोड करें"
+  },
+  "Скопируйте ссылку": {
+    "en": "Copy the link",
+    "kk": "Сілтемені көшіріңіз",
+    "tr": "Bağlantıyı kopyalayın",
+    "zh": "请复制链接",
+    "hi": "लिंक कॉपी करें"
+  },
+  "Скоро (31–60 дней)": {
+    "en": "Soon (31–60 days)",
+    "kk": "Жақында (31–60 күн)",
+    "tr": "Yakında (31–60 gün)",
+    "zh": "即将到期（31–60 天）",
+    "hi": "जल्द (31–60 दिन)"
+  },
+  "Соблюдение миграционных правил": {
+    "en": "Migration compliance",
+    "kk": "Көші-қон ережелерін сақтау",
+    "tr": "Göç kurallarına uyum",
+    "zh": "遵守移民规定",
+    "hi": "प्रवासन नियमों का पालन"
+  },
+  "Создайте организацию": {
+    "en": "Create an organization",
+    "kk": "Ұйым құрыңыз",
+    "tr": "Bir kuruluş oluşturun",
+    "zh": "创建组织",
+    "hi": "संगठन बनाएँ"
+  },
+  "Создать организацию": {
+    "en": "Create organization",
+    "kk": "Ұйым құру",
+    "tr": "Kuruluş oluştur",
+    "zh": "创建组织",
+    "hi": "संगठन बनाएँ"
+  },
+  "Создать ссылку": {
+    "en": "Create link",
+    "kk": "Сілтеме жасау",
+    "tr": "Bağlantı oluştur",
+    "zh": "生成链接",
+    "hi": "लिंक बनाएँ"
+  },
+  "Срок": {
+    "en": "Deadline",
+    "kk": "Мерзім",
+    "tr": "Süre",
+    "zh": "期限",
+    "hi": "समय-सीमा"
+  },
+  "Сроки документов всех иностранных сотрудников и студентов в одном месте: уведомления об истечении, учёт виз, разрешений и регистраций.": {
+    "en": "Document deadlines for all foreign employees and students in one place: expiry alerts and tracking of visas, permits and registrations.",
+    "kk": "Барлық шетелдік қызметкерлер мен студенттердің құжат мерзімдері бір жерде: мерзімнің аяқталуы туралы хабарламалар, визаларды, рұқсаттарды және тіркеулерді есепке алу.",
+    "tr": "Tüm yabancı çalışan ve öğrencilerin belge süreleri tek yerde: süre dolum uyarıları, vize, izin ve kayıt takibi.",
+    "zh": "所有外籍员工和学生的证件期限集中管理：到期提醒，签证、许可和登记跟踪。",
+    "hi": "सभी विदेशी कर्मचारियों और छात्रों की दस्तावेज़ समय-सीमाएँ एक जगह: समाप्ति अलर्ट, वीज़ा, परमिट और पंजीकरण की ट्रैकिंग।"
+  },
+  "Сроки документов иностранных сотрудников и студентов под контролем": {
+    "en": "Keep foreign employees' and students' document deadlines under control",
+    "kk": "Шетелдік қызметкерлер мен студенттердің құжат мерзімдері бақылауда",
+    "tr": "Yabancı çalışan ve öğrencilerin belge süreleri kontrol altında",
+    "zh": "外籍员工和学生的证件期限尽在掌握",
+    "hi": "विदेशी कर्मचारियों और छात्रों की दस्तावेज़ समय-सीमाएँ नियंत्रण में"
+  },
+  "Срочно (≤ 30 дней)": {
+    "en": "Urgent (≤ 30 days)",
+    "kk": "Шұғыл (≤ 30 күн)",
+    "tr": "Acil (≤ 30 gün)",
+    "zh": "紧急（≤ 30 天）",
+    "hi": "तत्काल (≤ 30 दिन)"
+  },
+  "Ссылка действует 14 дней. Отправьте её коллеге сами — принять приглашение можно, только войдя с этим email. Администратор редактирует людей и документы, наблюдатель только просматривает.": {
+    "en": "The link is valid for 14 days. Send it to your colleague yourself — the invitation can only be accepted by signing in with that email. Admins edit people and documents; viewers can only view.",
+    "kk": "Сілтеме 14 күн жарамды. Оны әріптесіңізге өзіңіз жіберіңіз — шақыруды тек сол email арқылы кіріп қабылдауға болады. Әкімші адамдар мен құжаттарды өзгертеді, бақылаушы тек қарайды.",
+    "tr": "Bağlantı 14 gün geçerlidir. Meslektaşınıza kendiniz gönderin — davet yalnızca bu e-posta ile giriş yapılarak kabul edilebilir. Yöneticiler kişileri ve belgeleri düzenler, görüntüleyiciler yalnızca görüntüler.",
+    "zh": "链接有效期为 14 天。请自行发送给同事——只有使用该邮箱登录才能接受邀请。管理员可编辑人员和证件，查看者只能查看。",
+    "hi": "लिंक 14 दिनों तक मान्य है। इसे अपने सहकर्मी को स्वयं भेजें — आमंत्रण केवल उसी ईमेल से साइन इन करके स्वीकार किया जा सकता है। एडमिन लोगों और दस्तावेज़ों को संपादित करते हैं, दर्शक केवल देख सकते हैं।"
+  },
+  "Статус": {
+    "en": "Status",
+    "kk": "Мәртебесі",
+    "tr": "Durum",
+    "zh": "状态",
+    "hi": "स्थिति"
+  },
+  "Студенческая виза": {
+    "en": "Student visa",
+    "kk": "Студенттік виза",
+    "tr": "Öğrenci vizesi",
+    "zh": "学生签证",
+    "hi": "छात्र वीज़ा"
+  },
+  "Тариф Free": {
+    "en": "Free plan",
+    "kk": "Free тарифі",
+    "tr": "Free planı",
+    "zh": "Free 方案",
+    "hi": "Free योजना"
+  },
+  "Тарифы": {
+    "en": "Pricing",
+    "kk": "Тарифтер",
+    "tr": "Fiyatlandırma",
+    "zh": "价格方案",
+    "hi": "मूल्य निर्धारण"
+  },
+  "Тип организации": {
+    "en": "Organization type",
+    "kk": "Ұйым түрі",
+    "tr": "Kuruluş türü",
+    "zh": "组织类型",
+    "hi": "संगठन का प्रकार"
+  },
+  "Удалить участника?": {
+    "en": "Remove member?",
+    "kk": "Қатысушыны жою керек пе?",
+    "tr": "Üye kaldırılsın mı?",
+    "zh": "移除该成员？",
+    "hi": "सदस्य को हटाएँ?"
+  },
+  "Удалить человека?": {
+    "en": "Delete person?",
+    "kk": "Адамды жою керек пе?",
+    "tr": "Kişi silinsin mi?",
+    "zh": "删除该人员？",
+    "hi": "व्यक्ति को हटाएँ?"
+  },
+  "Укажите только последние 4 символа номера.": {
+    "en": "Enter only the last 4 characters of the number.",
+    "kk": "Нөмірдің тек соңғы 4 таңбасын енгізіңіз.",
+    "tr": "Numaranın yalnızca son 4 karakterini girin.",
+    "zh": "只需填写号码最后 4 位。",
+    "hi": "नंबर के केवल अंतिम 4 अक्षर दर्ज करें।"
+  },
+  "Университет": {
+    "en": "University",
+    "kk": "Университет",
+    "tr": "Üniversite",
+    "zh": "大学",
+    "hi": "विश्वविद्यालय"
+  },
+  "Университетам": {
+    "en": "For universities",
+    "kk": "Университеттерге",
+    "tr": "Üniversiteler için",
+    "zh": "高校",
+    "hi": "विश्वविद्यालयों के लिए"
+  },
+  "Участник": {
+    "en": "Member",
+    "kk": "Қатысушы",
+    "tr": "Üye",
+    "zh": "成员",
+    "hi": "सदस्य"
+  },
+  "Участник потеряет доступ к данным организации.": {
+    "en": "The member will lose access to the organization's data.",
+    "kk": "Қатысушы ұйым деректеріне қолжетімділігін жоғалтады.",
+    "tr": "Üye, kuruluşun verilerine erişimini kaybedecek.",
+    "zh": "该成员将无法再访问组织数据。",
+    "hi": "सदस्य संगठन के डेटा तक पहुँच खो देगा।"
+  },
+  "Участники": {
+    "en": "Members",
+    "kk": "Қатысушылар",
+    "tr": "Üyeler",
+    "zh": "成员",
+    "hi": "सदस्य"
+  },
+  "ФИО": {
+    "en": "Full name",
+    "kk": "Аты-жөні",
+    "tr": "Ad soyad",
+    "zh": "姓名",
+    "hi": "पूरा नाम"
+  },
+  "Файл слишком большой (максимум 1 МБ).": {
+    "en": "The file is too large (max 1 MB).",
+    "kk": "Файл тым үлкен (ең көбі 1 МБ).",
+    "tr": "Dosya çok büyük (en fazla 1 MB).",
+    "zh": "文件过大（最大 1 MB）。",
+    "hi": "फ़ाइल बहुत बड़ी है (अधिकतम 1 MB)।"
+  },
+  "Храним только последние 4 символа номера документа и даты. Доступ — только участникам организации.": {
+    "en": "We store only the last 4 characters of a document number and the dates. Access is limited to organization members.",
+    "kk": "Құжат нөмірінің тек соңғы 4 таңбасы мен күндер сақталады. Қолжетімділік — тек ұйым қатысушыларына.",
+    "tr": "Belge numarasının yalnızca son 4 karakterini ve tarihleri saklarız. Erişim yalnızca kuruluş üyelerine açıktır.",
+    "zh": "我们只保存证件号码的最后 4 位和日期。仅组织成员可以访问。",
+    "hi": "हम दस्तावेज़ नंबर के केवल अंतिम 4 अक्षर और तारीख़ें सहेजते हैं। पहुँच केवल संगठन के सदस्यों को है।"
+  },
+  "Человек и все его документы будут удалены из организации.": {
+    "en": "The person and all their documents will be removed from the organization.",
+    "kk": "Адам және оның барлық құжаттары ұйымнан жойылады.",
+    "tr": "Kişi ve tüm belgeleri kuruluştan silinecek.",
+    "zh": "该人员及其所有证件将从组织中删除。",
+    "hi": "व्यक्ति और उसके सभी दस्तावेज़ संगठन से हटा दिए जाएँगे।"
+  },
+  "Что умеет кабинет": {
+    "en": "What the dashboard can do",
+    "kk": "Кабинет мүмкіндіктері",
+    "tr": "Panel neler yapabilir",
+    "zh": "后台功能",
+    "hi": "डैशबोर्ड क्या कर सकता है"
+  },
+  "вы": {
+    "en": "you",
+    "kk": "сіз",
+    "tr": "siz",
+    "zh": "您",
+    "hi": "आप"
+  },
+  "истекает сегодня": {
+    "en": "expires today",
+    "kk": "бүгін аяқталады",
+    "tr": "bugün sona eriyor",
+    "zh": "今天到期",
+    "hi": "आज समाप्त"
+  },
+  "от %@ за человека в месяц": {
+    "en": "from %@ per person per month",
+    "kk": "айына бір адамға %@ бастап",
+    "tr": "kişi başı aylık %@'den başlayan",
+    "zh": "每人每月 %@ 起",
+    "hi": "प्रति व्यक्ति प्रति माह %@ से"
+  },
+  "просрочено %@ дн.": {
+    "en": "expired %@ d ago",
+    "kk": "%@ күн бұрын өтті",
+    "tr": "%@ gün önce doldu",
+    "zh": "已过期 %@ 天",
+    "hi": "%@ दिन पहले समाप्त"
+  },
+  "через %@ дн.": {
+    "en": "in %@ d",
+    "kk": "%@ күннен кейін",
+    "tr": "%@ gün içinde",
+    "zh": "%@ 天后",
+    "hi": "%@ दिन में"
+  },
+  "MigraHelp для бизнеса: документы иностранных сотрудников под контролем": {
+    "en": "MigraHelp for Business: foreign employees' documents under control",
+    "kk": "Бизнеске арналған MigraHelp: шетелдік қызметкерлердің құжаттары бақылауда",
+    "tr": "İşletmeler için MigraHelp: yabancı çalışanların belgeleri kontrol altında",
+    "zh": "MigraHelp 企业版：外籍员工证件尽在掌握",
+    "hi": "व्यवसायों के लिए MigraHelp: विदेशी कर्मचारियों के दस्तावेज़ नियंत्रण में"
+  },
+  "Сроки регистрации, разрешений, РВП и виз всех сотрудников — в одной таблице. Напоминания HR до того, как срок истёк.": {
+    "en": "Registration, work permit, temporary residence permit and visa deadlines for all employees in one table. HR gets reminders before anything expires.",
+    "kk": "Барлық қызметкерлердің тіркеу, рұқсат, УТР және виза мерзімдері — бір кестеде. Мерзім өтпей тұрып HR-ға еске салу.",
+    "tr": "Tüm çalışanların kayıt, çalışma izni, geçici oturum izni ve vize süreleri tek tabloda. Süre dolmadan önce İK'ya hatırlatma.",
+    "zh": "所有员工的登记、工作许可、临时居留和签证期限集中在一张表中。到期前提醒人力资源部门。",
+    "hi": "सभी कर्मचारियों के पंजीकरण, वर्क परमिट, अस्थायी निवास परमिट और वीज़ा की समय-सीमाएँ एक ही तालिका में। समय-सीमा खत्म होने से पहले HR को रिमाइंडर।"
+  },
+  "Работодатели иностранцев": {
+    "en": "Employers of foreign workers",
+    "kk": "Шетелдіктерді жұмысқа алатын жұмыс берушілер",
+    "tr": "Yabancı çalışan istihdam eden işverenler",
+    "zh": "雇用外籍员工的雇主",
+    "hi": "विदेशी कर्मचारियों के नियोक्ता"
+  },
+  "HR видит сроки разрешений, регистраций, РВП и виз всех иностранных сотрудников и не пропускает продления.": {
+    "en": "HR sees permit, registration, residence permit and visa deadlines for every foreign employee and never misses a renewal.",
+    "kk": "HR барлық шетелдік қызметкерлердің рұқсат, тіркеу, УТР және виза мерзімдерін көріп, ұзартуды өткізіп алмайды.",
+    "tr": "İK, tüm yabancı çalışanların izin, kayıt, oturum izni ve vize sürelerini görür ve hiçbir uzatmayı kaçırmaz.",
+    "zh": "人力资源部门可查看所有外籍员工的许可、登记、居留和签证期限，不会错过续签。",
+    "hi": "HR सभी विदेशी कर्मचारियों के परमिट, पंजीकरण, निवास परमिट और वीज़ा की समय-सीमाएँ देखता है और कोई नवीनीकरण नहीं चूकता।"
+  },
+  "Вузы и колледжи": {
+    "en": "Universities and colleges",
+    "kk": "ЖОО-лар мен колледждер",
+    "tr": "Üniversiteler ve kolejler",
+    "zh": "大学和学院",
+    "hi": "विश्वविद्यालय और कॉलेज"
+  },
+  "Международный отдел следит за визами, регистрацией и документами иностранных студентов в одном месте.": {
+    "en": "The international office tracks foreign students' visas, registration and documents in one place.",
+    "kk": "Халықаралық бөлім шетелдік студенттердің визаларын, тіркеуін және құжаттарын бір жерде қадағалайды.",
+    "tr": "Uluslararası ofis, yabancı öğrencilerin vizelerini, kayıtlarını ve belgelerini tek yerden takip eder.",
+    "zh": "国际处在一个地方跟踪外国留学生的签证、登记和证件。",
+    "hi": "अंतरराष्ट्रीय विभाग विदेशी छात्रों के वीज़ा, पंजीकरण और दस्तावेज़ों पर एक ही जगह नज़र रखता है।"
+  },
+  "Релокационные агентства": {
+    "en": "Relocation agencies",
+    "kk": "Релокация агенттіктері",
+    "tr": "Taşınma (relocation) ajansları",
+    "zh": "移居服务机构",
+    "hi": "रीलोकेशन एजेंसियाँ"
+  },
+  "Документы и сроки всех клиентов под контролем, напоминания приходят заранее.": {
+    "en": "All your clients' documents and deadlines under control, with reminders sent in advance.",
+    "kk": "Барлық клиенттердің құжаттары мен мерзімдері бақылауда, еске салулар алдын ала келеді.",
+    "tr": "Tüm müşterilerin belgeleri ve süreleri kontrol altında, hatırlatmalar önceden gelir.",
+    "zh": "所有客户的证件和期限尽在掌握，提前收到提醒。",
+    "hi": "सभी ग्राहकों के दस्तावेज़ और समय-सीमाएँ नियंत्रण में, रिमाइंडर पहले से आते हैं।"
+  },
+  "Пригласите сотрудников ссылкой": {
+    "en": "Invite employees with a link",
+    "kk": "Қызметкерлерді сілтеме арқылы шақырыңыз",
+    "tr": "Çalışanları bir bağlantıyla davet edin",
+    "zh": "通过链接邀请员工",
+    "hi": "कर्मचारियों को लिंक से आमंत्रित करें"
+  },
+  "Отправьте одну ссылку в рабочий чат — сотрудники подключаются со своего телефона.": {
+    "en": "Share one link in your team chat — employees join from their own phones.",
+    "kk": "Жұмыс чатына бір сілтеме жіберіңіз — қызметкерлер өз телефонынан қосылады.",
+    "tr": "Ekip sohbetine tek bir bağlantı gönderin — çalışanlar kendi telefonlarından katılır.",
+    "zh": "在工作群里发送一个链接，员工用自己的手机加入。",
+    "hi": "टीम चैट में एक लिंक भेजें — कर्मचारी अपने फ़ोन से जुड़ जाते हैं।"
+  },
+  "Они сами загружают документы и дают согласие": {
+    "en": "They upload their documents and give consent themselves",
+    "kk": "Олар құжаттарын өздері жүктеп, келісім береді",
+    "tr": "Belgelerini kendileri yükler ve onay verirler",
+    "zh": "员工自行上传证件并给予同意",
+    "hi": "वे स्वयं दस्तावेज़ अपलोड करते हैं और सहमति देते हैं"
+  },
+  "Сотрудник решает, какими документами поделиться с организацией. Без согласия вы ничего не видите.": {
+    "en": "Each employee decides which documents to share with the organization. Without consent you see nothing.",
+    "kk": "Қызметкер ұйыммен қандай құжаттарды бөлісетінін өзі шешеді. Келісімсіз сіз ештеңе көрмейсіз.",
+    "tr": "Çalışan, kurumla hangi belgeleri paylaşacağına kendisi karar verir. Onay olmadan hiçbir şey göremezsiniz.",
+    "zh": "员工自行决定与机构共享哪些证件。未经同意，您什么也看不到。",
+    "hi": "कर्मचारी तय करता है कि संगठन के साथ कौन से दस्तावेज़ साझा करने हैं। सहमति के बिना आपको कुछ नहीं दिखता।"
+  },
+  "Вы видите таблицу сроков и получаете напоминания": {
+    "en": "You see a deadline table and get reminders",
+    "kk": "Сіз мерзімдер кестесін көріп, еске салулар аласыз",
+    "tr": "Süre tablosunu görür ve hatırlatmalar alırsınız",
+    "zh": "您可以查看期限表并收到提醒",
+    "hi": "आप समय-सीमा तालिका देखते हैं और रिमाइंडर पाते हैं"
+  },
+  "Все сроки в одной таблице, а HR получает напоминание заранее — до того, как срок истёк.": {
+    "en": "All deadlines in one table, and HR is reminded in advance — before anything expires.",
+    "kk": "Барлық мерзімдер бір кестеде, ал HR мерзім өтпей тұрып алдын ала еске салу алады.",
+    "tr": "Tüm süreler tek tabloda; İK, süre dolmadan önce hatırlatma alır.",
+    "zh": "所有期限集中在一张表中，人力资源部门会在到期前提前收到提醒。",
+    "hi": "सभी समय-सीमाएँ एक तालिका में, और HR को समय-सीमा खत्म होने से पहले ही रिमाइंडर मिल जाता है।"
+  },
+  "Напоминания HR заранее, а не в последний день": {
+    "en": "HR reminders well in advance, not on the last day",
+    "kk": "HR-ға еске салу соңғы күні емес, алдын ала",
+    "tr": "İK'ya son gün değil, önceden hatırlatma",
+    "zh": "提前提醒人力资源部门，而不是最后一天",
+    "hi": "HR को आखिरी दिन नहीं, पहले से रिमाइंडर"
+  },
+  "Только документы, которыми сотрудник поделился сам": {
+    "en": "Only documents the employee chose to share",
+    "kk": "Тек қызметкер өзі бөліскен құжаттар",
+    "tr": "Yalnızca çalışanın kendisinin paylaştığı belgeler",
+    "zh": "仅限员工自愿共享的证件",
+    "hi": "केवल वे दस्तावेज़ जो कर्मचारी ने स्वयं साझा किए"
+  },
+  "Сотрудник 1": {
+    "en": "Employee 1",
+    "kk": "Қызметкер 1",
+    "tr": "Çalışan 1",
+    "zh": "员工 1",
+    "hi": "कर्मचारी 1"
+  },
+  "Сотрудник 2": {
+    "en": "Employee 2",
+    "kk": "Қызметкер 2",
+    "tr": "Çalışan 2",
+    "zh": "员工 2",
+    "hi": "कर्मचारी 2"
+  },
+  "Сотрудник 3": {
+    "en": "Employee 3",
+    "kk": "Қызметкер 3",
+    "tr": "Çalışan 3",
+    "zh": "员工 3",
+    "hi": "कर्मचारी 3"
+  },
+  "Сотрудник 4": {
+    "en": "Employee 4",
+    "kk": "Қызметкер 4",
+    "tr": "Çalışan 4",
+    "zh": "员工 4",
+    "hi": "कर्मचारी 4"
+  },
+  "Сотрудник 5": {
+    "en": "Employee 5",
+    "kk": "Қызметкер 5",
+    "tr": "Çalışan 5",
+    "zh": "员工 5",
+    "hi": "कर्मचारी 5"
+  },
+  "Сотрудник 6": {
+    "en": "Employee 6",
+    "kk": "Қызметкер 6",
+    "tr": "Çalışan 6",
+    "zh": "员工 6",
+    "hi": "कर्मचारी 6"
+  },
+  "Что видит работодатель?": {
+    "en": "What does the employer see?",
+    "kk": "Жұмыс беруші нені көреді?",
+    "tr": "İşveren neleri görür?",
+    "zh": "雇主能看到什么？",
+    "hi": "नियोक्ता क्या देखता है?"
+  },
+  "Только документы и сроки, которыми сотрудник сам поделился с организацией. Остальные файлы в его личном сейфе вам не видны.": {
+    "en": "Only the documents and deadlines the employee chose to share with the organization. Other files in their personal vault stay hidden from you.",
+    "kk": "Тек қызметкер ұйыммен өзі бөліскен құжаттар мен мерзімдер. Оның жеке сейфіндегі басқа файлдар сізге көрінбейді.",
+    "tr": "Yalnızca çalışanın kurumla kendisinin paylaştığı belgeler ve süreler. Kişisel kasasındaki diğer dosyaları göremezsiniz.",
+    "zh": "仅限员工自愿与机构共享的证件和期限。其个人保险箱中的其他文件对您不可见。",
+    "hi": "केवल वे दस्तावेज़ और समय-सीमाएँ जो कर्मचारी ने स्वयं संगठन के साथ साझा कीं। उसकी निजी तिजोरी की अन्य फ़ाइलें आपको नहीं दिखतीं।"
+  },
+  "Может ли сотрудник отозвать согласие?": {
+    "en": "Can an employee withdraw consent?",
+    "kk": "Қызметкер келісімін кері қайтарып ала ала ма?",
+    "tr": "Çalışan onayını geri çekebilir mi?",
+    "zh": "员工可以撤回同意吗？",
+    "hi": "क्या कर्मचारी सहमति वापस ले सकता है?"
+  },
+  "Да. Сотрудник может в любой момент отозвать доступ — после этого организация перестаёт видеть его документы.": {
+    "en": "Yes. An employee can revoke access at any time — after that the organization no longer sees their documents.",
+    "kk": "Иә. Қызметкер кез келген уақытта қолжетімділікті кері қайтара алады — содан кейін ұйым оның құжаттарын көрмейді.",
+    "tr": "Evet. Çalışan erişimi istediği zaman geri alabilir — bundan sonra kurum belgelerini göremez.",
+    "zh": "可以。员工可随时撤销访问权限，之后机构将无法再查看其证件。",
+    "hi": "हाँ। कर्मचारी किसी भी समय पहुँच वापस ले सकता है — उसके बाद संगठन उसके दस्तावेज़ नहीं देख पाता।"
+  },
+  "Где хранятся данные?": {
+    "en": "Where is the data stored?",
+    "kk": "Деректер қайда сақталады?",
+    "tr": "Veriler nerede saklanır?",
+    "zh": "数据存储在哪里？",
+    "hi": "डेटा कहाँ संग्रहीत होता है?"
+  },
+  "В закрытом хранилище. Доступ есть только у самого сотрудника и у уполномоченных сотрудников вашей организации.": {
+    "en": "In a private, closed vault. Only the employee and authorized staff of your organization have access.",
+    "kk": "Жабық қоймада. Қолжетімділік тек қызметкердің өзінде және ұйымыңыздың уәкілетті қызметкерлерінде бар.",
+    "tr": "Kapalı bir kasada. Erişim yalnızca çalışanın kendisinde ve kurumunuzun yetkili personelindedir.",
+    "zh": "存储在封闭的保险库中。只有员工本人和贵机构的授权人员可以访问。",
+    "hi": "एक बंद तिजोरी में। पहुँच केवल कर्मचारी और आपके संगठन के अधिकृत कर्मियों के पास होती है।"
+  },
+  "Как проходит бесплатный пилот?": {
+    "en": "How does the free pilot work?",
+    "kk": "Тегін пилот қалай өтеді?",
+    "tr": "Ücretsiz pilot nasıl işler?",
+    "zh": "免费试点如何进行？",
+    "hi": "मुफ़्त पायलट कैसे चलता है?"
+  },
+  "Первый месяц бесплатно и без обязательств: мы поможем подключить сотрудников, а после пилота вы решаете, продолжать ли работу.": {
+    "en": "The first month is free with no obligations: we help you connect your employees, and after the pilot you decide whether to continue.",
+    "kk": "Алғашқы ай тегін және міндеттемесіз: қызметкерлерді қосуға көмектесеміз, ал пилоттан кейін жалғастыру-жалғастырмауды өзіңіз шешесіз.",
+    "tr": "İlk ay ücretsiz ve taahhütsüz: çalışanlarınızı bağlamanıza yardımcı oluruz, pilottan sonra devam edip etmeyeceğinize siz karar verirsiniz.",
+    "zh": "第一个月免费且无任何义务：我们帮助您接入员工，试点结束后由您决定是否继续。",
+    "hi": "पहला महीना मुफ़्त और बिना किसी दायित्व के: हम कर्मचारियों को जोड़ने में मदद करते हैं, और पायलट के बाद आप तय करते हैं कि आगे जारी रखना है या नहीं।"
+  },
+  "Как оплачивать?": {
+    "en": "How do we pay?",
+    "kk": "Қалай төлеуге болады?",
+    "tr": "Ödeme nasıl yapılır?",
+    "zh": "如何付款？",
+    "hi": "भुगतान कैसे करें?"
+  },
+  "По счёту на ТОО. Цены указаны без НДС.": {
+    "en": "By invoice to your company (LLP). Prices exclude VAT.",
+    "kk": "ЖШС-ға шот бойынша. Бағалар ҚҚС-сыз көрсетілген.",
+    "tr": "Şirketinize (LLP) fatura ile. Fiyatlara KDV dahil değildir.",
+    "zh": "按发票向贵公司（有限责任合伙企业）收费。价格不含增值税。",
+    "hi": "आपकी कंपनी (LLP) के नाम चालान द्वारा। कीमतें VAT के बिना हैं।"
+  },
+  "Это юридическая консультация?": {
+    "en": "Is this legal advice?",
+    "kk": "Бұл заң кеңесі ме?",
+    "tr": "Bu hukuki danışmanlık mı?",
+    "zh": "这是法律咨询吗？",
+    "hi": "क्या यह कानूनी सलाह है?"
+  },
+  "Нет. MigraHelp — инструмент для учёта сроков и напоминаний, а не юридическая услуга. Требования и сроки проверяйте в государственных органах.": {
+    "en": "No. MigraHelp is a tool for tracking deadlines and sending reminders, not a legal service. Check requirements and deadlines with government authorities.",
+    "kk": "Жоқ. MigraHelp — мерзімдерді есепке алу және еске салу құралы, заң қызметі емес. Талаптар мен мерзімдерді мемлекеттік органдардан тексеріңіз.",
+    "tr": "Hayır. MigraHelp süreleri takip eden ve hatırlatma gönderen bir araçtır, hukuki hizmet değildir. Gereklilikleri ve süreleri resmi kurumlardan kontrol edin.",
+    "zh": "不是。MigraHelp 是记录期限和发送提醒的工具，而非法律服务。请向政府机关核实要求和期限。",
+    "hi": "नहीं। MigraHelp समय-सीमाओं पर नज़र रखने और रिमाइंडर भेजने का टूल है, कानूनी सेवा नहीं। आवश्यकताएँ और समय-सीमाएँ सरकारी निकायों से जाँचें।"
+  },
+  "Пилот": {
+    "en": "Pilot",
+    "kk": "Пилот",
+    "tr": "Pilot",
+    "zh": "试点",
+    "hi": "पायलट"
+  },
+  "первый месяц": {
+    "en": "first month",
+    "kk": "алғашқы ай",
+    "tr": "ilk ay",
+    "zh": "第一个月",
+    "hi": "पहला महीना"
+  },
+  "Бесплатно и без обязательств, чтобы попробовать на своей команде.": {
+    "en": "Free and with no obligations — try it with your own team.",
+    "kk": "Өз командаңызда сынап көру үшін тегін әрі міндеттемесіз.",
+    "tr": "Kendi ekibinizle denemek için ücretsiz ve taahhütsüz.",
+    "zh": "免费且无任何义务，可在您的团队中试用。",
+    "hi": "अपनी टीम पर आज़माने के लिए मुफ़्त और बिना किसी दायित्व के।"
+  },
+  "Старт": {
+    "en": "Start",
+    "kk": "Старт",
+    "tr": "Başlangıç",
+    "zh": "入门版",
+    "hi": "स्टार्ट"
+  },
+  "До %@ сотрудников": {
+    "en": "Up to %@ employees",
+    "kk": "%@ қызметкерге дейін",
+    "tr": "%@ çalışana kadar",
+    "zh": "最多 %@ 名员工",
+    "hi": "%@ कर्मचारियों तक"
+  },
+  "Бизнес": {
+    "en": "Business",
+    "kk": "Бизнес",
+    "tr": "İşletme",
+    "zh": "商业版",
+    "hi": "बिज़नेस"
+  },
+  "Корпоративный": {
+    "en": "Enterprise",
+    "kk": "Корпоративтік",
+    "tr": "Kurumsal",
+    "zh": "企业版",
+    "hi": "कॉर्पोरेट"
+  },
+  "от %@ за сотрудника": {
+    "en": "from %@ per employee",
+    "kk": "бір қызметкерге %@ бастап",
+    "tr": "çalışan başına %@'den başlayan",
+    "zh": "每名员工 %@ 起",
+    "hi": "प्रति कर्मचारी %@ से"
+  },
+  "Больше 50 сотрудников, условия по договорённости": {
+    "en": "More than 50 employees, terms by agreement",
+    "kk": "50-ден астам қызметкер, шарттар келісім бойынша",
+    "tr": "50'den fazla çalışan, koşullar anlaşmaya göre",
+    "zh": "50 名以上员工，条件可协商",
+    "hi": "50 से अधिक कर्मचारी, शर्तें आपसी सहमति से"
+  },
+  "Документы иностранных сотрудников под контролем": {
+    "en": "Foreign employees' documents under control",
+    "kk": "Шетелдік қызметкерлердің құжаттары бақылауда",
+    "tr": "Yabancı çalışanların belgeleri kontrol altında",
+    "zh": "外籍员工证件尽在掌握",
+    "hi": "विदेशी कर्मचारियों के दस्तावेज़ नियंत्रण में"
+  },
+  "Бесплатный пилот на 1 месяц": {
+    "en": "Free 1-month pilot",
+    "kk": "1 айлық тегін пилот",
+    "tr": "1 aylık ücretsiz pilot",
+    "zh": "1 个月免费试点",
+    "hi": "1 महीने का मुफ़्त पायलट"
+  },
+  "Для кого": {
+    "en": "Who it's for",
+    "kk": "Кімге арналған",
+    "tr": "Kimler için",
+    "zh": "适用对象",
+    "hi": "किसके लिए"
+  },
+  "Все сроки в одной таблице": {
+    "en": "All deadlines in one table",
+    "kk": "Барлық мерзімдер бір кестеде",
+    "tr": "Tüm süreler tek tabloda",
+    "zh": "所有期限集中在一张表",
+    "hi": "सभी समय-सीमाएँ एक तालिका में"
+  },
+  "Красный — срок истекает в ближайшие 2 недели, жёлтый — в течение 2 месяцев, зелёный — всё в порядке.": {
+    "en": "Red — expires within 2 weeks, yellow — within 2 months, green — all good.",
+    "kk": "Қызыл — мерзім 2 апта ішінде өтеді, сары — 2 ай ішінде, жасыл — бәрі дұрыс.",
+    "tr": "Kırmızı — süre 2 hafta içinde doluyor, sarı — 2 ay içinde, yeşil — her şey yolunda.",
+    "zh": "红色——2 周内到期，黄色——2 个月内到期，绿色——一切正常。",
+    "hi": "लाल — 2 सप्ताह में समाप्त, पीला — 2 महीने के भीतर, हरा — सब ठीक है।"
+  },
+  "Сроки документов": {
+    "en": "Document deadlines",
+    "kk": "Құжат мерзімдері",
+    "tr": "Belge süreleri",
+    "zh": "证件期限",
+    "hi": "दस्तावेज़ों की समय-सीमाएँ"
+  },
+  "Пример": {
+    "en": "Example",
+    "kk": "Мысал",
+    "tr": "Örnek",
+    "zh": "示例",
+    "hi": "उदाहरण"
+  },
+  "осталось %@ дн.": {
+    "en": "%@ days left",
+    "kk": "%@ күн қалды",
+    "tr": "%@ gün kaldı",
+    "zh": "剩余 %@ 天",
+    "hi": "%@ दिन शेष"
+  },
+  "Пример интерфейса с вымышленными данными": {
+    "en": "Interface preview with fictional data",
+    "kk": "Ойдан шығарылған деректермен интерфейс мысалы",
+    "tr": "Kurgusal verilerle arayüz örneği",
+    "zh": "使用虚构数据的界面示例",
+    "hi": "काल्पनिक डेटा के साथ इंटरफ़ेस का उदाहरण"
+  },
+  "Начните с бесплатного пилота на 1 месяц.": {
+    "en": "Start with a free 1-month pilot.",
+    "kk": "1 айлық тегін пилоттан бастаңыз.",
+    "tr": "1 aylık ücretsiz pilotla başlayın.",
+    "zh": "从 1 个月免费试点开始。",
+    "hi": "1 महीने के मुफ़्त पायलट से शुरू करें।"
+  },
+  "Начать пилот": {
+    "en": "Start pilot",
+    "kk": "Пилотты бастау",
+    "tr": "Pilotu başlat",
+    "zh": "开始试点",
+    "hi": "पायलट शुरू करें"
+  },
+  "Цены без НДС. Оплата по счёту на ТОО.": {
+    "en": "Prices exclude VAT. Payment by invoice to your company (LLP).",
+    "kk": "Бағалар ҚҚС-сыз. ЖШС-ға шот бойынша төлем.",
+    "tr": "Fiyatlara KDV dahil değildir. Şirketinize (LLP) fatura ile ödeme.",
+    "zh": "价格不含增值税。按发票向贵公司（有限责任合伙企业）付款。",
+    "hi": "कीमतें VAT के बिना हैं। आपकी कंपनी (LLP) के नाम चालान द्वारा भुगतान।"
+  },
+  "Расскажите о вашей организации — мы свяжемся, ответим на вопросы и подключим бесплатный пилот.": {
+    "en": "Tell us about your organization — we'll get in touch, answer your questions and set up a free pilot.",
+    "kk": "Ұйымыңыз туралы айтыңыз — біз хабарласып, сұрақтарға жауап беріп, тегін пилотты қосамыз.",
+    "tr": "Kurumunuzu anlatın — sizinle iletişime geçelim, sorularınızı yanıtlayalım ve ücretsiz pilotu başlatalım.",
+    "zh": "介绍一下您的机构——我们会与您联系、解答问题并开通免费试点。",
+    "hi": "अपने संगठन के बारे में बताएँ — हम संपर्क करेंगे, सवालों के जवाब देंगे और मुफ़्त पायलट शुरू करेंगे।"
+  },
+  "Уже подключены?": {
+    "en": "Already connected?",
+    "kk": "Қосылып қойдыңыз ба?",
+    "tr": "Zaten bağlı mısınız?",
+    "zh": "已经接入？",
+    "hi": "पहले से जुड़े हैं?"
+  },
+  "MigraHelp — инструмент для учёта сроков и напоминаний, а не юридическая консультация. Мы не гарантируем результат и не подаём документы за вас. Актуальные требования и сроки проверяйте в государственных органах.": {
+    "en": "MigraHelp is a tool for tracking deadlines and reminders, not legal advice. We do not guarantee outcomes and do not file documents on your behalf. Check current requirements and deadlines with government authorities.",
+    "kk": "MigraHelp — мерзімдерді есепке алу және еске салу құралы, заң кеңесі емес. Біз нәтижеге кепілдік бермейміз және құжаттарды сіздің атыңыздан тапсырмаймыз. Өзекті талаптар мен мерзімдерді мемлекеттік органдардан тексеріңіз.",
+    "tr": "MigraHelp süreleri ve hatırlatmaları takip eden bir araçtır, hukuki danışmanlık değildir. Sonucu garanti etmeyiz ve belgeleri sizin adınıza sunmayız. Güncel gereklilikleri ve süreleri resmi kurumlardan kontrol edin.",
+    "zh": "MigraHelp 是记录期限和提醒的工具，并非法律咨询。我们不保证结果，也不代您提交文件。请向政府机关核实最新要求和期限。",
+    "hi": "MigraHelp समय-सीमाओं और रिमाइंडर पर नज़र रखने का टूल है, कानूनी सलाह नहीं। हम परिणाम की गारंटी नहीं देते और आपकी ओर से दस्तावेज़ जमा नहीं करते। वर्तमान आवश्यकताएँ और समय-सीमाएँ सरकारी निकायों से जाँचें।"
+  },
+  "Заявки бизнеса": {
+    "en": "Business leads",
+    "kk": "Бизнес өтінімдері",
+    "tr": "Kurumsal başvurular",
+    "zh": "企业申请",
+    "hi": "व्यवसाय अनुरोध"
+  },
+  "Не удалось загрузить заявки. Попробуйте обновить.": {
+    "en": "Couldn't load leads. Try refreshing.",
+    "kk": "Өтінімдерді жүктеу мүмкін болмады. Жаңартып көріңіз.",
+    "tr": "Başvurular yüklenemedi. Yenilemeyi deneyin.",
+    "zh": "无法加载申请，请尝试刷新。",
+    "hi": "अनुरोध लोड नहीं हो सके। रीफ़्रेश करके देखें।"
+  },
+  "Сохранено: %@": {
+    "en": "Saved: %@",
+    "kk": "Сақталды: %@",
+    "tr": "Kaydedildi: %@",
+    "zh": "已保存：%@",
+    "hi": "सहेजा गया: %@"
+  },
+  "Заявок нет.": {
+    "en": "No leads.",
+    "kk": "Өтінімдер жоқ.",
+    "tr": "Başvuru yok.",
+    "zh": "暂无申请。",
+    "hi": "कोई अनुरोध नहीं।"
+  },
+  "Иностранцев": {
+    "en": "Foreign nationals",
+    "kk": "Шетелдіктер",
+    "tr": "Yabancı sayısı",
+    "zh": "外籍人数",
+    "hi": "विदेशी"
+  },
+  "Источник": {
+    "en": "Source",
+    "kk": "Дереккөз",
+    "tr": "Kaynak",
+    "zh": "来源",
+    "hi": "स्रोत"
+  },
+  "Сохранить заметку": {
+    "en": "Save note",
+    "kk": "Жазбаны сақтау",
+    "tr": "Notu kaydet",
+    "zh": "保存备注",
+    "hi": "नोट सहेजें"
+  },
+  "Укажите название организации.": {
+    "en": "Enter the organization name.",
+    "kk": "Ұйымның атауын көрсетіңіз.",
+    "tr": "Kurum adını girin.",
+    "zh": "请填写机构名称。",
+    "hi": "संगठन का नाम दर्ज करें।"
+  },
+  "Укажите контактное лицо.": {
+    "en": "Enter a contact person.",
+    "kk": "Байланыс тұлғасын көрсетіңіз.",
+    "tr": "İrtibat kişisini girin.",
+    "zh": "请填写联系人。",
+    "hi": "संपर्क व्यक्ति दर्ज करें।"
+  },
+  "Укажите телефон или email.": {
+    "en": "Enter a phone number or email.",
+    "kk": "Телефон немесе email көрсетіңіз.",
+    "tr": "Telefon veya e-posta girin.",
+    "zh": "请填写电话或电子邮箱。",
+    "hi": "फ़ोन नंबर या ईमेल दर्ज करें।"
+  },
+  "Проверьте email.": {
+    "en": "Check the email address.",
+    "kk": "Email-ді тексеріңіз.",
+    "tr": "E-posta adresini kontrol edin.",
+    "zh": "请检查电子邮箱。",
+    "hi": "ईमेल पता जाँचें।"
+  },
+  "Заявка уже отправлена. Подождите минуту перед следующей.": {
+    "en": "Your request has already been sent. Please wait a minute before sending another.",
+    "kk": "Өтінім жіберілді. Келесісін жібермес бұрын бір минут күтіңіз.",
+    "tr": "Başvurunuz zaten gönderildi. Bir sonrakinden önce bir dakika bekleyin.",
+    "zh": "申请已发送。请等待一分钟后再提交。",
+    "hi": "अनुरोध पहले ही भेजा जा चुका है। अगला भेजने से पहले एक मिनट रुकें।"
+  },
+  "Спасибо! Мы свяжемся с вами в течение рабочего дня.": {
+    "en": "Thank you! We'll contact you within one business day.",
+    "kk": "Рахмет! Біз сізбен бір жұмыс күні ішінде хабарласамыз.",
+    "tr": "Teşekkürler! Bir iş günü içinde sizinle iletişime geçeceğiz.",
+    "zh": "谢谢！我们将在一个工作日内与您联系。",
+    "hi": "धन्यवाद! हम एक कार्यदिवस के भीतर आपसे संपर्क करेंगे।"
+  },
+  "Название организации": {
+    "en": "Organization name",
+    "kk": "Ұйымның атауы",
+    "tr": "Kurum adı",
+    "zh": "机构名称",
+    "hi": "संगठन का नाम"
+  },
+  "Контактное лицо": {
+    "en": "Contact person",
+    "kk": "Байланыс тұлғасы",
+    "tr": "İrtibat kişisi",
+    "zh": "联系人",
+    "hi": "संपर्क व्यक्ति"
+  },
+  "Укажите телефон или email — хотя бы одно.": {
+    "en": "Provide a phone number or email — at least one.",
+    "kk": "Телефон немесе email көрсетіңіз — кемінде біреуін.",
+    "tr": "Telefon veya e-posta girin — en az birini.",
+    "zh": "请至少填写电话或电子邮箱中的一项。",
+    "hi": "फ़ोन नंबर या ईमेल दें — कम से कम एक।"
+  },
+  "Сколько иностранных сотрудников или студентов": {
+    "en": "Number of foreign employees or students",
+    "kk": "Шетелдік қызметкерлер немесе студенттер саны",
+    "tr": "Yabancı çalışan veya öğrenci sayısı",
+    "zh": "外籍员工或学生人数",
+    "hi": "विदेशी कर्मचारियों या छात्रों की संख्या"
+  },
+  "Комментарий (необязательно)": {
+    "en": "Comment (optional)",
+    "kk": "Пікір (міндетті емес)",
+    "tr": "Yorum (isteğe bağlı)",
+    "zh": "备注（可选）",
+    "hi": "टिप्पणी (वैकल्पिक)"
+  },
+  "Отправить заявку": {
+    "en": "Send request",
+    "kk": "Өтінім жіберу",
+    "tr": "Başvuruyu gönder",
+    "zh": "提交申请",
+    "hi": "अनुरोध भेजें"
+  },
+  "Отправляя форму, вы соглашаетесь, что мы свяжемся с вами по указанным контактам. Данные используются только для ответа на заявку.": {
+    "en": "By sending this form you agree that we may contact you using the details provided. The data is used only to respond to your request.",
+    "kk": "Форманы жіберу арқылы сіз көрсетілген байланыстар бойынша хабарласуымызға келісесіз. Деректер тек өтінімге жауап беру үшін пайдаланылады.",
+    "tr": "Formu göndererek belirttiğiniz iletişim bilgileri üzerinden sizinle iletişime geçmemizi kabul edersiniz. Veriler yalnızca başvurunuzu yanıtlamak için kullanılır.",
+    "zh": "提交表单即表示您同意我们通过所填联系方式与您联系。数据仅用于回复您的申请。",
+    "hi": "फ़ॉर्म भेजकर आप सहमत होते हैं कि हम दिए गए संपर्क विवरण से आपसे संपर्क करें। डेटा का उपयोग केवल आपके अनुरोध का उत्तर देने के लिए किया जाता है।"
+  },
+  "Вуз или колледж": {
+    "en": "University or college",
+    "kk": "ЖОО немесе колледж",
+    "tr": "Üniversite veya kolej",
+    "zh": "大学或学院",
+    "hi": "विश्वविद्यालय या कॉलेज"
+  },
+  "Новые": {
+    "en": "New",
+    "kk": "Жаңа",
+    "tr": "Yeni",
+    "zh": "新的",
+    "hi": "नए"
+  },
+  "Связались": {
+    "en": "Contacted",
+    "kk": "Хабарласты",
+    "tr": "İletişime geçildi",
+    "zh": "已联系",
+    "hi": "संपर्क किया"
+  },
+  "Клиенты": {
+    "en": "Clients",
+    "kk": "Клиенттер",
+    "tr": "Müşteriler",
+    "zh": "客户",
+    "hi": "ग्राहक"
+  },
+  "Отказ": {
+    "en": "Declined",
+    "kk": "Бас тартты",
+    "tr": "Reddedildi",
+    "zh": "已拒绝",
+    "hi": "अस्वीकृत"
+  },
+  "Комментарий слишком длинный.": {
+    "en": "The comment is too long.",
+    "kk": "Пікір тым ұзын.",
+    "tr": "Yorum çok uzun.",
+    "zh": "备注过长。",
+    "hi": "टिप्पणी बहुत लंबी है।"
+  },
+  "Слишком много заявок. Попробуйте через час или напишите нам напрямую.": {
+    "en": "Too many requests. Try again in an hour or contact us directly.",
+    "kk": "Өтінімдер тым көп. Бір сағаттан кейін қайталаңыз немесе бізге тікелей жазыңыз.",
+    "tr": "Çok fazla başvuru. Bir saat sonra tekrar deneyin veya bize doğrudan yazın.",
+    "zh": "申请过多。请一小时后再试，或直接联系我们。",
+    "hi": "बहुत अधिक अनुरोध। एक घंटे बाद फिर कोशिश करें या हमें सीधे लिखें।"
+  },
+  "Не удалось отправить заявку. Попробуйте ещё раз.": {
+    "en": "Couldn't send the request. Please try again.",
+    "kk": "Өтінімді жіберу мүмкін болмады. Қайталап көріңіз.",
+    "tr": "Başvuru gönderilemedi. Lütfen tekrar deneyin.",
+    "zh": "无法提交申请，请重试。",
+    "hi": "अनुरोध नहीं भेजा जा सका। कृपया फिर से कोशिश करें।"
+  },
+  "Для бизнеса: сроки документов иностранных сотрудников": {
+    "en": "For business: foreign employees' document deadlines",
+    "kk": "Бизнеске: шетелдік қызметкерлер құжаттарының мерзімдері",
+    "tr": "İşletmeler için: yabancı çalışanların belge süreleri",
+    "zh": "企业版：外籍员工证件期限",
+    "hi": "व्यवसायों के लिए: विदेशी कर्मचारियों के दस्तावेज़ों की समय-सीमाएँ"
+  }
+}

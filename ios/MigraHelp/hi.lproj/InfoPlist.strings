@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "MigraHelp";
+"NSLocationWhenInUseUsageDescription" = "MigraHelp मानचित्र में आस-पास के दूतावास और वाणिज्य दूतावास खोजने के लिए आपके स्थान का उपयोग करता है। निर्देशांक हमारे सर्वर पर संग्रहीत नहीं किए जाते।";
+"NSCameraUsageDescription" = "कैमरे का उपयोग आपके पासपोर्ट या माइग्रेशन कार्ड की फ़ोटो लेने और समाप्ति तिथियाँ खोजने के लिए किया जाता है। फ़ोटो केवल आपके डिवाइस पर संसाधित होती हैं।";
+"NSCalendarsUsageDescription" = "MigraHelp आपकी चुनी हुई समय-सीमा को फ़ोन के कैलेंडर में जोड़ता है। ऐप आपके इवेंट नहीं पढ़ता।";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "MigraHelp आपकी चुनी हुई समय-सीमा को फ़ोन के कैलेंडर में जोड़ता है। ऐप आपके इवेंट नहीं पढ़ता।";

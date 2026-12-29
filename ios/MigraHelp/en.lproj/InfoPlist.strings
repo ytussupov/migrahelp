@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "MigraHelp";
+"NSLocationWhenInUseUsageDescription" = "MigraHelp uses your location to find nearby embassies and consulates in Maps. Coordinates are not stored on our servers.";
+"NSCameraUsageDescription" = "The camera is used to photograph your passport or migration card and find expiry dates. Photos are processed only on your device.";
+"NSCalendarsUsageDescription" = "MigraHelp adds a deadline you choose to your phone calendar. The app does not read your events.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "MigraHelp adds a deadline you choose to your phone calendar. The app does not read your events.";

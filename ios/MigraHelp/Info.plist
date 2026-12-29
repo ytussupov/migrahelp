@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+	<key>CFBundleDisplayName</key><string>MigraHelp</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleLocalizations</key><array><string>ru</string><string>en</string><string>kk</string><string>zh-Hans</string><string>tr</string><string>hi</string><string>fr</string><string>ar</string></array>
+	<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>NSCameraUsageDescription</key><string>Камера нужна, чтобы сфотографировать паспорт или миграционную карту и найти сроки действия. Фото обрабатывается только на устройстве.</string>
+	<key>NSLocationWhenInUseUsageDescription</key><string>MigraHelp использует геопозицию, чтобы найти ближайшие посольства и консульства в Картах. Координаты не сохраняются на сервере.</string>
+	<key>NSCalendarsUsageDescription</key><string>MigraHelp добавляет выбранный вами срок в календарь телефона. Приложение не читает ваши события.</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key><string>MigraHelp добавляет выбранный вами срок в календарь телефона. Приложение не читает ваши события.</string>
+	<key>SUPABASE_URL</key><string>$(SUPABASE_URL)</string>
+	<key>SUPABASE_ANON_KEY</key><string>$(SUPABASE_ANON_KEY)</string>
+	<key>MIGRAHELP_PRIVACY_URL</key><string>$(MIGRAHELP_PRIVACY_URL)</string>
+	<key>MIGRAHELP_TERMS_URL</key><string>$(MIGRAHELP_TERMS_URL)</string>
+	<key>MIGRAHELP_SUPPORT_URL</key><string>$(MIGRAHELP_SUPPORT_URL)</string>
+	<key>MIGRAHELP_SUPPORT_EMAIL</key><string>$(MIGRAHELP_SUPPORT_EMAIL)</string>
+	<key>UILaunchScreen</key><dict/>
+	<key>UIRequiredDeviceCapabilities</key><array><string>arm64</string></array>
+	<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+	<key>UISupportedInterfaceOrientations~ipad</key><array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationPortraitUpsideDown</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+	<key>CFBundleURLTypes</key>
+	<array><dict><key>CFBundleURLName</key><string>com.migrahelp.ios.auth</string><key>CFBundleURLSchemes</key><array><string>migrahelp</string></array></dict></array>
+</dict>
+</plist>

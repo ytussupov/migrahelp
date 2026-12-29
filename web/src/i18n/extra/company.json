@@ -1,0 +1,415 @@
+{
+  "Истекает": {
+    "en": "Expiring",
+    "kk": "Мерзімі бітуде",
+    "tr": "Süresi doluyor",
+    "zh": "即将到期",
+    "hi": "समाप्त हो रहा है"
+  },
+  "Действует": {
+    "en": "Valid",
+    "kk": "Жарамды",
+    "tr": "Geçerli",
+    "zh": "有效",
+    "hi": "मान्य"
+  },
+  "Нет документов со сроком": {
+    "en": "No documents with an expiry date",
+    "kk": "Мерзімі бар құжаттар жоқ",
+    "tr": "Son kullanma tarihli belge yok",
+    "zh": "没有带有效期的证件",
+    "hi": "समाप्ति तिथि वाला कोई दस्तावेज़ नहीं"
+  },
+  "Кабинет компании": {
+    "en": "Company workspace",
+    "kk": "Компания кабинеті",
+    "tr": "Şirket paneli",
+    "zh": "企业工作台",
+    "hi": "कंपनी कार्यक्षेत्र"
+  },
+  "Сроки документов иностранных сотрудников в одном месте — с их согласия.": {
+    "en": "Document deadlines of your foreign employees in one place — with their consent.",
+    "kk": "Шетелдік қызметкерлердің құжат мерзімдері бір жерде — олардың келісімімен.",
+    "tr": "Yabancı çalışanlarınızın belge süreleri tek bir yerde — onların onayıyla.",
+    "zh": "外籍员工的证件期限集中一处查看——经员工本人同意。",
+    "hi": "विदेशी कर्मचारियों के दस्तावेज़ों की समय-सीमाएँ एक ही जगह — उनकी सहमति से।"
+  },
+  "Создать кабинет компании": {
+    "en": "Create a company workspace",
+    "kk": "Компания кабинетін құру",
+    "tr": "Şirket paneli oluştur",
+    "zh": "创建企业工作台",
+    "hi": "कंपनी कार्यक्षेत्र बनाएँ"
+  },
+  "Пилот на 30 дней, до 10 сотрудников.": {
+    "en": "30-day pilot, up to 10 employees.",
+    "kk": "30 күндік пилот, 10 қызметкерге дейін.",
+    "tr": "30 günlük pilot, en fazla 10 çalışan.",
+    "zh": "30 天试点，最多 10 名员工。",
+    "hi": "30 दिन का पायलट, अधिकतम 10 कर्मचारी।"
+  },
+  "Название компании": {
+    "en": "Company name",
+    "kk": "Компания атауы",
+    "tr": "Şirket adı",
+    "zh": "公司名称",
+    "hi": "कंपनी का नाम"
+  },
+  "Например, ТОО «Ромашка»": {
+    "en": "e.g. Acme LLP",
+    "kk": "Мысалы, «Ромашка» ЖШС",
+    "tr": "Örneğin, Acme Ltd.",
+    "zh": "例如：某某有限责任合伙公司",
+    "hi": "उदाहरण के लिए, Acme LLP"
+  },
+  "Просрочено на %lld дн.": {
+    "en": "Overdue by %lld days",
+    "kk": "%lld күнге кешіктірілді",
+    "tr": "%lld gün gecikti",
+    "zh": "已逾期 %lld 天",
+    "hi": "%lld दिन से समाप्त"
+  },
+  "Истекает сегодня": {
+    "en": "Expires today",
+    "kk": "Бүгін бітеді",
+    "tr": "Bugün sona eriyor",
+    "zh": "今天到期",
+    "hi": "आज समाप्त हो रहा है"
+  },
+  "Осталось %lld дн.": {
+    "en": "%lld days left",
+    "kk": "%lld күн қалды",
+    "tr": "%lld gün kaldı",
+    "zh": "剩余 %lld 天",
+    "hi": "%lld दिन शेष"
+  },
+  "Сотрудник": {
+    "en": "Employee",
+    "kk": "Қызметкер",
+    "tr": "Çalışan",
+    "zh": "员工",
+    "hi": "कर्मचारी"
+  },
+  "Осталось дней": {
+    "en": "Days left",
+    "kk": "Қалған күндер",
+    "tr": "Kalan gün",
+    "zh": "剩余天数",
+    "hi": "शेष दिन"
+  },
+  "HR-менеджер": {
+    "en": "HR manager",
+    "kk": "HR-менеджер",
+    "tr": "İK yöneticisi",
+    "zh": "人事经理",
+    "hi": "HR मैनेजर"
+  },
+  "Тариф": {
+    "en": "Plan",
+    "kk": "Тариф",
+    "tr": "Plan",
+    "zh": "套餐",
+    "hi": "प्लान"
+  },
+  "Пилот": {
+    "en": "Pilot",
+    "kk": "Пилот",
+    "tr": "Pilot",
+    "zh": "试点",
+    "hi": "पायलट"
+  },
+  "Пилот до %@": {
+    "en": "Pilot until %@",
+    "kk": "Пилот %@ дейін",
+    "tr": "Pilot %@ tarihine kadar",
+    "zh": "试点至 %@",
+    "hi": "पायलट %@ तक"
+  },
+  "Пилот закончился %@": {
+    "en": "Pilot ended on %@",
+    "kk": "Пилот %@ аяқталды",
+    "tr": "Pilot %@ tarihinde sona erdi",
+    "zh": "试点已于 %@ 结束",
+    "hi": "पायलट %@ को समाप्त हुआ"
+  },
+  "Сотрудники": {
+    "en": "Employees",
+    "kk": "Қызметкерлер",
+    "tr": "Çalışanlar",
+    "zh": "员工",
+    "hi": "कर्मचारी"
+  },
+  "%lld из %lld мест": {
+    "en": "%lld of %lld seats",
+    "kk": "%lld / %lld орын",
+    "tr": "%lld / %lld yer",
+    "zh": "已用 %lld / %lld 个名额",
+    "hi": "%lld / %lld सीटें"
+  },
+  "Экспорт CSV": {
+    "en": "Export CSV",
+    "kk": "CSV экспорттау",
+    "tr": "CSV olarak dışa aktar",
+    "zh": "导出 CSV",
+    "hi": "CSV निर्यात करें"
+  },
+  "Сроки документов": {
+    "en": "Document deadlines",
+    "kk": "Құжат мерзімдері",
+    "tr": "Belge süreleri",
+    "zh": "证件期限",
+    "hi": "दस्तावेज़ों की समय-सीमाएँ"
+  },
+  "Вы видите только названия документов и сроки действия. Файлы и номера документов сотрудников недоступны.": {
+    "en": "You only see document titles and expiry dates. Employees' files and document numbers are not available.",
+    "kk": "Сіз тек құжат атаулары мен жарамдылық мерзімдерін көресіз. Қызметкерлердің файлдары мен құжат нөмірлері қолжетімсіз.",
+    "tr": "Yalnızca belge adlarını ve geçerlilik tarihlerini görürsünüz. Çalışanların dosyaları ve belge numaraları erişilemez.",
+    "zh": "您只能看到证件名称和有效期。员工的文件和证件号码不可见。",
+    "hi": "आप केवल दस्तावेज़ों के नाम और समाप्ति तिथियाँ देखते हैं। कर्मचारियों की फ़ाइलें और दस्तावेज़ संख्याएँ उपलब्ध नहीं हैं।"
+  },
+  "Сотрудников пока нет": {
+    "en": "No employees yet",
+    "kk": "Әзірге қызметкерлер жоқ",
+    "tr": "Henüz çalışan yok",
+    "zh": "暂无员工",
+    "hi": "अभी कोई कर्मचारी नहीं"
+  },
+  "Создайте ссылку-приглашение и отправьте её сотрудникам. Они появятся здесь после того, как дадут согласие.": {
+    "en": "Create an invite link and send it to your employees. They will appear here once they give consent.",
+    "kk": "Шақыру сілтемесін жасап, оны қызметкерлерге жіберіңіз. Олар келісім бергеннен кейін осында пайда болады.",
+    "tr": "Bir davet bağlantısı oluşturup çalışanlarınıza gönderin. Onay verdiklerinde burada görünecekler.",
+    "zh": "创建邀请链接并发送给员工。员工同意后会显示在这里。",
+    "hi": "आमंत्रण लिंक बनाएँ और कर्मचारियों को भेजें। सहमति देने के बाद वे यहाँ दिखाई देंगे।"
+  },
+  "Нет документов в этой категории.": {
+    "en": "No documents in this category.",
+    "kk": "Бұл санатта құжаттар жоқ.",
+    "tr": "Bu kategoride belge yok.",
+    "zh": "此类别中没有证件。",
+    "hi": "इस श्रेणी में कोई दस्तावेज़ नहीं।"
+  },
+  "Попросите загрузить документы в сейф": {
+    "en": "Ask them to upload documents to the vault",
+    "kk": "Құжаттарды сейфке жүктеуді сұраңыз",
+    "tr": "Belgelerini kasaya yüklemesini isteyin",
+    "zh": "请让员工将证件上传到保险箱",
+    "hi": "उनसे दस्तावेज़ तिजोरी में अपलोड करने को कहें"
+  },
+  "Удалить сотрудника": {
+    "en": "Remove employee",
+    "kk": "Қызметкерді жою",
+    "tr": "Çalışanı kaldır",
+    "zh": "移除员工",
+    "hi": "कर्मचारी हटाएँ"
+  },
+  "До %@": {
+    "en": "Until %@",
+    "kk": "%@ дейін",
+    "tr": "%@ tarihine kadar",
+    "zh": "至 %@",
+    "hi": "%@ तक"
+  },
+  "Действия": {
+    "en": "Actions",
+    "kk": "Әрекеттер",
+    "tr": "İşlemler",
+    "zh": "操作",
+    "hi": "कार्रवाइयाँ"
+  },
+  "У %lld сотр. нет документов со сроком действия.": {
+    "en": "%lld employee(s) have no documents with an expiry date.",
+    "kk": "%lld қызметкердің мерзімі бар құжаттары жоқ.",
+    "tr": "%lld çalışanın son kullanma tarihli belgesi yok.",
+    "zh": "%lld 名员工没有带有效期的证件。",
+    "hi": "%lld कर्मचारी(यों) के पास समाप्ति तिथि वाला कोई दस्तावेज़ नहीं है।"
+  },
+  "Удалить сотрудника?": {
+    "en": "Remove employee?",
+    "kk": "Қызметкерді жою керек пе?",
+    "tr": "Çalışan kaldırılsın mı?",
+    "zh": "要移除该员工吗？",
+    "hi": "कर्मचारी हटाएँ?"
+  },
+  "%@ пропадёт из кабинета компании. Чтобы вернуться, ему понадобится новая ссылка-приглашение.": {
+    "en": "%@ will be removed from the company workspace. To rejoin, they will need a new invite link.",
+    "kk": "%@ компания кабинетінен жойылады. Қайта қосылу үшін жаңа шақыру сілтемесі қажет болады.",
+    "tr": "%@ şirket panelinden kaldırılacak. Tekrar katılmak için yeni bir davet bağlantısı gerekecek.",
+    "zh": "%@ 将从企业工作台中移除。如需重新加入，需要新的邀请链接。",
+    "hi": "%@ को कंपनी कार्यक्षेत्र से हटा दिया जाएगा। दोबारा जुड़ने के लिए नए आमंत्रण लिंक की ज़रूरत होगी।"
+  },
+  "Отправьте ссылку сотрудникам в WhatsApp/Telegram": {
+    "en": "Send the link to your employees via WhatsApp/Telegram",
+    "kk": "Сілтемені қызметкерлерге WhatsApp/Telegram арқылы жіберіңіз",
+    "tr": "Bağlantıyı çalışanlarınıza WhatsApp/Telegram üzerinden gönderin",
+    "zh": "通过 WhatsApp/Telegram 将链接发送给员工",
+    "hi": "लिंक कर्मचारियों को WhatsApp/Telegram पर भेजें"
+  },
+  "Пригласить сотрудников": {
+    "en": "Invite employees",
+    "kk": "Қызметкерлерді шақыру",
+    "tr": "Çalışanları davet et",
+    "zh": "邀请员工",
+    "hi": "कर्मचारियों को आमंत्रित करें"
+  },
+  "Приглашение от работодателя": {
+    "en": "Invitation from your employer",
+    "kk": "Жұмыс берушіден шақыру",
+    "tr": "İşvereninizden davet",
+    "zh": "来自雇主的邀请",
+    "hi": "नियोक्ता से आमंत्रण"
+  },
+  "Войдите или зарегистрируйтесь, чтобы принять приглашение.": {
+    "en": "Sign in or create an account to accept the invitation.",
+    "kk": "Шақыруды қабылдау үшін кіріңіз немесе тіркеліңіз.",
+    "tr": "Daveti kabul etmek için giriş yapın veya kaydolun.",
+    "zh": "登录或注册以接受邀请。",
+    "hi": "आमंत्रण स्वीकार करने के लिए साइन इन करें या खाता बनाएँ।"
+  },
+  "Ссылка-приглашение недействительна или устарела.": {
+    "en": "The invite link is invalid or has expired.",
+    "kk": "Шақыру сілтемесі жарамсыз немесе мерзімі өткен.",
+    "tr": "Davet bağlantısı geçersiz veya süresi dolmuş.",
+    "zh": "邀请链接无效或已过期。",
+    "hi": "आमंत्रण लिंक अमान्य है या उसकी अवधि समाप्त हो गई है।"
+  },
+  "Вы подключены к компании «%@»": {
+    "en": "You are connected to “%@”",
+    "kk": "Сіз «%@» компаниясына қосылдыңыз",
+    "tr": "“%@” şirketine bağlandınız",
+    "zh": "您已加入“%@”",
+    "hi": "आप “%@” से जुड़ गए हैं"
+  },
+  "Добавьте документы со сроком действия в сейф — компания увидит только их названия и даты.": {
+    "en": "Add documents with expiry dates to your vault — the company will only see their titles and dates.",
+    "kk": "Мерзімі бар құжаттарды сейфке қосыңыз — компания тек олардың атаулары мен күндерін көреді.",
+    "tr": "Son kullanma tarihli belgelerinizi kasaya ekleyin — şirket yalnızca adlarını ve tarihlerini görecek.",
+    "zh": "将带有效期的证件添加到保险箱——公司只能看到证件名称和日期。",
+    "hi": "समाप्ति तिथि वाले दस्तावेज़ तिजोरी में जोड़ें — कंपनी केवल उनके नाम और तिथियाँ देखेगी।"
+  },
+  "Открыть сейф документов": {
+    "en": "Open document vault",
+    "kk": "Құжаттар сейфін ашу",
+    "tr": "Belge kasasını aç",
+    "zh": "打开证件保险箱",
+    "hi": "दस्तावेज़ तिजोरी खोलें"
+  },
+  "Компания увидит только названия документов и сроки действия. Сами файлы и номера документов компания не видит. Доступ можно отозвать в любой момент в профиле.": {
+    "en": "The company will only see document titles and expiry dates. The company cannot see the files themselves or document numbers. You can revoke access at any time in your profile.",
+    "kk": "Компания тек құжат атаулары мен жарамдылық мерзімдерін көреді. Файлдардың өзін және құжат нөмірлерін компания көрмейді. Қолжетімділікті профильде кез келген уақытта қайтарып алуға болады.",
+    "tr": "Şirket yalnızca belge adlarını ve geçerlilik tarihlerini görecek. Dosyaların kendisini ve belge numaralarını göremez. Erişimi istediğiniz zaman profilinizden geri alabilirsiniz.",
+    "zh": "公司只能看到证件名称和有效期，看不到文件本身和证件号码。您可以随时在个人资料中撤销访问权限。",
+    "hi": "कंपनी केवल दस्तावेज़ों के नाम और समाप्ति तिथियाँ देखेगी। कंपनी फ़ाइलें और दस्तावेज़ संख्याएँ नहीं देख सकती। आप प्रोफ़ाइल में कभी भी पहुँच वापस ले सकते हैं।"
+  },
+  "Также компания увидит имя, которое вы укажете ниже.": {
+    "en": "The company will also see the name you enter below.",
+    "kk": "Сондай-ақ компания төменде көрсеткен атыңызды көреді.",
+    "tr": "Şirket ayrıca aşağıya girdiğiniz adı görecek.",
+    "zh": "公司还会看到您在下方填写的姓名。",
+    "hi": "कंपनी वह नाम भी देखेगी जो आप नीचे दर्ज करेंगे।"
+  },
+  "В кабинете компании закончились места. Попросите работодателя расширить тариф.": {
+    "en": "The company workspace has no free seats. Ask your employer to upgrade the plan.",
+    "kk": "Компания кабинетінде бос орын қалмады. Жұмыс берушіден тарифті кеңейтуді сұраңыз.",
+    "tr": "Şirket panelinde boş yer kalmadı. İşvereninizden planı yükseltmesini isteyin.",
+    "zh": "企业工作台名额已满。请让雇主升级套餐。",
+    "hi": "कंपनी कार्यक्षेत्र में कोई खाली सीट नहीं है। अपने नियोक्ता से प्लान बढ़ाने को कहें।"
+  },
+  "Ваше имя для работодателя": {
+    "en": "Your name as shown to the employer",
+    "kk": "Жұмыс берушіге көрсетілетін атыңыз",
+    "tr": "İşverene görünecek adınız",
+    "zh": "向雇主显示的姓名",
+    "hi": "नियोक्ता को दिखने वाला आपका नाम"
+  },
+  "Я согласен(на) передавать компании названия и сроки действия моих документов": {
+    "en": "I agree to share the titles and expiry dates of my documents with the company",
+    "kk": "Құжаттарымның атаулары мен жарамдылық мерзімдерін компанияға беруге келісемін",
+    "tr": "Belgelerimin adlarını ve geçerlilik tarihlerini şirketle paylaşmayı kabul ediyorum",
+    "zh": "我同意向公司提供我的证件名称和有效期",
+    "hi": "मैं अपने दस्तावेज़ों के नाम और समाप्ति तिथियाँ कंपनी के साथ साझा करने के लिए सहमत हूँ"
+  },
+  "Присоединиться": {
+    "en": "Join",
+    "kk": "Қосылу",
+    "tr": "Katıl",
+    "zh": "加入",
+    "hi": "जुड़ें"
+  },
+  "Мои работодатели": {
+    "en": "My employers",
+    "kk": "Менің жұмыс берушілерім",
+    "tr": "İşverenlerim",
+    "zh": "我的雇主",
+    "hi": "मेरे नियोक्ता"
+  },
+  "Эти компании видят названия и сроки действия ваших документов, но не сами файлы.": {
+    "en": "These companies see the titles and expiry dates of your documents, but not the files.",
+    "kk": "Бұл компаниялар құжаттарыңыздың атаулары мен мерзімдерін көреді, бірақ файлдардың өзін көрмейді.",
+    "tr": "Bu şirketler belgelerinizin adlarını ve geçerlilik tarihlerini görür, dosyaların kendisini görmez.",
+    "zh": "这些公司可以看到您证件的名称和有效期，但看不到文件本身。",
+    "hi": "ये कंपनियाँ आपके दस्तावेज़ों के नाम और समाप्ति तिथियाँ देखती हैं, फ़ाइलें नहीं।"
+  },
+  "Отозвать доступ": {
+    "en": "Revoke access",
+    "kk": "Қолжетімділікті қайтарып алу",
+    "tr": "Erişimi geri al",
+    "zh": "撤销访问权限",
+    "hi": "पहुँच वापस लें"
+  },
+  "Сроки документов сотрудников": {
+    "en": "Employees' document deadlines",
+    "kk": "Қызметкерлердің құжат мерзімдері",
+    "tr": "Çalışanların belge süreleri",
+    "zh": "员工证件期限",
+    "hi": "कर्मचारियों के दस्तावेज़ों की समय-सीमाएँ"
+  },
+  "Отозвать доступ?": {
+    "en": "Revoke access?",
+    "kk": "Қолжетімділікті қайтарып алу керек пе?",
+    "tr": "Erişim geri alınsın mı?",
+    "zh": "要撤销访问权限吗？",
+    "hi": "पहुँच वापस लें?"
+  },
+  "Компания «%@» перестанет видеть сроки ваших документов.": {
+    "en": "“%@” will no longer see your document deadlines.",
+    "kk": "«%@» компаниясы бұдан былай құжаттарыңыздың мерзімдерін көрмейді.",
+    "tr": "“%@” artık belgelerinizin sürelerini göremeyecek.",
+    "zh": "“%@”将无法再看到您的证件期限。",
+    "hi": "“%@” अब आपके दस्तावेज़ों की समय-सीमाएँ नहीं देख पाएगी।"
+  },
+  "Можно создать не больше 3 кабинетов компании.": {
+    "en": "You can create at most 3 company workspaces.",
+    "kk": "Ең көбі 3 компания кабинетін құруға болады.",
+    "tr": "En fazla 3 şirket paneli oluşturabilirsiniz.",
+    "zh": "最多可创建 3 个企业工作台。",
+    "hi": "आप अधिकतम 3 कंपनी कार्यक्षेत्र बना सकते हैं।"
+  },
+  "Слишком много активных ссылок. Отзовите ненужные.": {
+    "en": "Too many active links. Revoke the ones you no longer need.",
+    "kk": "Белсенді сілтемелер тым көп. Қажетсіздерін қайтарып алыңыз.",
+    "tr": "Çok fazla etkin bağlantı var. Gerekmeyenleri geri alın.",
+    "zh": "有效链接过多。请撤销不再需要的链接。",
+    "hi": "बहुत अधिक सक्रिय लिंक हैं। अनावश्यक लिंक वापस लें।"
+  },
+  "Введите имя от 1 до 80 символов.": {
+    "en": "Enter a name of 1 to 80 characters.",
+    "kk": "1-ден 80 таңбаға дейінгі атауды енгізіңіз.",
+    "tr": "1 ile 80 karakter arasında bir ad girin.",
+    "zh": "请输入 1 至 80 个字符的名称。",
+    "hi": "1 से 80 अक्षरों का नाम दर्ज करें।"
+  },
+  "Нет доступа к этому кабинету компании.": {
+    "en": "You don't have access to this company workspace.",
+    "kk": "Бұл компания кабинетіне қолжетімділік жоқ.",
+    "tr": "Bu şirket paneline erişiminiz yok.",
+    "zh": "您无权访问此企业工作台。",
+    "hi": "आपको इस कंपनी कार्यक्षेत्र तक पहुँच नहीं है।"
+  },
+  "Сотрудники могут сами загружать документы: пригласите их ссылкой в «Кабинете компании» →": {
+    "en": "Employees can upload their own documents: invite them by link in the Company workspace →",
+    "kk": "Қызметкерлер құжаттарды өздері жүктей алады: оларды «Компания кабинетінде» сілтеме арқылы шақырыңыз →",
+    "tr": "Çalışanlar belgelerini kendileri yükleyebilir: onları Şirket panelinden bağlantıyla davet edin →",
+    "zh": "员工可以自行上传证件：在“公司后台”通过链接邀请他们 →",
+    "hi": "कर्मचारी अपने दस्तावेज़ स्वयं अपलोड कर सकते हैं: उन्हें «कंपनी कैबिनेट» में लिंक से आमंत्रित करें →"
+  }
+}

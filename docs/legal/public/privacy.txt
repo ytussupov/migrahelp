@@ -1,0 +1,95 @@
+MIGRAHELP — ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ
+(English version below)
+
+Дата вступления в силу: {{EFFECTIVE_DATE}}
+Оператор: {{LEGAL_ENTITY_NAME}}, БИН {{LEGAL_ENTITY_BIN}}, {{LEGAL_ENTITY_ADDRESS}}
+Контакт: {{SUPPORT_EMAIL}}
+
+КОРОТКО
+MigraHelp собирает только то, что нужно для работы функций, которыми вы пользуетесь. Мы не продаём данные, не показываем персонализированную рекламу и не отслеживаем вас в других приложениях. Пользоваться многими функциями можно без аккаунта.
+
+01. ЧТО МЫ СОБИРАЕМ
+- Аккаунт: email, идентификатор пользователя; при входе через Apple — данные, которые передаёт Apple (email или скрытый email, имя — если вы разрешили).
+- Профиль переезда (по желанию): страна исхода и назначения, город, статус документов, язык интерфейса.
+- Семейный план (по желанию): имя или псевдоним родственника, кем приходится, год рождения.
+- Документы, которые вы сами загружаете в «Сейф документов».
+- Диалоги с MigraAI и жалобы на ответы.
+- Сведения о подписке Apple (статус, срок, идентификатор транзакции). Данные карты обрабатывает Apple, мы их не получаем.
+- Анонимные нажатия на предложения партнёров — только счётчик, без привязки к вам или устройству.
+
+ЧТО ОСТАЁТСЯ ТОЛЬКО НА УСТРОЙСТВЕ
+Калькулятор дней пребывания, прогресс по гидам и чек-листам, геопозиция (используется только для поиска в Картах Apple), озвучка разговорника. Поисковые запросы в справочнике лекарств не сохраняются.
+
+02. ЗАЧЕМ
+Вход и работа аккаунта, синхронизация данных между устройствами, подготовка ответов MigraAI и черновиков, проверка подписок, поддержка, безопасность, выполнение требований закона.
+
+03. КОМУ ПЕРЕДАЮТСЯ ДАННЫЕ
+- Supabase — хостинг базы данных, аутентификация, закрытое хранилище файлов.
+- AI-провайдер MigraAI (сейчас Groq, Inc.; может быть заменён на xAI) — текст вашего вопроса, недавняя история диалога, страна и город из профиля и поля документа, который вы сами прикрепили. Номера документов и ФИО из распознанных документов удаляются до отправки. Передача — только после вашего согласия в приложении; согласие можно отозвать в чате.
+- OpenAI — только если вы сами запускаете распознавание документа или проверку договора (если функция доступна).
+- Apple — вход через Apple, покупки и подписки, Карты.
+Провайдеры обрабатывают данные по своим политикам конфиденциальности; данные могут обрабатываться за пределами Республики Казахстан. Используя соответствующие функции, вы соглашаетесь на такую передачу.
+
+04. ХРАНЕНИЕ И ЗАЩИТА
+Документы хранятся в закрытом хранилище и доступны только вашему аккаунту. Данные хранятся, пока существует аккаунт; после удаления аккаунта связанные записи и файлы удаляются, резервные копии перезаписываются в течение 30 дней, кроме данных, которые мы обязаны хранить по закону. Мы применяем разумные меры защиты, но ни один интернет-сервис не может гарантировать абсолютную безопасность; вы передаёте данные на свой риск.
+
+05. ВАШИ ПРАВА
+Вы можете изменить профиль, удалить документы, отозвать согласие на передачу данных AI-провайдеру и удалить аккаунт в приложении: Профиль → «Удалить аккаунт MigraHelp». Запросы о доступе, исправлении или удалении данных — на {{SUPPORT_EMAIL}} в соответствии с Законом РК «О персональных данных и их защите». Удаление аккаунта не отменяет подписку Apple.
+
+06. ЧТО НЕ СТОИТ ЗАГРУЖАТЬ
+Не вводите в чат и свободные поля номера паспортов, банковские данные, пароли и сведения о здоровье. Загружайте документы третьих лиц только с их согласия — ответственность за это несёте вы.
+
+07. ДЕТИ
+Приложение не предназначено для детей младше 16 лет. Данные о детях в семейном плане вводит взрослый пользователь и отвечает за это.
+
+08. ИЗМЕНЕНИЯ
+Актуальная версия публикуется по этому адресу; дата вступления в силу обновляется. Продолжая пользоваться приложением после изменений, вы соглашаетесь с новой редакцией.
+
+
+========================================================================
+
+MIGRAHELP — PRIVACY POLICY
+
+Effective date: {{EFFECTIVE_DATE}}
+Operator: {{LEGAL_ENTITY_NAME}}, BIN {{LEGAL_ENTITY_BIN}}, {{LEGAL_ENTITY_ADDRESS}}
+Contact: {{SUPPORT_EMAIL}}
+
+IN SHORT
+MigraHelp collects only what the features you use need. We do not sell data, show personalized ads, or track you across other apps. Many features work without an account.
+
+01. WHAT WE COLLECT
+- Account: email and user ID; with Sign in with Apple, the data Apple shares (email or private relay email, name if you allow it).
+- Relocation profile (optional): origin and destination country, city, document status, interface language.
+- Family plan (optional): a relative's name or nickname, relationship, birth year.
+- Documents you choose to upload to the Document Vault.
+- MigraAI conversations and reports about answers.
+- Apple subscription data (status, period, transaction ID). Card details are handled by Apple; we never receive them.
+- Anonymous taps on partner offers — a counter only, not linked to you or your device.
+
+WHAT STAYS ON YOUR DEVICE
+The stay-day calculator, guide and checklist progress, location (used only for Apple Maps searches), and phrasebook audio. Medicine directory searches are not stored.
+
+02. WHY
+Account sign-in and operation, syncing across devices, MigraAI answers and drafts, subscription verification, support, security, and legal compliance.
+
+03. WHO RECEIVES DATA
+- Supabase — database hosting, authentication, private file storage.
+- The MigraAI AI provider (currently Groq, Inc.; may be replaced by xAI) — your question, recent chat history, profile country and city, and fields of a document you attach. Document numbers and full names from recognized documents are removed before sending. Shared only after your in-app consent, which you can withdraw in the chat.
+- OpenAI — only if you start document recognition or a contract check yourself (where available).
+- Apple — Sign in with Apple, purchases and subscriptions, Maps.
+Providers process data under their own privacy policies; data may be processed outside the Republic of Kazakhstan. By using these features you agree to this transfer.
+
+04. RETENTION AND SECURITY
+Documents are stored privately and accessible only to your account. Data is kept while your account exists; after deletion, linked records and files are deleted and backups are overwritten within 30 days, except data we must keep by law. We use reasonable safeguards, but no internet service can guarantee absolute security; you transmit data at your own risk.
+
+05. YOUR RIGHTS
+Edit your profile, delete documents, withdraw AI data-sharing consent, and delete your account in the app: Profile → "Delete MigraHelp account". For access, correction or deletion requests, email {{SUPPORT_EMAIL}} under the Law of the Republic of Kazakhstan "On Personal Data and Their Protection". Deleting your account does not cancel an Apple subscription.
+
+06. WHAT NOT TO UPLOAD
+Do not enter passport numbers, bank details, passwords or health information in the chat or free-text fields. Upload other people's documents only with their consent — you are responsible for doing so.
+
+07. CHILDREN
+The app is not intended for children under 16. Information about children in the family plan is entered by an adult user, who is responsible for it.
+
+08. CHANGES
+The current version is published at this address with an updated effective date. Continuing to use the app after changes means you accept the new version.

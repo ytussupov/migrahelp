@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* Same palette as the iOS app: indigo brand, grouped backgrounds, emerald/amber accents. */
+:root {
+  --canvas: #f2f2f7;
+  --card: #ffffff;
+  --ink: #111827;
+  --slate: #6b7280;
+  --line: rgba(17, 24, 39, 0.08);
+  --brand: #5856d6;
+  --brand-soft: rgba(88, 86, 214, 0.1);
+  --emerald: #0d9a6b;
+  --amber: #e89224;
+  /* Page surface of the marketing pages and the mobile header/menu: clean white / pure black. */
+  --surface: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #000000;
+    --card: #1c1c1e;
+    --ink: #f5f5f7;
+    --slate: #a1a1aa;
+    --line: rgba(255, 255, 255, 0.1);
+    --brand: #7d7aff;
+    --brand-soft: rgba(125, 122, 255, 0.16);
+    --surface: #000000;
+  }
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-slate: var(--slate);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-emerald: var(--emerald);
+  --color-amber: var(--amber);
+  --color-surface: var(--surface);
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+/* Long words (Kazakh, Hindi, URLs) wrap instead of pushing the page sideways. */
+body { background: var(--canvas); color: var(--ink); font-family: var(--font-sans); overflow-wrap: break-word;
+  /* viewport-fit=cover: keep content clear of the notch in landscape. */
+  padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+h1, h2, h3 { hyphens: auto; overflow-wrap: anywhere; }
+a[href^="http"] { overflow-wrap: anywhere; }
+
+/* iOS zooms into form fields with a font smaller than 16px: keep phones at 16px (component classes are fixed too). */
+@layer base {
+  @media (max-width: 767px) {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea { font-size: max(16px, 1em); }
+  }
+}
+
+/* The bottom tab bar steps aside while the on-screen keyboard is up (a focused text field on a phone). */
+@media (max-width: 767px) {
+  body:has(:is(textarea, input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"]), [contenteditable="true"]):focus) .hide-while-typing { display: none; }
+}
+
+/* Full-screen mobile menu and other overlays fade in. */
+@keyframes overlay-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes overlay-item-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes banner-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+/*
+ * Scroll reveal: content is visible in the server HTML (crawlers, no JS). The landing adds `reveal-ready` to <html>
+ * after hydration, and only then are not-yet-seen blocks hidden until they scroll into view.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  html.reveal-ready [data-reveal] { transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+  html.reveal-ready [data-reveal]:not([data-revealed]) { opacity: 0; transform: translateY(20px); }
+}
+
+/* Soft brand glows behind the landing hero (CSS only). */
+@layer components {
+  .hero-glow { position: absolute; border-radius: 9999px; filter: blur(64px); opacity: 0.5; pointer-events: none; }
+}
+.leaflet-container { font-family: var(--font-sans); }
+
+/* Signed-in visitors (hinted before hydration, see lib/sessionHint.ts) never see the landing flash. */
+html[data-session] .signed-out-only { display: none; }
+
+/* Hide the native disclosure marker for FAQ items that draw their own chevron. */
+details.faq > summary { list-style: none; }
+details.faq > summary::-webkit-details-marker { display: none; }

@@ -1,0 +1,205 @@
+{
+  "Попробовать 7 дней бесплатно": {
+    "en": "Try 7 days free",
+    "kk": "7 күн тегін байқап көру",
+    "tr": "7 gün ücretsiz dene",
+    "zh": "免费试用 7 天",
+    "hi": "7 दिन मुफ़्त आज़माएँ"
+  },
+  "или попробуйте 7 дней бесплатно": {
+    "en": "or try 7 days free",
+    "kk": "немесе 7 күн тегін байқап көріңіз",
+    "tr": "veya 7 gün ücretsiz deneyin",
+    "zh": "或免费试用 7 天",
+    "hi": "या 7 दिन मुफ़्त आज़माएँ"
+  },
+  "Без карты. После 7 дней ничего не спишется — Premium просто выключится.": {
+    "en": "No card needed. Nothing is charged after 7 days — Premium simply switches off.",
+    "kk": "Картасыз. 7 күннен кейін ештеңе есептен шығарылмайды — Premium жай ғана өшеді.",
+    "tr": "Kart gerekmez. 7 günün sonunda hiçbir ücret alınmaz — Premium kendiliğinden kapanır.",
+    "zh": "无需绑卡。7 天后不会扣费，Premium 会自动关闭。",
+    "hi": "कार्ड की ज़रूरत नहीं। 7 दिन बाद कोई पैसा नहीं कटेगा — Premium अपने आप बंद हो जाएगा।"
+  },
+  "Пробный период до %@": {
+    "en": "Free trial until %@",
+    "kk": "Сынақ кезеңі %@ дейін",
+    "tr": "Deneme süresi %@ tarihine kadar",
+    "zh": "试用期至 %@",
+    "hi": "ट्रायल %@ तक"
+  },
+  "Premium уже активен.": {
+    "en": "Premium is already active.",
+    "kk": "Premium қазірдің өзінде белсенді.",
+    "tr": "Premium zaten etkin.",
+    "zh": "Premium 已激活。",
+    "hi": "Premium पहले से सक्रिय है।"
+  },
+  "Пробный период уже был использован в этом аккаунте.": {
+    "en": "This account has already used its free trial.",
+    "kk": "Бұл аккаунтта сынақ кезеңі бұрын пайдаланылған.",
+    "tr": "Bu hesap deneme süresini zaten kullandı.",
+    "zh": "此账户已使用过免费试用。",
+    "hi": "इस खाते में ट्रायल पहले ही इस्तेमाल हो चुका है।"
+  },
+  "Не удалось включить пробный период. Попробуйте позже.": {
+    "en": "Could not start the free trial. Please try again later.",
+    "kk": "Сынақ кезеңін қосу мүмкін болмады. Кейінірек қайталап көріңіз.",
+    "tr": "Deneme süresi başlatılamadı. Lütfen daha sonra tekrar deneyin.",
+    "zh": "无法开启免费试用，请稍后再试。",
+    "hi": "ट्रायल शुरू नहीं हो सका। कृपया बाद में फिर कोशिश करें।"
+  },
+  "Пригласи друга — неделя Premium": {
+    "en": "Invite a friend — get a week of Premium",
+    "kk": "Досыңды шақыр — бір апта Premium",
+    "tr": "Arkadaşını davet et — bir hafta Premium",
+    "zh": "邀请好友，获得一周 Premium",
+    "hi": "दोस्त को बुलाएँ — एक हफ़्ता Premium"
+  },
+  "Поделитесь своей ссылкой: друг получит 7 дней Premium после регистрации, и вы тоже.": {
+    "en": "Share your link: your friend gets 7 days of Premium after signing up, and so do you.",
+    "kk": "Сілтемеңізбен бөлісіңіз: досыңыз тіркелгеннен кейін 7 күн Premium алады, сіз де аласыз.",
+    "tr": "Bağlantını paylaş: arkadaşın kaydolunca 7 gün Premium kazanır, sen de kazanırsın.",
+    "zh": "分享你的链接：好友注册后可获得 7 天 Premium，你也一样。",
+    "hi": "अपना लिंक साझा करें: दोस्त को साइन अप के बाद 7 दिन Premium मिलेगा, और आपको भी।"
+  },
+  "Войдите, чтобы получить личную ссылку-приглашение. Когда друг зарегистрируется по ней, вы оба получите 7 дней Premium.": {
+    "en": "Sign in to get your personal invite link. When a friend signs up with it, you both get 7 days of Premium.",
+    "kk": "Жеке шақыру сілтемесін алу үшін кіріңіз. Досыңыз сол арқылы тіркелсе, екеуіңіз де 7 күн Premium аласыздар.",
+    "tr": "Kişisel davet bağlantını almak için giriş yap. Bir arkadaşın bu bağlantıyla kaydolduğunda ikiniz de 7 gün Premium kazanırsınız.",
+    "zh": "登录即可获取你的专属邀请链接。好友通过该链接注册后，你们双方都将获得 7 天 Premium。",
+    "hi": "अपना निजी आमंत्रण लिंक पाने के लिए साइन इन करें। जब कोई दोस्त इससे साइन अप करेगा, तो आप दोनों को 7 दिन Premium मिलेगा।"
+  },
+  "Войти и пригласить": {
+    "en": "Sign in and invite",
+    "kk": "Кіру және шақыру",
+    "tr": "Giriş yap ve davet et",
+    "zh": "登录并邀请",
+    "hi": "साइन इन करें और बुलाएँ"
+  },
+  "Не удалось загрузить приглашение. Проверьте интернет и обновите страницу.": {
+    "en": "Could not load your invite. Check your connection and reload the page.",
+    "kk": "Шақыруды жүктеу мүмкін болмады. Интернетті тексеріп, бетті жаңартыңыз.",
+    "tr": "Davet yüklenemedi. Bağlantını kontrol edip sayfayı yenile.",
+    "zh": "无法加载邀请。请检查网络并刷新页面。",
+    "hi": "आमंत्रण लोड नहीं हो सका। इंटरनेट जाँचें और पेज रीफ़्रेश करें।"
+  },
+  "Загрузка…": {
+    "en": "Loading…",
+    "kk": "Жүктелуде…",
+    "tr": "Yükleniyor…",
+    "zh": "加载中…",
+    "hi": "लोड हो रहा है…"
+  },
+  "Я переезжаю с MigraHelp — там план, документы и ИИ-помощник. По моей ссылке ты получишь неделю Premium бесплатно:": {
+    "en": "I'm relocating with MigraHelp — it has a plan, documents and an AI assistant. Use my link to get a week of Premium free:",
+    "kk": "Мен MigraHelp-пен көшіп жатырмын — онда жоспар, құжаттар және ЖИ-көмекші бар. Менің сілтемем арқылы бір апта Premium тегін аласың:",
+    "tr": "MigraHelp ile taşınıyorum — plan, belgeler ve yapay zekâ asistanı var. Bağlantımla bir hafta Premium'u ücretsiz al:",
+    "zh": "我在用 MigraHelp 准备移居——有计划、文件和 AI 助手。通过我的链接注册可免费获得一周 Premium：",
+    "hi": "मैं MigraHelp के साथ शिफ़्ट हो रहा/रही हूँ — इसमें योजना, दस्तावेज़ और AI सहायक है। मेरे लिंक से एक हफ़्ता Premium मुफ़्त पाएँ:"
+  },
+  "Ваш код приглашения": {
+    "en": "Your invite code",
+    "kk": "Сіздің шақыру кодыңыз",
+    "tr": "Davet kodun",
+    "zh": "你的邀请码",
+    "hi": "आपका आमंत्रण कोड"
+  },
+  "Копировать": {
+    "en": "Copy",
+    "kk": "Көшіру",
+    "tr": "Kopyala",
+    "zh": "复制",
+    "hi": "कॉपी करें"
+  },
+  "Друзей приглашено": {
+    "en": "Friends invited",
+    "kk": "Шақырылған достар",
+    "tr": "Davet edilen arkadaş",
+    "zh": "已邀请好友",
+    "hi": "आमंत्रित दोस्त"
+  },
+  "Дней Premium получено": {
+    "en": "Premium days earned",
+    "kk": "Алынған Premium күндері",
+    "tr": "Kazanılan Premium günü",
+    "zh": "已获得 Premium 天数",
+    "hi": "मिले Premium दिन"
+  },
+  "Вы получили максимум бонусов за приглашения — 52 недели. Спасибо, что рассказываете о MigraHelp!": {
+    "en": "You've earned the maximum invite bonus — 52 weeks. Thank you for telling people about MigraHelp!",
+    "kk": "Сіз шақырулар үшін ең көп бонус алдыңыз — 52 апта. MigraHelp туралы айтқаныңыз үшін рақмет!",
+    "tr": "Davetlerden alınabilecek en yüksek bonusu kazandın — 52 hafta. MigraHelp'i anlattığın için teşekkürler!",
+    "zh": "你已获得邀请奖励上限——52 周。感谢你向他人推荐 MigraHelp！",
+    "hi": "आपने आमंत्रण का अधिकतम बोनस पा लिया है — 52 हफ़्ते। MigraHelp के बारे में बताने के लिए धन्यवाद!"
+  },
+  "Поделитесь ссылкой": {
+    "en": "Share your link",
+    "kk": "Сілтемемен бөлісіңіз",
+    "tr": "Bağlantını paylaş",
+    "zh": "分享链接",
+    "hi": "अपना लिंक साझा करें"
+  },
+  "Отправьте личную ссылку другу в Telegram, WhatsApp или любым удобным способом.": {
+    "en": "Send your personal link to a friend via Telegram, WhatsApp or any other way.",
+    "kk": "Жеке сілтемеңізді досыңызға Telegram, WhatsApp немесе кез келген ыңғайлы жолмен жіберіңіз.",
+    "tr": "Kişisel bağlantını arkadaşına Telegram, WhatsApp ya da istediğin başka bir yolla gönder.",
+    "zh": "通过 Telegram、WhatsApp 或任何方式把你的专属链接发给好友。",
+    "hi": "अपना निजी लिंक दोस्त को Telegram, WhatsApp या किसी भी तरीके से भेजें।"
+  },
+  "Друг создаёт аккаунт": {
+    "en": "Your friend creates an account",
+    "kk": "Досыңыз аккаунт ашады",
+    "tr": "Arkadaşın hesap oluşturur",
+    "zh": "好友创建账户",
+    "hi": "दोस्त खाता बनाता है"
+  },
+  "Приглашение работает для новых аккаунтов в течение 3 дней после регистрации.": {
+    "en": "The invite works for new accounts within 3 days of signing up.",
+    "kk": "Шақыру жаңа аккаунттар үшін тіркелгеннен кейін 3 күн ішінде жұмыс істейді.",
+    "tr": "Davet, yeni hesaplar için kayıttan sonraki 3 gün içinde geçerlidir.",
+    "zh": "邀请仅适用于注册 3 天内的新账户。",
+    "hi": "आमंत्रण नए खातों के लिए साइन अप के 3 दिन के भीतर काम करता है।"
+  },
+  "Вы оба получаете неделю": {
+    "en": "You both get a week",
+    "kk": "Екеуіңіз де бір апта аласыздар",
+    "tr": "İkiniz de bir hafta kazanırsınız",
+    "zh": "你们双方各得一周",
+    "hi": "आप दोनों को एक हफ़्ता मिलता है"
+  },
+  "7 дней Premium начисляются вам и другу автоматически, без оплаты и без карты.": {
+    "en": "7 days of Premium are added for you and your friend automatically — no payment, no card.",
+    "kk": "7 күн Premium сізге де, досыңызға да автоматты түрде беріледі — төлемсіз және картасыз.",
+    "tr": "7 gün Premium sana ve arkadaşına otomatik olarak tanımlanır — ödeme ve kart gerekmez.",
+    "zh": "7 天 Premium 会自动发放给你和好友，无需付款，无需绑卡。",
+    "hi": "7 दिन का Premium आपको और दोस्त को अपने आप मिल जाता है — बिना भुगतान, बिना कार्ड।"
+  },
+  "Правила: одно приглашение на новый аккаунт, свой код использовать нельзя, бонусы пригласившего — до 52 недель. Premium по приглашению не продлевается автоматически и ничего не списывает.": {
+    "en": "Rules: one invite per new account, you can't use your own code, the inviter's bonus is capped at 52 weeks. Invite Premium does not auto-renew and never charges you.",
+    "kk": "Ережелер: бір жаңа аккаунтқа бір шақыру, өз кодыңызды қолдануға болмайды, шақырушының бонусы — 52 аптаға дейін. Шақыру бойынша Premium автоматты түрде ұзартылмайды және ақша есептен шығармайды.",
+    "tr": "Kurallar: her yeni hesap için bir davet, kendi kodunu kullanamazsın, davet edenin bonusu en fazla 52 haftadır. Davetle gelen Premium otomatik yenilenmez ve ücret alınmaz.",
+    "zh": "规则：每个新账户只能使用一次邀请，不能使用自己的邀请码，邀请人奖励最多 52 周。邀请获得的 Premium 不会自动续订，也不会扣费。",
+    "hi": "नियम: हर नए खाते पर एक आमंत्रण, अपना कोड इस्तेमाल नहीं कर सकते, आमंत्रित करने वाले का बोनस अधिकतम 52 हफ़्ते। आमंत्रण वाला Premium अपने आप नवीनीकृत नहीं होता और कोई पैसा नहीं काटता।"
+  },
+  "Приглашение принято: вам начислено 7 дней Premium.": {
+    "en": "Invite accepted: you've received 7 days of Premium.",
+    "kk": "Шақыру қабылданды: сізге 7 күн Premium берілді.",
+    "tr": "Davet kabul edildi: 7 gün Premium kazandın.",
+    "zh": "邀请已接受：你已获得 7 天 Premium。",
+    "hi": "आमंत्रण स्वीकार: आपको 7 दिन Premium मिल गया है।"
+  },
+  "Поделиться планом": {
+    "en": "Share my plan",
+    "kk": "Жоспармен бөлісу",
+    "tr": "Planımı paylaş",
+    "zh": "分享我的计划",
+    "hi": "मेरी योजना साझा करें"
+  },
+  "Мой план переезда: %lld из %lld шагов готово": {
+    "en": "My relocation plan: %lld of %lld steps done",
+    "kk": "Менің көшу жоспарым: %lld / %lld қадам дайын",
+    "tr": "Taşınma planım: %lld / %lld adım tamamlandı",
+    "zh": "我的移居计划：已完成 %lld / %lld 步",
+    "hi": "मेरी शिफ़्टिंग योजना: %lld कदम पूरे, कुल %lld में से"
+  }
+}

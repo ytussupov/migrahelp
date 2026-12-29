@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MigraHelp — KIMEP AI Conference 2026 poster</title>
+<style>
+  /* A0 portrait: 1 CSS px = 1 pt (2384 × 3370). The top 494 pt are covered by the official
+     conference header (compose.swift), so content starts below it. */
+  :root {
+    --z: 0.745;
+    --header: 494px;
+    --ink: #1b1b1f;
+    --muted: #55565f;
+    --accent: #3a2f86;   /* deep violet from the conference header */
+    --rule: #cfd0d8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { width: 2384px; height: 3370px; overflow: hidden; background: #fff; }
+  body {
+    zoom: var(--z); width: calc(2384px / var(--z)); height: calc(3370px / var(--z));
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased;
+    padding: calc(var(--header) / var(--z) + 70px) 130px 80px;
+    display: flex; flex-direction: column;
+  }
+  .ph { background: #fff3c4; padding: 0 8px; }
+
+  /* ---------- Title ---------- */
+  .title { text-align: center; padding-bottom: 50px; border-bottom: 4px solid var(--accent); margin-bottom: 64px; }
+  h1 { font-size: 104px; line-height: 1.1; font-weight: 700; letter-spacing: -1px; }
+  .authors { font-size: 50px; margin-top: 34px; }
+  .team { font-size: 42px; font-weight: 700; color: var(--accent); margin-top: 8px; }
+  .affil { font-size: 42px; color: var(--muted); margin-top: 10px; }
+  .track { font-size: 38px; color: var(--accent); margin-top: 22px; font-weight: 600; }
+
+  /* ---------- Columns ---------- */
+  main { flex: 1; display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 80px; }
+  .col { display: flex; flex-direction: column; gap: 56px; }
+  h2 { font-size: 54px; font-weight: 700; color: #fff; background: var(--accent);
+       padding: 16px 30px; margin-bottom: 30px; }
+  h3 { font-size: 44px; font-weight: 700; color: var(--accent); margin: 34px 0 16px; }
+  p, li { font-size: 40px; line-height: 1.45; }
+  p + p { margin-top: 18px; }
+  ul, ol { padding-left: 52px; display: flex; flex-direction: column; gap: 12px; }
+  li::marker { color: var(--accent); }
+  .note { font-size: 34px; color: var(--muted); line-height: 1.4; margin-top: 18px; }
+
+  /* ---------- Flowcharts ---------- */
+  .flow { display: flex; flex-direction: column; align-items: center; }
+  .box { width: 100%; border: 3px solid var(--ink); padding: 20px 28px; font-size: 37px; line-height: 1.32; text-align: center; background: #fff; }
+  .box.dark { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .box small { display: block; font-size: 31px; color: var(--muted); }
+  .box.dark small { color: #d6d3f0; }
+  .arrow { width: 3px; height: 42px; background: var(--ink); position: relative; }
+  .arrow::after { content: ""; position: absolute; left: -11px; bottom: -2px; border: 12px solid transparent;
+                  border-top: 16px solid var(--ink); border-bottom: 0; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; width: 100%; }
+  .split .box { font-size: 34px; }
+  .caption { font-size: 32px; color: var(--muted); margin-top: 14px; text-align: center; font-style: italic; }
+
+  /* ---------- Tables ---------- */
+  table { width: 100%; border-collapse: collapse; font-size: 37px; }
+  th, td { text-align: left; padding: 16px 12px; border-bottom: 2px solid var(--rule); vertical-align: top; line-height: 1.35; }
+  th { border-bottom: 4px solid var(--ink); font-weight: 700; }
+  td.n { text-align: right; font-weight: 700; white-space: nowrap; }
+  .chart { margin-top: 30px; height: 420px; border: 3px dashed var(--rule); display: flex; align-items: center;
+           justify-content: center; text-align: center; padding: 40px; font-size: 34px; color: var(--muted); }
+
+  .refs li { font-size: 31px; line-height: 1.38; }
+  .qr { display: flex; gap: 34px; align-items: center; margin-top: 26px; }
+  .qr-box { width: 260px; height: 260px; border: 3px dashed var(--rule); flex: none; display: flex;
+            align-items: center; justify-content: center; text-align: center; font-size: 30px; color: var(--muted); }
+  .qr p { font-size: 36px; }
+</style>
+</head>
+<body>
+
+<section class="title">
+  <h1>MigraHelp: a source-grounded AI assistant<br>for migrants in Kazakhstan</h1>
+  <div class="authors">Yersain Tussupov, Amir Mukhametkali</div>
+  <div class="team">Team Turan-MigraHelp</div>
+  <div class="affil">PhysTech Almaty School, Almaty, Kazakhstan</div>
+  <div class="track">Track: AI for Social Good (local communities, accessibility)</div>
+</section>
+
+<main>
+  <!-- Column 1 -->
+  <div class="col">
+    <section>
+      <h2>Abstract</h2>
+      <p>People moving to Kazakhstan have to find the rules on registration, residence permits, healthcare and schooling across many sources, often in a language they do not speak well. General chatbots answer such questions confidently but are frequently wrong.</p>
+      <p>We built MigraHelp, an iOS app that guides migrants through the whole move. Its assistant answers only from a reviewed set of official documents and shows the source for every answer. If no source is found, it says so. The app also checks rental and employment contracts for risky clauses. We describe the system and how we evaluate it on real questions from migrants.</p>
+    </section>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <ul>
+        <li>In 2025, 23,761 people moved to Kazakhstan for permanent residence [6]; about 14,600 foreign workers and 33,500 foreign students also live here [7, 8].</li>
+        <li>Information is spread across government websites and messenger groups and is often out of date.</li>
+        <li>Missing a registration deadline can lead to a fine or deportation [4].</li>
+        <li>Language models can produce plausible but false statements [2], which is a real risk for legal questions.</li>
+      </ul>
+      <p style="margin-top:24px">We did not find a tool that gives answers about Kazakhstan's migration rules in several languages <i>and</i> shows where each answer comes from.</p>
+    </section>
+
+    <section>
+      <h2>2. Objectives</h2>
+      <ol>
+        <li>Answer migration questions only from official sources, with a citation.</li>
+        <li>Find risky clauses in rental and employment contracts and point to the relevant law.</li>
+        <li>Support Kazakh, Russian, English, Chinese and Turkish.</li>
+        <li>Measure accuracy on real questions from migrants.</li>
+      </ol>
+    </section>
+  </div>
+
+  <!-- Column 2 -->
+  <div class="col">
+    <section>
+      <h2>3. Methodology</h2>
+      <h3 style="margin-top:0">3.1 Question answering with retrieval</h3>
+      <p>We use retrieval-augmented generation [1]: the model writes an answer only from passages retrieved from our corpus of official texts, which a team member reviews before adding.</p>
+      <div class="flow" style="margin-top:28px">
+        <div class="box">User question<small>any of 5 languages</small></div>
+        <div class="arrow"></div>
+        <div class="box">Search in reviewed corpus<small>laws, regulations, government portals</small></div>
+        <div class="arrow"></div>
+        <div class="box dark">Language model writes the answer<small>using only the retrieved passages</small></div>
+        <div class="arrow"></div>
+        <div class="split">
+          <div class="box">Source found<small>answer + link to source</small></div>
+          <div class="box">No source<small>refuse, suggest official contact</small></div>
+        </div>
+      </div>
+      <div class="caption">Figure 1. Question-answering pipeline.</div>
+
+      <h3>3.2 Contract check</h3>
+      <div class="flow">
+        <div class="box">Photo or PDF of a contract<small>text extracted with OCR</small></div>
+        <div class="arrow"></div>
+        <div class="box">Find relevant norms<small>by contract type: rental or employment</small></div>
+        <div class="arrow"></div>
+        <div class="box dark">Structured report<small>clause, risk, explanation, source</small></div>
+      </div>
+      <div class="caption">Figure 2. Contract-check pipeline. The contract text itself is not stored.</div>
+
+      <h3>3.3 Design choices</h3>
+      <ul>
+        <li>Uploaded documents are treated as data, not instructions, to reduce prompt-injection risk [3].</li>
+        <li>When a law changes we update the corpus instead of retraining a model.</li>
+        <li>AI features run only after the user agrees; documents are private to the account.</li>
+      </ul>
+      <p class="note">Implementation: SwiftUI (iOS), Supabase (PostgreSQL, server functions), an LLM API, OCR, 2GIS / Apple Maps.</p>
+    </section>
+    <section>
+      <h2>5. Conclusion</h2>
+      <p>Limiting the model to reviewed sources and letting it refuse made the answers easier to check. The project serves local communities and accessibility, and also helps families with healthcare and school enrolment.</p>
+      <p><b>Limitations:</b> the corpus has to be maintained by people; Almaty and iOS only; the app does not replace a lawyer.</p>
+      <p><b>Next:</b> semantic search, other cities, Android, work with migrant support centres and NGOs.</p>
+    </section>
+
+  </div>
+
+  <!-- Column 3 -->
+  <div class="col">
+    <section>
+      <h2>4. Results</h2>
+      <h3 style="margin-top:0">What the app does</h3>
+      <ul>
+        <li>Step-by-step plan for every family member: registration, residence permit, healthcare, school</li>
+        <li>Deadline tracking</li>
+        <li>Private document storage and camera scanning</li>
+        <li>Almaty map: service centres, banks, clinics, embassies</li>
+        <li>Letter drafts to government offices (Russian, Kazakh)</li>
+        <li>AI assistant and contract check</li>
+      </ul>
+      <table style="margin-top:22px">
+        <tr><td>Languages</td><td class="n">5</td></tr>
+        <tr><td>Official government sources linked</td><td class="n">20</td></tr>
+        <tr><td>Server functions</td><td class="n">18</td></tr>
+      </table>
+      <h3>Answer accuracy</h3>
+      <p>Each answer to <span class="ph">[N]</span> real migrant questions is labelled by hand.</p>
+      <table style="margin-top:16px">
+        <tr><td>Correct answers with citation</td><td class="n"><span class="ph">[X]%</span></td></tr>
+        <tr><td>Correct refusals (no source)</td><td class="n"><span class="ph">[Y]%</span></td></tr>
+      </table>
+      <p style="margin-top:22px">The app is <span class="ph">[available on the App Store / submitted for review]</span>.</p>
+    </section>
+
+    <section class="refs">
+      <h2>References</h2>
+      <ol>
+        <li>Lewis, P. et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. <i>NeurIPS 33</i>.</li>
+        <li>Ji, Z. et al. (2023). Survey of hallucination in natural language generation. <i>ACM Computing Surveys</i>, 55(12).</li>
+        <li>Greshake, K. et al. (2023). Not what you've signed up for: compromising real-world LLM-integrated applications with indirect prompt injection. <i>AISec '23</i>.</li>
+        <li>Law of the Republic of Kazakhstan No. 477-IV “On Migration of the Population” (2011, as amended).</li>
+        <li>Tax Code of the Republic of Kazakhstan, Art. 217. adilet.zan.kz/rus/docs/K2500000214</li>
+        <li>Bureau of National Statistics of the Republic of Kazakhstan (2026). Migration of the population, 2025. stat.gov.kz</li>
+        <li>Ministry of Labour and Social Protection of the Population of the Republic of Kazakhstan: foreign workers as of 1 October 2025.</li>
+        <li>Kapital.kz (2025). Number of foreign students in Kazakhstan reaches a record.</li>
+      </ol>
+      <div class="qr"><div class="qr-box">QR code</div><p>App Store link</p></div>
+    </section>
+  </div>
+</main>
+
+</body>
+</html>
